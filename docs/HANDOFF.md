@@ -1,7 +1,7 @@
 # Night Game Library — Session Handoff
 
 **Last updated:** 2026-12-16
-**Progress:** **77 `ready`** / **0 `beta`** / **40 `todo`** (out of 117 playable slugs / 112 canonical bible entries)
+**Progress:** **85 `ready`** / **0 `beta`** / **32 `todo`** (out of 117 playable slugs / 112 canonical bible entries)
 
 ## Done
 - **M0 (`cd94590`)**: Monorepo scaffolding (`apps/web`, `apps/worker`, `packages/{content,engines,games}`, `migrations/`), D1 schema (`0001_init.sql`), `cards.json` 418-card import & seed (`0002_seed_cards.sql`), `docs/status.md`.
@@ -10,17 +10,17 @@
   - Expanded 17 question-card banks to 11,900 cards (`0003_sync_cards.sql`).
   - All 36 card, prompt, and secret-choice games implemented, leak-checked, 1,000-match simulated, and Playwright 21-viewport + reconnect verified.
 - **M4 / Phase (c) (`d345f27`) COMPLETE — 35/35 slugs `ready`**
-- **M5 / Phase (d) Batch A (verified & ready — 6/24 slugs)**:
-  - `pictionary`, `skribbl`, `gartic-phone`, `fake-artist`, `blind-architect` (`★`), `alibi` (`★`). Passing `m5a.test.ts` (6/6, 23k sims), `m5a.leaks.test.ts` (6/6), and `phase-d-m5a.spec.ts` (3 sessions + 21-viewport matrix + reload/reconnect).
+- **M5 / Phase (d) Batch A (`218b21c`, 6 slugs)**: `pictionary`, `skribbl`, `gartic-phone`, `fake-artist`, `blind-architect` (`★`), `alibi` (`★`).
+- **M5 / Phase (d) Batch B (verified & ready — 8 slugs, 14/24 M5 total)**:
+  - `name-place-animal-thing`, `word-chain`, `antakshari`, `emoji-riddle`, `mind-meld`, `dumb-charades`, `20-questions` (Question Cards), `atlas`. Passing `m5b.test.ts` (8/8, 31k sims), `m5b.leaks.test.ts` (5/5), and `phase-d-m5b.spec.ts` (3 sessions + 21-viewport matrix + reload/reconnect).
 
 ## In Progress
-- Continuing **Milestone M5 / Phase (d)** (18 remaining word/party/deduction/puzzle slugs):
-  - **Batch M5-B (Party & Word — 8 slugs)**: `name-place-animal-thing`, `word-chain`, `antakshari`, `emoji-riddle`, `mind-meld`, `dumb-charades`, `20-questions`, `atlas`.
-  - **Batch M5-C (Classic Word & Deduction — 5 slugs)**: `ktane`, `codenames` (4–5 teams + 2–3 *Codenames: Duet*), `wavelength`, `scrabble`, `taboo`.
+- Continuing **Milestone M5 / Phase (d)** (10 remaining word/deduction/puzzle slugs):
+  - **Batch M5-C (Classic Word & Deduction — 5 slugs)**: `ktane` (with bundled Bomb Defusal Manual), `codenames` (4–5 teams + 2–3 *Codenames: Duet*), `wavelength`, `scrabble`, `taboo`.
   - **Batch M5-D (Puzzle & Word Race — 5 slugs)**: `hangman`, `hangman-duel`, `wordle`, `minesweeper-race`, `sudoku-race`.
 
 ## Next Step
-1. Build, verify, and commit **Batch M5-B** (`name-place-animal-thing`, `word-chain`, `antakshari`, `emoji-riddle`, `mind-meld`, `dumb-charades`, `20-questions`, `atlas`), followed by M5-C and M5-D.
+1. Build, verify, and commit **Batch M5-C** (`ktane`, `codenames`, `wavelength`, `scrabble`, `taboo`), followed by **Batch M5-D** (`hangman`, `hangman-duel`, `wordle`, `minesweeper-race`, `sudoku-race`).
 2. Build, verify, and commit **Milestone M6 / Phase (e) (22 physics & live real-time slugs)** in small sub-batches.
 3. Final full-repo verification gate (`pnpm typecheck`, `pnpm test:cards`, `pnpm test:unit`, `pnpm test:leaks`, `pnpm test:sim`, `pnpm test:worker`, `pnpm build`, and `node scripts/run-e2e.mjs`).
 

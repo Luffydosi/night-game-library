@@ -93,6 +93,14 @@ import { garticPhoneGame } from './gartic-phone/rules';
 import { fakeArtistGame } from './fake-artist/rules';
 import { blindArchitectGame } from './blind-architect/rules';
 import { alibiGame } from './alibi/rules';
+import { namePlaceAnimalThingGame } from './name-place-animal-thing/rules';
+import { wordChainGame } from './word-chain/rules';
+import { antakshariGame } from './antakshari/rules';
+import { emojiRiddleGame } from './emoji-riddle/rules';
+import { mindMeldGame } from './mind-meld/rules';
+import { dumbCharadesGame } from './dumb-charades/rules';
+import { twentyQuestionsGame } from './20-questions/rules';
+import { atlasGame } from './atlas/rules';
 
 export const DEFAULT_GAME_REGISTRY: GameRegistry = createGameRegistry();
 
@@ -173,6 +181,14 @@ registerGame(DEFAULT_GAME_REGISTRY, 'gartic-phone', garticPhoneGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'fake-artist', fakeArtistGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'blind-architect', blindArchitectGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'alibi', alibiGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'name-place-animal-thing', namePlaceAnimalThingGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'word-chain', wordChainGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'antakshari', antakshariGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'emoji-riddle', emojiRiddleGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'mind-meld', mindMeldGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'dumb-charades', dumbCharadesGame);
+registerGame(DEFAULT_GAME_REGISTRY, '20-questions', twentyQuestionsGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'atlas', atlasGame);
 
 export {
   truthOrDareGame,
@@ -269,4 +285,12 @@ export {
   fakeArtistGame,
   blindArchitectGame,
   alibiGame,
+  namePlaceAnimalThingGame,
+  wordChainGame,
+  antakshariGame,
+  emojiRiddleGame,
+  mindMeldGame,
+  dumbCharadesGame,
+  twentyQuestionsGame,
+  atlasGame,
 };

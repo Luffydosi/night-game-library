@@ -83,6 +83,14 @@ import { GarticPhoneView } from './gartic-phone/view';
 import { FakeArtistView } from './fake-artist/view';
 import { BlindArchitectView } from './blind-architect/view';
 import { AlibiView } from './alibi/view';
+import { NpatView } from './name-place-animal-thing/view';
+import { WordChainView } from './word-chain/view';
+import { AntakshariView } from './antakshari/view';
+import { EmojiRiddleView } from './emoji-riddle/view';
+import { MindMeldView } from './mind-meld/view';
+import { DumbCharadesView } from './dumb-charades/view';
+import { TwentyQuestionsView } from './20-questions/view';
+import { AtlasView } from './atlas/view';
 
 export const GAME_VIEW_REGISTRY: Map<string, ComponentType<GameViewProps>> = new Map();
 
@@ -163,3 +171,11 @@ GAME_VIEW_REGISTRY.set('gartic-phone', GarticPhoneView);
 GAME_VIEW_REGISTRY.set('fake-artist', FakeArtistView);
 GAME_VIEW_REGISTRY.set('blind-architect', BlindArchitectView);
 GAME_VIEW_REGISTRY.set('alibi', AlibiView);
+GAME_VIEW_REGISTRY.set('name-place-animal-thing', NpatView);
+GAME_VIEW_REGISTRY.set('word-chain', WordChainView);
+GAME_VIEW_REGISTRY.set('antakshari', AntakshariView);
+GAME_VIEW_REGISTRY.set('emoji-riddle', EmojiRiddleView);
+GAME_VIEW_REGISTRY.set('mind-meld', MindMeldView);
+GAME_VIEW_REGISTRY.set('dumb-charades', DumbCharadesView);
+GAME_VIEW_REGISTRY.set('20-questions', TwentyQuestionsView);
+GAME_VIEW_REGISTRY.set('atlas', AtlasView);

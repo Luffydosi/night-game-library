@@ -242,7 +242,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-B verified (rules, 2-5p 4k sim, secret entry leak, view, 21-vp E2E & reconnect `phase-d-m5b.spec.ts`)',
   },
   {
     slug: 'word-chain',
@@ -252,7 +253,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-B verified (rules, A-Z dict, 2-5p 4k sim, view, 21-vp E2E `phase-d-m5b.spec.ts`)',
   },
   {
     slug: 'antakshari',
@@ -262,7 +264,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-B verified (rules, 2-5p 4k sim, judge flow, view, 21-vp E2E `phase-d-m5b.spec.ts`)',
   },
   {
     slug: 'emoji-riddle',
@@ -272,7 +275,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-B verified (rules, 64 riddles, 2-5p 4k sim, answer leak, view, 21-vp E2E `phase-d-m5b.spec.ts`)',
   },
   {
     slug: 'raja-chor-sipahi',
@@ -346,7 +350,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-B verified (rules, 2-5p 4k sim, submission leak, view, 21-vp E2E `phase-d-m5b.spec.ts`)',
   },
   {
     slug: 'split-or-steal',
@@ -834,7 +839,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 3,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-B verified (rules, 120 prompts, 3-5p 3k sim, prompt leak, view, 21-vp E2E `phase-d-m5b.spec.ts`)',
   },
   {
     slug: 'taboo',
@@ -854,7 +860,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-B verified (rules, Question Cards bank, 2-5p 4k sim, secret leak, view, 21-vp E2E `phase-d-m5b.spec.ts`)',
   },
   {
     slug: 'atlas',
@@ -864,7 +871,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-B verified (rules, 250+ A-Z places, 2-5p 4k sim, view, 21-vp E2E `phase-d-m5b.spec.ts`)',
   },
   {
     slug: 'book-cricket',
