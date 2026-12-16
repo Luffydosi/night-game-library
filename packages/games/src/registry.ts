@@ -198,7 +198,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-A verified (rules, 2-5p 4k sim, prompt leak, SVG canvas, 21-vp E2E & reconnect `phase-d-m5a.spec.ts`)',
   },
   {
     slug: 'skribbl',
@@ -208,7 +209,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-A verified (rules, 2-5p 4k sim, choice/word leak, SVG canvas, 21-vp E2E `phase-d-m5a.spec.ts`)',
   },
   {
     slug: 'gartic-phone',
@@ -218,7 +220,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-A verified (rules, 2-5p 4k sim, chain leak, SVG draw+album, 21-vp E2E `phase-d-m5a.spec.ts`)',
   },
   {
     slug: 'fake-artist',
@@ -228,7 +231,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 3,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-A verified (rules, 3-5p 3k sim, fake/word/vote leak, SVG canvas, 21-vp E2E `phase-d-m5a.spec.ts`)',
   },
   {
     slug: 'name-place-animal-thing',
@@ -289,7 +293,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 5,
     adaptationMode: 'native',
     isOriginalStar: true,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-A verified (Sec 22, 2-5p 4k sim, secretDetail/guess leak, view, 21-vp E2E `phase-d-m5a.spec.ts`)',
   },
   {
     slug: 'ktane',
@@ -330,7 +335,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 5,
     adaptationMode: 'native',
     isOriginalStar: true,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-A verified (Sec 22, 2-5p 4k sim, dual-grid leak, SVG blueprint, 21-vp E2E `phase-d-m5a.spec.ts`)',
   },
   {
     slug: 'mind-meld',

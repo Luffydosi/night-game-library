@@ -77,6 +77,12 @@ import { CatanView } from './catan/view';
 import { MonopolyView } from './monopoly/view';
 import { CarcassonneView } from './carcassonne/view';
 import { RiskView } from './risk/view';
+import { PictionaryView } from './pictionary/view';
+import { SkribblView } from './skribbl/view';
+import { GarticPhoneView } from './gartic-phone/view';
+import { FakeArtistView } from './fake-artist/view';
+import { BlindArchitectView } from './blind-architect/view';
+import { AlibiView } from './alibi/view';
 
 export const GAME_VIEW_REGISTRY: Map<string, ComponentType<GameViewProps>> = new Map();
 
@@ -151,3 +157,9 @@ GAME_VIEW_REGISTRY.set('catan', CatanView);
 GAME_VIEW_REGISTRY.set('monopoly', MonopolyView);
 GAME_VIEW_REGISTRY.set('carcassonne', CarcassonneView);
 GAME_VIEW_REGISTRY.set('risk', RiskView);
+GAME_VIEW_REGISTRY.set('pictionary', PictionaryView);
+GAME_VIEW_REGISTRY.set('skribbl', SkribblView);
+GAME_VIEW_REGISTRY.set('gartic-phone', GarticPhoneView);
+GAME_VIEW_REGISTRY.set('fake-artist', FakeArtistView);
+GAME_VIEW_REGISTRY.set('blind-architect', BlindArchitectView);
+GAME_VIEW_REGISTRY.set('alibi', AlibiView);

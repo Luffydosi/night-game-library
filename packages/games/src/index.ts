@@ -87,6 +87,12 @@ import { catanGame } from './catan/rules';
 import { monopolyGame } from './monopoly/rules';
 import { carcassonneGame } from './carcassonne/rules';
 import { riskGame } from './risk/rules';
+import { pictionaryGame } from './pictionary/rules';
+import { skribblGame } from './skribbl/rules';
+import { garticPhoneGame } from './gartic-phone/rules';
+import { fakeArtistGame } from './fake-artist/rules';
+import { blindArchitectGame } from './blind-architect/rules';
+import { alibiGame } from './alibi/rules';
 
 export const DEFAULT_GAME_REGISTRY: GameRegistry = createGameRegistry();
 
@@ -161,6 +167,12 @@ registerGame(DEFAULT_GAME_REGISTRY, 'catan', catanGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'monopoly', monopolyGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'carcassonne', carcassonneGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'risk', riskGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'pictionary', pictionaryGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'skribbl', skribblGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'gartic-phone', garticPhoneGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'fake-artist', fakeArtistGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'blind-architect', blindArchitectGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'alibi', alibiGame);
 
 export {
   truthOrDareGame,
@@ -251,4 +263,10 @@ export {
   monopolyGame,
   carcassonneGame,
   riskGame,
+  pictionaryGame,
+  skribblGame,
+  garticPhoneGame,
+  fakeArtistGame,
+  blindArchitectGame,
+  alibiGame,
 };

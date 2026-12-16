@@ -21,9 +21,9 @@ Precedence order: **`AGENTS.md` > later `docs/game-bible.md` > earlier `docs/gam
 
 - **Total bible entries:** 112
 - **Total playable slugs:** 117
-- **ready:** 71
+- **ready:** 77
 - **beta:** 0
-- **todo:** 46
+- **todo:** 40
 - **Last updated:** 2026-12-16
 
 ---
@@ -52,20 +52,20 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 14 | `set` | Set | 6 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D3 complete (unit, 1k sim 2–5p, leak, UI) |
 | 15 | `war` | War | 6 | `cards` | 2 (winner-stays 3–5) | M3 (b) | pass | pass | pass | pass (2p) | pass | pass | `ready` | 26/26 Ace-high, War burns, winner-stays across 3p+, hidden stack leaks & E2E pass |
 | 16 | `rummy` | Rummy (Indian 13-card) | 6 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D2 complete (unit, 1k sim 2–5p, leak, UI) |
-| 17a | `pictionary` | Pictionary *(shared row 17)* | 7 | `draw` | 2–5 (2 teams; 2p co-op) | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
-| 17b | `skribbl` | skribbl.io *(shared row 17)* | 7 | `draw` | 2–5 | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
-| 18 | `gartic-phone` | Gartic Phone | 7 | `draw` | 2–5 | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
-| 19 | `fake-artist` | A Fake Artist Goes to New York | 7 | `draw` | 3–5 (5p native; app-QM option 3–4) | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
+| 17a | `pictionary` | Pictionary *(shared row 17)* | 7 | `draw` | 2–5 (2 teams; 2p co-op) | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-A verified (rules, 2–5p 4k sim, prompt leak, SVG canvas, 21-vp E2E & reconnect `phase-d-m5a.spec.ts`) |
+| 17b | `skribbl` | skribbl.io *(shared row 17)* | 7 | `draw` | 2–5 | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-A verified (rules, 2–5p 4k sim, word leak, SVG canvas, 21-vp E2E `phase-d-m5a.spec.ts`) |
+| 18 | `gartic-phone` | Gartic Phone | 7 | `draw` | 2–5 | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-A verified (rules, 2–5p 4k sim, chain leak, SVG draw/album, 21-vp E2E `phase-d-m5a.spec.ts`) |
+| 19 | `fake-artist` | A Fake Artist Goes to New York | 7 | `draw` | 3–5 (5p native; app-QM option 3–4) | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-A verified (rules, 3–5p 3k sim, secret leak, SVG canvas, 21-vp E2E `phase-d-m5a.spec.ts`) |
 | 20 | `name-place-animal-thing` | Name Place Animal Thing | 7 | `word` | 2–5 | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
 | 21 | `word-chain` | Word Chain | 7 | `word` | 2–5 | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
 | 22 | `antakshari` | Antakshari | 7 | `prompts` | 2–5 | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
 | 23 | `emoji-riddle` | Emoji Riddle | 7 | `word` | 2–5 | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
 | 24 | `raja-chor-sipahi` | Raja, Chor, Sipahi | 7 | `secret` | 3–5 (3/4/5 role sets) | M3 (b) | pass | pass | pass | pass (3p-5p) | pass | pass | `ready` | Official 3/4/5 chit rules; Chor-stealth leaks/3p-5p 1000-sim/5p E2E pass |
-| 25 | `alibi` | ★ Alibi | 7 | `prompts` | 2–5 | M5 (d) | Sec 22 | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
+| 25 | `alibi` | ★ Alibi | 7 | `prompts` | 2–5 | M5 (d) | Sec 22 | pass | pass | pass | pass | pass | `ready` | M5-A verified (Sec 22, 2–5p 4k sim, detail/guess leak, view, 21-vp E2E `phase-d-m5a.spec.ts`) |
 | 26 | `ktane` | Keep Talking and Nobody Explodes | 8 | `secret` | 2–5 (co-op: 1 Defuser, 1–4 Experts) | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
 | 27 | `codenames` | Codenames | 8 | `word` | 4–5 teams (2–3 via Codenames: Duet) | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
 | 28 | `wavelength` | Wavelength | 8 | `secret` | 4–5 teams (2–3 co-op mode) | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
-| 29 | `blind-architect` | ★ Blind Architect | 8 | `draw` | 2–5 (co-op) | M5 (d) | Sec 22 | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
+| 29 | `blind-architect` | ★ Blind Architect | 8 | `draw` | 2–5 (co-op) | M5 (d) | Sec 22 | pass | pass | pass | pass | pass | `ready` | M5-A verified (Sec 22, 2–5p 4k sim, dual-grid leak, SVG blueprint, 21-vp E2E `phase-d-m5a.spec.ts`) |
 | 30 | `mind-meld` | Mind Meld | 8 | `word` | 2–5 (pair/rotate 3–5) | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
 | 31 | `split-or-steal` | Split or Steal | 8 | `secret` | 2 active (rotate 3–5) | M3 (b) | pass | pass | pass | pass (2p) | pass | pass | `ready` | Golden Balls 3-pot split/steal + RoomDO winner-stays rotation across 5p |
 | 32 | `lifeboat-story` | ★ Lifeboat Story | 8 | `prompts` | 2–5 | M3 (b) | Sec 22 | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
