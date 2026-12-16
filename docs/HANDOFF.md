@@ -16,11 +16,10 @@
   - Batch D (verified & ready, 6): `slither-io`, `agar-io`, `mario-kart`, `splatoon`, `zombie-last-stand` (`★`), `among-us`. Passing `m6d.test.ts` (6/6, 1k sims), `m6d.leaks.test.ts` (role/task leak & JSON serialization), and `phase-e-m6d.spec.ts` (4 sessions + 21-viewport matrix + reload/reconnect).
 
 ## In Progress
-- Running full-repo verification gate across all packages, workers, simulations, leaks, cards, and build before final handoff.
+- None — all phases (a)–(e) (`117/117` playable slugs / `112/112` canonical bible entries) are complete and marked `ready`.
 
 ## Next Step
-1. Complete full-repo verification (`pnpm typecheck`, `pnpm test:cards`, `pnpm test:unit`, `pnpm test:leaks`, `pnpm test:sim`, `pnpm test:worker`, `pnpm build`) and commit **Batch M6-D**.
-2. Live Cloudflare production deploy remains ready for GitHub-connected Cloudflare Workers deployment (user configured GitHub integration directly).
+- Ready for production Cloudflare deployment via the GitHub-connected Cloudflare Workers integration (`wrangler.toml`, `migrations/0001_init.sql`..`0003_sync_cards.sql`, `apps/worker`, `apps/web`).
 
 ## Commands to Run
 ```bash

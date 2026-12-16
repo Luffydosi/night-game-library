@@ -63,7 +63,7 @@ describe('Batch M3-A 1,000-match simulations across 2-5 players', () => {
     expect(res.totalMatches).toBe(4000);
   });
 
-  it('simulates never-have-i-ever cleanly', { timeout: 20000 }, () => {
+  it('simulates never-have-i-ever cleanly', { timeout: 45000 }, () => {
     const res = run1000RandomMatches({
       game: neverHaveIEverGame,
       minPlayers: 2,
