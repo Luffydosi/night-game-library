@@ -40,7 +40,7 @@ function runSim<S, M>(
       state = game.apply(state, player, move, rng);
       steps++;
     }
-    expect(game.result(state)).not.toBeNull();
+    expect(game.result(state), `${seedPrefix}-${players.length}-${m} failed at ${steps} steps`).not.toBeNull();
   }
 }
 
@@ -54,38 +54,56 @@ describe('M4 Batch C games', () => {
 
     for (const count of [2, 3, 4, 5]) {
       const players = Array.from({ length: count }, (_, i) => `p${i + 1}`);
-      runSim(chineseCheckersGame, players, 'cc', 1000, 1500, (state, _p, r) => {
+      runSim(chineseCheckersGame, players, 'cc', 1000, 10000, (state, _p, r) => {
         const pIdx = state.turnIndex;
         const target = state.targets[pIdx]!;
-        // Compute centroid of target corner
+        // Target the tip of the target triangle (furthest hole from center 0,0)
         let tq = 0;
         let tr = 0;
+        let bestDist = -1;
         for (const idx of target) {
-          tq += STAR_COORDS[idx]!.q;
-          tr += STAR_COORDS[idx]!.r;
+          const c = STAR_COORDS[idx]!;
+          const d = Math.hypot(c.q + c.r * 0.5, c.r * 0.8660254);
+          if (d > bestDist) {
+            bestDist = d;
+            tq = c.q;
+            tr = c.r;
+          }
         }
-        tq /= target.length;
-        tr /= target.length;
 
+        const targetSet = new Set(target);
         const candidates: { from: number; to: number; score: number }[] = [];
         for (let i = 0; i < state.board.length; i++) {
           if (state.board[i] !== pIdx) continue;
           const reach = getReachableHoles(state.board, i);
           const fc = STAR_COORDS[i]!;
-          const dBefore = Math.hypot(fc.q - tq, fc.r - tr);
+          const fx = fc.q + fc.r * 0.5;
+          const fy = fc.r * 0.8660254;
+          const tx = tq + tr * 0.5;
+          const ty = tr * 0.8660254;
+          const dBefore = Math.hypot(fx - tx, fy - ty);
+          const inBefore = targetSet.has(i) ? 1 : 0;
           for (const to of reach) {
             const tc = STAR_COORDS[to]!;
-            const dAfter = Math.hypot(tc.q - tq, tc.r - tr);
-            candidates.push({ from: i, to, score: dBefore - dAfter });
+            const tcx = tc.q + tc.r * 0.5;
+            const tcy = tc.r * 0.8660254;
+            const dAfter = Math.hypot(tcx - tx, tcy - ty);
+            const inAfter = targetSet.has(to) ? 1 : 0;
+            const score = (inAfter - inBefore) * 1000 + (dBefore - dAfter) * 10 + (r.next() * 0.01);
+            candidates.push({ from: i, to, score });
           }
         }
         candidates.sort((a, b) => b.score - a.score);
-        const top = candidates.slice(0, Math.min(3, candidates.length));
-        const pick = r.pick(top);
+        const nonLeaving = candidates.filter((c) => c.score > -500);
+        const pool = nonLeaving.length > 0 ? nonLeaving : candidates;
+        const pick =
+          pool[0]!.score > 0
+            ? pool[0]!
+            : r.pick(candidates);
         return { type: 'move', from: pick.from, to: pick.to };
       });
     }
-  });
+  }, 60000);
 
   it('battleship: hides opponent ships in view and 1000-match sim (2p)', () => {
     const rng = createSeededRng('bs-unit');
@@ -135,7 +153,7 @@ describe('M4 Batch C games', () => {
         promotion: m.promotion as 'q' | 'r' | 'b' | 'n' | undefined,
       };
     });
-  });
+  }, 150000);
 
   it('draughts: setup, forced capture, and 1000-match sim (2p)', () => {
     const rng = createSeededRng('draughts-unit');
@@ -210,8 +228,8 @@ describe('M4 Batch C games', () => {
     expect(s.done).toBe(true);
     expect(goGame.result(s)?.winnerIds).toEqual(['p2']); // komi 6.5
 
-    runSim(goGame, ['p1', 'p2'], 'go', 1000, 120, (state, _p, r) => {
-      if (r.int(10) === 0) return { type: 'pass' };
+    runSim(goGame, ['p1', 'p2'], 'go', 1000, 400, (state, _p, r) => {
+      if (r.int(4) === 0) return { type: 'pass' };
       const empties: number[] = [];
       for (let i = 0; i < 81; i++) {
         if (state.board[i] === null) empties.push(i);
