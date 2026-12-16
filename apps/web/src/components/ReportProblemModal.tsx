@@ -47,7 +47,17 @@ export function ReportProblemModal({
           height: typeof window !== 'undefined' ? window.innerHeight : 0,
         },
         clientVersion: SERVER_PROTOCOL_VERSION,
-        extraLog: { seq, recentLog: recentLog.slice(-60) },
+        extraLog: {
+          seq,
+          device:
+            typeof navigator !== 'undefined'
+              ? {
+                  platform: navigator.platform || navigator.userAgent.slice(0, 64),
+                  touch: navigator.maxTouchPoints > 0,
+                }
+              : null,
+          recentLog: recentLog.slice(-40),
+        },
       });
       setResultMsg(`Saved report (${res.id}). Thank you!`);
       setNote('');

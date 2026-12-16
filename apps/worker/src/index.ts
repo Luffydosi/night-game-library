@@ -3,6 +3,7 @@ import { authenticateRequest } from './auth/session';
 import type { Env } from './env';
 import { errorJson, json } from './http';
 import { isQuotaError, quotaExceededHttpResponse } from './quota';
+import { applySecurityHeaders, isAllowedWsOrigin } from './security';
 import { RoomDO } from './room/RoomDO';
 import { handleAdminRoutes } from './routes/admin';
 import { handleAuthRoutes } from './routes/auth';
@@ -17,10 +18,16 @@ export { RoomDO };
 
 const worker: ExportedHandler<Env> = {
   async fetch(request: Request, env: Env): Promise<Response> {
-    const url = new URL(request.url);
-    const pathname = url.pathname;
+    const response = await routeWorkerRequest(request, env);
+    return applySecurityHeaders(response);
+  },
+};
 
-    try {
+async function routeWorkerRequest(request: Request, env: Env): Promise<Response> {
+  const url = new URL(request.url);
+  const pathname = url.pathname;
+
+  try {
       if (pathname === '/api/health' && request.method.toUpperCase() === 'GET') {
         return json({
           ok: true,
@@ -29,6 +36,9 @@ const worker: ExportedHandler<Env> = {
       }
 
       if (pathname === '/ws') {
+        if (!isAllowedWsOrigin(request, url)) {
+          return errorJson(403, 'FORBIDDEN_ORIGIN', 'WebSocket origin mismatch');
+        }
         const session = await authenticateRequest(request, env);
         if (!session) {
           return errorJson(401, 'UNAUTHORIZED', 'Authentication required for WebSocket');
@@ -99,7 +109,6 @@ const worker: ExportedHandler<Env> = {
         err instanceof Error ? err.message : 'Unexpected server error'
       );
     }
-  },
-};
+}
 
 export default worker;

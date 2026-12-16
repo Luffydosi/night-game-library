@@ -64,6 +64,7 @@ export interface RoomClientState {
   readonly undoProposal: UndoProposalState | null;
   readonly skipProposal: SkipProposalState | null;
   readonly matchEnded: MatchEndedSummary | null;
+  readonly pausedBy: string | null;
   readonly movePending: boolean;
   readonly recentLog: readonly RoomLogEntry[];
 }
@@ -90,6 +91,7 @@ export function createInitialRoomState(): RoomClientState {
     undoProposal: null,
     skipProposal: null,
     matchEnded: null,
+    pausedBy: null,
     movePending: false,
     recentLog: [],
   };
@@ -240,6 +242,7 @@ export function applyWsServerMessage(
         supersededByDevice: msg.canAct ? null : state.supersededByDevice,
         movePending: false,
         matchEnded: msg.matchId ? state.matchEnded : null,
+        pausedBy: msg.pausedBy ?? null,
         recentLog: appendRingLog(state.recentLog, {
           ts: nowMs,
           kind: 'sync',
@@ -269,6 +272,7 @@ export function applyWsServerMessage(
         serverClockOffsetMs: msg.serverNow - nowMs,
         movePending: false,
         matchEnded: null,
+        pausedBy: msg.pausedBy ?? null,
         lastError: null,
         recentLog: appendRingLog(state.recentLog, {
           ts: nowMs,
@@ -339,10 +343,24 @@ export function applyWsServerMessage(
         }),
       };
 
+    case 'match_paused':
+      return {
+        ...state,
+        pausedBy: msg.paused ? msg.pausedBy : null,
+        turnDeadline: msg.turnDeadline,
+        serverClockOffsetMs: msg.serverNow - nowMs,
+        recentLog: appendRingLog(state.recentLog, {
+          ts: nowMs,
+          kind: msg.paused ? 'match_paused' : 'match_resumed',
+          detail: `match=${msg.matchId} paused=${msg.paused}`,
+        }),
+      };
+
     case 'match_ended':
       return {
         ...state,
         movePending: false,
+        pausedBy: null,
         undoProposal: null,
         skipProposal: null,
         matchEnded: {
@@ -668,6 +686,14 @@ export class RoomWsClient {
 
   clearError(): void {
     this.setState((prev) => ({ ...prev, lastError: null }));
+  }
+
+  abortMatch(): void {
+    this.send({ type: 'match_abort' });
+  }
+
+  pauseMatch(paused: boolean): void {
+    this.send({ type: 'match_pause', paused });
   }
 
   leaveEndedMatch(): void {

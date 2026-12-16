@@ -6,7 +6,7 @@ import {
   type LeaderboardEntryDto,
 } from '@ngl/engines';
 import { listGamesForPlayerCount } from '@ngl/games/registry';
-import { createInviteCode, fetchCustomGames, fetchLeaderboard } from '../net/api';
+import { createInviteCode, fetchCustomGames, fetchLeaderboard, fetchQuotaStatus, type QuotaStatusDto } from '../net/api';
 import type { RoomClientState } from '../net/roomClient';
 import { PlayerBadge } from '../components/PlayerBadge';
 
@@ -32,6 +32,7 @@ export interface LobbyScreenProps {
   ) => void;
   readonly onOpenSubView: (view: LobbySubView) => void;
   readonly onLogout: () => void;
+  readonly onLogoutAll?: () => void;
 }
 
 export function LobbyScreen({
@@ -43,7 +44,9 @@ export function LobbyScreen({
   onStartMatch,
   onOpenSubView,
   onLogout,
+  onLogoutAll,
 }: LobbyScreenProps) {
+  const [quota, setQuota] = useState<QuotaStatusDto | null>(null);
   const [showBeta, setShowBeta] = useState(false);
   const [search, setSearch] = useState('');
   const [difficulty, setDifficulty] = useState<DifficultyLevel>('medium');
@@ -69,6 +72,12 @@ export function LobbyScreen({
   const players = lobby?.players ?? [];
   const connectedCount = players.filter((p) => p.connected).length;
   const effectivePlayerCount = Math.max(2, connectedCount);
+  useEffect(() => {
+    void fetchQuotaStatus()
+      .then((q) => setQuota(q))
+      .catch(() => {});
+  }, [lobby?.sessionGamesPlayed]);
+
   const selfPlayer = players.find((p) => p.userId === user.id);
   const isHost = lobby?.hostUserId === user.id;
 
@@ -160,6 +169,13 @@ export function LobbyScreen({
                 </button>
               </div>
             </div>
+
+            {quota && quota.nearLimit && (
+              <div className="banner banner-warn" style={{ marginBottom: '0.65rem' }}>
+                Free-plan room usage is high today ({quota.requestsToday.toLocaleString()} /{' '}
+                {quota.dailyLimit.toLocaleString()} requests). Consider saving exports or pacing rapid live rounds.
+              </div>
+            )}
 
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem' }}>
               {players.length === 0 ? (
@@ -528,7 +544,7 @@ export function LobbyScreen({
               Signed in as <strong>@{user.username}</strong>. Download a weekly JSON
               backup of matches, cards, capsules, and reports.
             </p>
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', alignItems: 'center' }}>
               <a
                 className="btn"
                 href="/api/admin/export"
@@ -536,9 +552,19 @@ export function LobbyScreen({
               >
                 Weekly DB Export
               </a>
+              {quota && (
+                <span className="badge" title={`UTC Date: ${quota.dateKey}`}>
+                  Quota: {quota.requestsToday.toLocaleString()}/{quota.dailyLimit.toLocaleString()}
+                </span>
+              )}
               <button type="button" className="btn-danger" onClick={onLogout}>
                 Log Out
               </button>
+              {onLogoutAll && (
+                <button type="button" className="btn-compact" onClick={onLogoutAll}>
+                  Log Out All Devices
+                </button>
+              )}
             </div>
           </section>
         </aside>

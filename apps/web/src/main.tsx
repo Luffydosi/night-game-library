@@ -3,6 +3,9 @@ import { createRoot } from 'react-dom/client';
 import './styles/tokens.css';
 import './styles/layout.css';
 import { App } from './App';
+import { installAudioBridge } from './utils/audio';
+
+installAudioBridge();
 
 if (
   typeof window !== 'undefined' &&

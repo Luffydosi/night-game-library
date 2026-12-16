@@ -117,6 +117,8 @@ export type WsClientMessage =
       readonly houseRules?: string;
       readonly reset?: boolean;
     }
+  | { readonly type: 'match_pause'; readonly paused: boolean }
+  | { readonly type: 'match_abort' }
   | { readonly type: 'ping' };
 
 export type WsServerMessage =
@@ -140,6 +142,7 @@ export type WsServerMessage =
       readonly role: string | null;
       readonly canAct: boolean;
       readonly selfNonvegOk: boolean;
+      readonly pausedBy?: string | null;
     }
   | { readonly type: 'lobby_update'; readonly lobby: LobbyPublicState }
   | {
@@ -148,6 +151,15 @@ export type WsServerMessage =
       readonly game: string;
       readonly view: unknown;
       readonly seq: number;
+      readonly turnDeadline: number | null;
+      readonly serverNow: number;
+      readonly pausedBy?: string | null;
+    }
+  | {
+      readonly type: 'match_paused';
+      readonly matchId: string;
+      readonly pausedBy: string | null;
+      readonly paused: boolean;
       readonly turnDeadline: number | null;
       readonly serverNow: number;
     }

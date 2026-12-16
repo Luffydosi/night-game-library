@@ -4,33 +4,30 @@
 **Quality Audit Status:** **0 `ready`** / **117 `beta`** / **0 `todo`** under [docs/QUALITY.md](./QUALITY.md) (baseline functional engines existed at `4322d20`).
 
 ## Done
-- **M0–M6 Functional Baseline (`4322d20`)**: All 117 playable slugs (112 canonical bible entries), D1/DO Room, 11,900 question cards, unit/leak/sim/worker/21-viewport E2E baseline.
-- **Step 1 — Honest Audit & Asset Inventory (`docs/audit.md`, `docs/assets.md`)**:
-  - Audited all 117 games honestly row-by-row (`exists, rules, visuals, phone, network, tests, status`).
-  - Identified 24 Tailwind-broken slugs (`22` view files using Tailwind classes without Tailwind installed), `35` views with emoji characters, `7` missing `docs/rules/<slug>.md` files (`★` originals), incomplete rule sections, missing `onTimeout`/`forfeit` handlers, missing lazy-loading (`1,022.69 kB` eager bundle), missing shell Pause/Rematch/Quit/How-to-Play/Sound/Vibration controls, Worker security/noindex/quota/restore gaps, and `0` screenshot evidence.
-  - Created `docs/assets.md` documenting runtime dependencies (`react` MIT, `chess.js` BSD-2-Clause, `matter-js` MIT; `pnpm audit --prod` = 0 vulns), fonts, content packs, and vectors.
+- **M0–M6 Functional Baseline (`4322d20`)**: All 117 playable slugs (112 canonical bible entries), D1/DO Room, 11,900 question cards.
+- **Step 1 (`5027f3e`)**: Honest `docs/audit.md` (117 rows), `docs/assets.md`, updated `docs/status.md`.
+- **Step 2 (Shared Platform Hardening & UX)**:
+  - Converted all 117 views in `packages/games/src/views.ts` into **115 lazy Vite code-split chunks** (`488.51 kB` main bundle / `149.66 kB` gzipped, down from `1,022.69 kB` eager).
+  - Created procedural Web Audio SFX engine (`apps/web/src/utils/audio.ts`, `packages/games/src/shared/sfx.ts`) with separate **Sound** and **Vibration** toggles in `GameShell`.
+  - Added server-synced **Pause/Resume** (`match_pause` in `RoomDO`, freezing `turn_deadline` & `liveLoop`), **Quit** confirmation (`match_abort`), **Rematch** button, and game-specific **How to Play** rules (`packages/games/src/rulesSummary.ts` + `scripts/sync-rules-summary.mjs`).
+  - Enforced `.play-surface` touch-action/overscroll lock + `prefers-reduced-motion` CSS rules.
+  - Added Worker security hardening: `/ws` `Origin` validation, `64 KiB` WebSocket payload cap, `CSP` + `X-Robots-Tag: noindex, nofollow` + `X-Frame-Options` + `Referrer-Policy` headers, `apps/web/public/robots.txt`, `POST /api/auth/logout-all` + Lobby button, `GET /api/admin/quota` + Lobby quota meter, `POST /api/admin/restore`, and redacted error telemetry in `reports.ts`.
 
 ## In Progress
-- **Step 2 — Shared Platform Hardening (`lazy loading`, `GameShell` Pause/Rematch/Quit/How-to-Play, Web Audio SFX + Vibration toggles, Zoom/Scroll lock, Worker security/Origin/CSP/robots/logout-all/quota/restore)**.
+- **Step 3 — Network Fault, Duplicate Move, Same-Account, DO Restart, Security & DB Restore Tests**.
 
 ## Next Step
-1. Refactor `packages/games/src/views.ts` / `apps/web/src/games/registry.ts` to per-game `React.lazy()` code splitting.
-2. Add procedural Web Audio SFX (`apps/web/src/utils/audio.ts`) with separate Sound & Vibration switches, zoom/scroll lock during active play, reduced-motion styling, and per-game How-to-Play + Pause/Resume + Rematch + Quit in `GameShell` + `RoomDO`.
-3. Add Worker/web security (`Origin` check on `/ws`, 64 KiB WS payload cap, CSP/`X-Robots-Tag`, `robots.txt`, `POST /api/auth/logout-all`, quota indicator + DB restore test) and network-fault tests.
+1. Add automated Worker tests in `apps/worker/src/routes/routes.test.ts` and `room.test.ts` verifying: `Origin` 403 rejection, security & `noindex` HTTP headers, `robots.txt`, `POST /api/auth/logout-all`, `GET /api/admin/quota`, `POST /api/admin/restore` full round-trip after D1 clear, report telemetry redaction, `PAYLOAD_TOO_LARGE`, `match_pause`/`resume` deadline freezing, and `match_abort`.
+2. Add `tests/e2e/network-resilience.spec.ts` verifying: 300ms latency, 5% network drop simulation, 30s offline + auto-reconnect, page reload mid-turn, `visibilitychange` screen-lock resume, two devices on the same account (older device cleanly superseded/view-only), initial load timing on throttled network, and interactive tap latency (<100ms).
+3. Check `pnpm.overrides` / `pnpm audit --prod`.
 
 ## Commands to Run
 ```bash
 pnpm typecheck
-pnpm test:cards
-pnpm test:unit
-pnpm test:leaks
-pnpm test:sim
-pnpm test:worker
 pnpm build
-pnpm audit --prod
+pnpm test:worker
+node scripts/run-e2e.mjs tests/e2e/network-resilience.spec.ts
 ```
 
 ## Known Problems / Notes
-- **Pre-existing repo state:** `cards.json` was removed in working tree earlier (`D cards.json`) after migrating into `packages/content/cards/*.json`; do not commit unrelated deletion without verifying, keep staging explicit (`git add docs/...`).
-- **Case sensitivity:** 15 M4 views in `packages/games/src/*/View.tsx` have capital `V`; preserve exact casing in imports for Linux compatibility.
-- **Dev advisories:** `pnpm audit --prod` reports 0 vulnerabilities; devDependencies (`@cloudflare/vitest-pool-workers` / `wrangler`) report 22 `undici`/`sharp`/`zod`/`ws` advisories.
+- All 117 games remain `beta` until Rules Docs (`Step 4`), Tailwind/Visual/Video-Game Fidelity fixes (`Step 5-6`), and 5-viewport screenshots in `docs/evidence/` (`Step 7`) are completed and inspected.

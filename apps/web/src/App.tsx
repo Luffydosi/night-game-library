@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { AuthUserDto } from '@ngl/engines';
-import { fetchAuthStatus, logoutAccount } from './net/api';
+import { fetchAuthStatus, logoutAccount, logoutAllDevices } from './net/api';
 import {
   createInitialRoomState,
   RoomWsClient,
@@ -75,6 +75,13 @@ export function App() {
   const handleLogout = async () => {
     client.disconnect();
     await logoutAccount().catch(() => {});
+    setUser(null);
+    setSubView('lobby');
+  };
+
+  const handleLogoutAll = async () => {
+    client.disconnect();
+    await logoutAllDevices().catch(() => {});
     setUser(null);
     setSubView('lobby');
   };
@@ -276,6 +283,14 @@ export function App() {
           onVoteSkip={(accept) => client.voteSkip(accept)}
           onProposeUndo={() => client.proposeUndo()}
           onVoteUndo={(accept) => client.voteUndo(accept)}
+          onTogglePause={(paused) => client.pauseMatch(paused)}
+          onAbortMatch={() => client.abortMatch()}
+          onRematch={() => {
+            const gameSlug = room.game ?? room.lobby?.selectedGame;
+            if (gameSlug) {
+              client.startMatch(gameSlug, room.lobby?.selectedSettings);
+            }
+          }}
           onLeaveToLobby={() => client.leaveEndedMatch()}
         >
           <ActiveGameView
@@ -320,6 +335,7 @@ export function App() {
           onStartMatch={(game, settings) => client.startMatch(game, settings)}
           onOpenSubView={setSubView}
           onLogout={() => void handleLogout()}
+          onLogoutAll={() => void handleLogoutAll()}
         />
       )}
     </div>

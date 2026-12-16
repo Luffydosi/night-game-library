@@ -193,6 +193,25 @@ export function logoutAccount(): Promise<{ ok: boolean }> {
   return requestJson<{ ok: boolean }>('/api/auth/logout', { method: 'POST' });
 }
 
+export function logoutAllDevices(): Promise<{ ok: boolean; revokedAllDevices: boolean }> {
+  return requestJson<{ ok: boolean; revokedAllDevices: boolean }>(
+    '/api/auth/logout-all',
+    { method: 'POST' }
+  );
+}
+
+export interface QuotaStatusDto {
+  dateKey: string;
+  requestsToday: number;
+  dailyLimit: number;
+  warningThreshold: number;
+  nearLimit: boolean;
+}
+
+export function fetchQuotaStatus(): Promise<QuotaStatusDto> {
+  return requestJson<QuotaStatusDto>('/api/admin/quota');
+}
+
 export async function createInviteCode(): Promise<{ inviteCode: string }> {
   const res = await requestJson<{ inviteCode?: string; code?: string }>(
     '/api/invites',

@@ -2,6 +2,7 @@ import type { ProblemReportRequest } from '@ngl/engines';
 import type { AuthenticatedSession } from '../auth/session';
 import type { Env } from '../env';
 import { errorJson, json, parseJsonBody } from '../http';
+import { sanitizeReportExtraLog } from '../security';
 
 export async function handleReportRoutes(
   request: Request,
@@ -43,7 +44,7 @@ export async function handleReportRoutes(
       matchId: typeof body.matchId === 'string' ? body.matchId : null,
       clientVersion: typeof body.clientVersion === 'string' ? body.clientVersion : null,
       viewport: body.viewport ?? null,
-      extraLog: body.extraLog ?? null,
+      extraLog: sanitizeReportExtraLog(body.extraLog),
       roomSnapshot,
     };
 

@@ -39,6 +39,15 @@ import { CustomCardGame, type CustomGameRuntimeSettings } from './customGame';
 import { resolveRegisteredGame } from './gameRegistry';
 
 const DISCONNECT_HOLD_MS = 120_000; // 2 minutes
+const MAX_WS_MESSAGE_BYTES = 65_536;
+const textEncoder = new TextEncoder();
+
+interface MatchPauseState {
+  matchId: string;
+  pausedBy: string;
+  pausedAt: number;
+  remainingMs: number | null;
+}
 const CHAT_HISTORY_LIMIT = 200;
 const LIVE_RING_BUFFER_LIMIT = 300;
 const LIVE_TICK_INTERVAL_MS = 50; // 20 Hz
@@ -491,12 +500,15 @@ export class RoomDO extends DurableObject<Env> {
     let seq = 0;
     let turnDeadline: number | null = null;
     let matchPlayers: string[] | null = null;
+    const paused = this.getKv<MatchPauseState | null>('matchPauseJson', null);
+    let pausedBy: string | null = null;
 
     if (activeMatch && (activeMatch.status === 'active' || activeMatch.status === 'live_active')) {
       matchId = activeMatch.match_id;
       gameSlug = activeMatch.game;
       seq = activeMatch.seq;
       turnDeadline = activeMatch.turn_deadline;
+      pausedBy = paused && paused.matchId === matchId ? paused.pausedBy : null;
 
       if (activeMatch.status === 'live_active' && this.liveGameImpl && this.liveState) {
         view = this.liveGameImpl.view(this.liveState, att.userId);
@@ -531,6 +543,7 @@ export class RoomDO extends DurableObject<Env> {
       role: this.computeRoleForUser(att.userId, lobby, matchPlayers),
       canAct,
       selfNonvegOk: playerRow?.nonveg_ok === 1,
+      pausedBy,
     };
   }
 
@@ -838,6 +851,7 @@ export class RoomDO extends DurableObject<Env> {
     this.setKv('activeMatchId', null);
     this.setKv('pendingUndoJson', null);
     this.setKv('pendingSkipJson', null);
+    this.setKv('matchPauseJson', null);
 
     const nightPoints = computeNightPoints(players, result);
 
@@ -1019,6 +1033,27 @@ export class RoomDO extends DurableObject<Env> {
   override async fetch(request: Request): Promise<Response> {
     const url = new URL(request.url);
 
+    if (url.pathname === '/internal/quota') {
+      const today = getUtcDateKey();
+      const limit = getDailyQuotaLimit(this.env.DAILY_QUOTA_LIMIT);
+      const current = this.getKv<{ date: string; count: number }>('dailyUsageJson', {
+        date: today,
+        count: 0,
+      });
+      const requestsToday = current.date === today ? current.count : 0;
+      const warningThreshold = Math.floor(limit * 0.8);
+      return new Response(
+        JSON.stringify({
+          dateKey: today,
+          requestsToday,
+          dailyLimit: limit,
+          warningThreshold,
+          nearLimit: requestsToday >= warningThreshold,
+        }),
+        { headers: { 'Content-Type': 'application/json' } }
+      );
+    }
+
     if (url.pathname === '/internal/report-snapshot') {
       const matchIdParam = url.searchParams.get('matchId');
       const activeMatch = this.getActiveMatchRow();
@@ -1151,7 +1186,9 @@ export class RoomDO extends DurableObject<Env> {
     this.ctx.acceptWebSocket(server, [userId]);
     server.serializeAttachment(attachment);
 
-    if (this.liveMatchId && this.liveGameImpl && this.liveState && !this.liveTimer) {
+    const pauseState = this.getKv<MatchPauseState | null>('matchPauseJson', null);
+    const isPausedLive = Boolean(pauseState && pauseState.matchId === this.liveMatchId);
+    if (this.liveMatchId && this.liveGameImpl && this.liveState && !this.liveTimer && !isPausedLive) {
       this.startLiveLoop();
     }
 
@@ -1183,6 +1220,15 @@ export class RoomDO extends DurableObject<Env> {
         type: 'error',
         code: 'INVALID_MESSAGE',
         message: 'Expected JSON text message',
+      });
+      return;
+    }
+
+    if (message.length > MAX_WS_MESSAGE_BYTES || textEncoder.encode(message).byteLength > MAX_WS_MESSAGE_BYTES) {
+      this.sendWs(ws, {
+        type: 'error',
+        code: 'PAYLOAD_TOO_LARGE',
+        message: `WebSocket payload exceeds ${MAX_WS_MESSAGE_BYTES} byte limit`,
       });
       return;
     }
@@ -1588,6 +1634,10 @@ export class RoomDO extends DurableObject<Env> {
         if (!this.liveGameImpl || !this.liveState || !this.liveMatchId) {
           return;
         }
+        const pauseState = this.getKv<MatchPauseState | null>('matchPauseJson', null);
+        if (pauseState && pauseState.matchId === this.liveMatchId) {
+          return;
+        }
         const now = Date.now();
         const lastAt = this.liveLastInputAt.get(userId) ?? 0;
         if (now - lastAt < 33) {
@@ -1684,6 +1734,17 @@ export class RoomDO extends DurableObject<Env> {
             type: 'move_rejected',
             moveId: msg.moveId,
             reason: 'NO_ACTIVE_MATCH',
+          });
+          return;
+        }
+
+        const pauseState = this.getKv<MatchPauseState | null>('matchPauseJson', null);
+        if (pauseState && pauseState.matchId === activeMatch.match_id) {
+          this.sendWs(ws, {
+            type: 'move_rejected',
+            moveId: msg.moveId,
+            reason: 'MATCH_PAUSED',
+            seq: activeMatch.seq,
           });
           return;
         }
@@ -1988,6 +2049,134 @@ export class RoomDO extends DurableObject<Env> {
             status: 'pending',
           });
         }
+        return;
+      }
+
+      case 'match_pause': {
+        const activeMatch = this.getActiveMatchRow();
+        if (!activeMatch || (activeMatch.status !== 'active' && activeMatch.status !== 'live_active')) {
+          return;
+        }
+        const now = Date.now();
+        const existingPause = this.getKv<MatchPauseState | null>('matchPauseJson', null);
+
+        if (msg.paused) {
+          if (existingPause && existingPause.matchId === activeMatch.match_id) {
+            return;
+          }
+          const remainingMs =
+            activeMatch.turn_deadline !== null
+              ? Math.max(1_000, activeMatch.turn_deadline - now)
+              : null;
+          this.setKv('matchPauseJson', {
+            matchId: activeMatch.match_id,
+            pausedBy: userId,
+            pausedAt: now,
+            remainingMs,
+          } satisfies MatchPauseState);
+
+          if (this.liveTimer) {
+            clearTimeout(this.liveTimer);
+            this.liveTimer = null;
+          }
+          this.ctx.storage.sql.exec(
+            'UPDATE match_state SET turn_deadline = NULL, updated_at = ? WHERE match_id = ?',
+            now,
+            activeMatch.match_id
+          );
+          this.broadcastMessage({
+            type: 'match_paused',
+            matchId: activeMatch.match_id,
+            pausedBy: userId,
+            paused: true,
+            turnDeadline: null,
+            serverNow: now,
+          });
+          await this.scheduleNextAlarm();
+          return;
+        }
+
+        if (!existingPause || existingPause.matchId !== activeMatch.match_id) {
+          return;
+        }
+        const restoredDeadline =
+          activeMatch.status === 'active' && existingPause.remainingMs !== null
+            ? now + existingPause.remainingMs
+            : null;
+        this.setKv('matchPauseJson', null);
+        this.ctx.storage.sql.exec(
+          'UPDATE match_state SET turn_deadline = ?, updated_at = ? WHERE match_id = ?',
+          restoredDeadline,
+          now,
+          activeMatch.match_id
+        );
+        if (activeMatch.status === 'live_active' && this.liveGameImpl && this.liveState && !this.liveTimer) {
+          this.startLiveLoop();
+        }
+        this.broadcastMessage({
+          type: 'match_paused',
+          matchId: activeMatch.match_id,
+          pausedBy: null,
+          paused: false,
+          turnDeadline: restoredDeadline,
+          serverNow: now,
+        });
+        await this.scheduleNextAlarm();
+        return;
+      }
+
+      case 'match_abort': {
+        const activeMatch = this.getActiveMatchRow();
+        if (!activeMatch || (activeMatch.status !== 'active' && activeMatch.status !== 'live_active')) {
+          return;
+        }
+        const resolved = await this.resolveGameBySlug(activeMatch.game);
+        const settings = JSON.parse(activeMatch.settings_json) as Record<string, unknown>;
+        const stateObj =
+          activeMatch.status === 'live_active' && this.liveState
+            ? this.liveState
+            : (JSON.parse(activeMatch.state_json) as unknown);
+        const players = Array.isArray((stateObj as { players?: unknown })?.players)
+          ? ((stateObj as { players: string[] }).players)
+          : this.getActiveLobbyPlayers().map((p) => p.user_id);
+
+        if (resolved && resolved.game.validate(stateObj, userId, { type: 'forfeit' }) === null) {
+          const nextState = resolved.game.apply(stateObj, userId, { type: 'forfeit' }, createCryptoRng());
+          const nextSeq =
+            activeMatch.status === 'live_active' ? this.liveSeq + 1 : activeMatch.seq + 1;
+          this.ctx.storage.sql.exec(
+            'UPDATE match_state SET state_json = ?, seq = ?, turn_deadline = NULL, updated_at = ? WHERE match_id = ?',
+            JSON.stringify(nextState),
+            nextSeq,
+            Date.now(),
+            activeMatch.match_id
+          );
+          if (activeMatch.status === 'live_active') {
+            this.liveState = nextState;
+            this.liveSeq = nextSeq;
+          }
+          await this.broadcastMatchState(
+            activeMatch.match_id,
+            activeMatch.game,
+            resolved.game,
+            nextState,
+            nextSeq,
+            null
+          );
+          const finalRes = resolved.game.result(nextState) ?? {
+            winnerIds: players.filter((p) => p !== userId),
+            scores: Object.fromEntries(players.map((p) => [p, p === userId ? 0 : 1])),
+          };
+          await this.finalizeMatch(activeMatch.match_id, activeMatch.game, settings, players, finalRes);
+          return;
+        }
+
+        const abortScores = Object.fromEntries(players.map((p) => [p, 0]));
+        await this.finalizeMatch(activeMatch.match_id, activeMatch.game, settings, players, {
+          winnerIds: [],
+          scores: abortScores,
+          nonCompetitive: true,
+        });
         return;
       }
     }

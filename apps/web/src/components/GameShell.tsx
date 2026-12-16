@@ -1,6 +1,14 @@
-import { useEffect, useState, type ReactNode } from 'react';
+import { Suspense, useEffect, useRef, useState, type ReactNode } from 'react';
 import { getGameMetadata } from '@ngl/games/registry';
 import { computeServerRemainingSeconds, type RoomClientState } from '../net/roomClient';
+import {
+  getAudioPrefs,
+  playSfx,
+  setSoundEnabled,
+  setVibrationEnabled,
+  subscribeAudioPrefs,
+  vibrate,
+} from '../utils/audio';
 import { PlayerBadge } from './PlayerBadge';
 import { ChatDrawer, ChatPanel } from './ChatDrawer';
 import { TutorialModal } from './TutorialModal';
@@ -20,6 +28,9 @@ export interface GameShellProps {
   readonly onVoteSkip: (accept: boolean) => void;
   readonly onProposeUndo: () => void;
   readonly onVoteUndo: (accept: boolean) => void;
+  readonly onTogglePause?: (paused: boolean) => void;
+  readonly onAbortMatch?: () => void;
+  readonly onRematch?: () => void;
   readonly onLeaveToLobby?: () => void;
 }
 
@@ -37,14 +48,36 @@ export function GameShell({
   onVoteSkip,
   onProposeUndo,
   onVoteUndo,
+  onTogglePause,
+  onAbortMatch,
+  onRematch,
   onLeaveToLobby,
 }: GameShellProps) {
   const [chatOpen, setChatOpen] = useState(false);
   const [tutorialOpen, setTutorialOpen] = useState(false);
   const [reportOpen, setReportOpen] = useState(false);
+  const [confirmQuit, setConfirmQuit] = useState(false);
+  const [audioPrefs, setAudioPrefs] = useState(() => getAudioPrefs());
+  const lastOutcomeSoundRef = useRef<string | null>(null);
   const [remainingSec, setRemainingSec] = useState<number | null>(() =>
     computeServerRemainingSeconds(room.turnDeadline, room.serverClockOffsetMs)
   );
+
+  useEffect(() => subscribeAudioPrefs(() => setAudioPrefs(getAudioPrefs())), []);
+
+  useEffect(() => {
+    if (!room.matchEnded) {
+      lastOutcomeSoundRef.current = null;
+      return;
+    }
+    if (lastOutcomeSoundRef.current === room.matchEnded.matchId) return;
+    lastOutcomeSoundRef.current = room.matchEnded.matchId;
+    const winners = room.matchEnded.result.winnerIds ?? [];
+    const didWin =
+      room.matchEnded.result.coopWin === true || winners.includes(currentUserId);
+    playSfx(didWin ? 'win' : 'lose');
+    vibrate(didWin ? [25, 40, 25] : 30);
+  }, [room.matchEnded, currentUserId]);
 
   useEffect(() => {
     const update = () => {
@@ -98,6 +131,34 @@ export function GameShell({
             <button
               type="button"
               className="btn-compact"
+              aria-pressed={audioPrefs.soundEnabled}
+              onClick={() => setSoundEnabled(!audioPrefs.soundEnabled)}
+              title={audioPrefs.soundEnabled ? 'Mute sound effects' : 'Enable sound effects'}
+            >
+              {audioPrefs.soundEnabled ? 'Sound On' : 'Muted'}
+            </button>
+            <button
+              type="button"
+              className="btn-compact"
+              aria-pressed={audioPrefs.vibrationEnabled}
+              onClick={() => setVibrationEnabled(!audioPrefs.vibrationEnabled)}
+              title={audioPrefs.vibrationEnabled ? 'Disable vibration' : 'Enable vibration'}
+            >
+              {audioPrefs.vibrationEnabled ? 'Vibe On' : 'Vibe Off'}
+            </button>
+            {onTogglePause && !room.matchEnded && (
+              <button
+                type="button"
+                className={room.pausedBy ? 'btn-warn btn-compact' : 'btn-compact'}
+                disabled={!room.canAct}
+                onClick={() => onTogglePause(!room.pausedBy)}
+              >
+                {room.pausedBy ? 'Resume' : 'Pause'}
+              </button>
+            )}
+            <button
+              type="button"
+              className="btn-compact"
               onClick={() => setTutorialOpen(true)}
             >
               How to Play
@@ -109,6 +170,38 @@ export function GameShell({
             >
               Report a problem
             </button>
+            {onAbortMatch && !room.matchEnded && (
+              confirmQuit ? (
+                <span style={{ display: 'inline-flex', gap: '0.25rem' }}>
+                  <button
+                    type="button"
+                    className="btn-danger btn-compact"
+                    onClick={() => {
+                      setConfirmQuit(false);
+                      onAbortMatch();
+                    }}
+                  >
+                    Confirm Quit
+                  </button>
+                  <button
+                    type="button"
+                    className="btn-compact"
+                    onClick={() => setConfirmQuit(false)}
+                  >
+                    Stay
+                  </button>
+                </span>
+              ) : (
+                <button
+                  type="button"
+                  className="btn-compact"
+                  disabled={!room.canAct}
+                  onClick={() => setConfirmQuit(true)}
+                >
+                  Quit
+                </button>
+              )
+            )}
             {onLeaveToLobby && (
               <button
                 type="button"
@@ -268,16 +361,28 @@ export function GameShell({
                 />
               ))}
             </div>
-            {onLeaveToLobby && (
-              <div style={{ marginTop: '0.6rem', display: 'flex', justifyContent: 'flex-end' }}>
-                <button
-                  type="button"
-                  className="btn-primary"
-                  style={{ minHeight: '44px' }}
-                  onClick={onLeaveToLobby}
-                >
-                  Back to Lobby
-                </button>
+            {(onRematch || onLeaveToLobby) && (
+              <div style={{ marginTop: '0.6rem', display: 'flex', justifyContent: 'flex-end', flexWrap: 'wrap', gap: '0.5rem' }}>
+                {onRematch && room.lobby?.hostUserId === currentUserId && (
+                  <button
+                    type="button"
+                    className="btn-teal"
+                    style={{ minHeight: '44px' }}
+                    onClick={onRematch}
+                  >
+                    Rematch
+                  </button>
+                )}
+                {onLeaveToLobby && (
+                  <button
+                    type="button"
+                    className="btn-primary"
+                    style={{ minHeight: '44px' }}
+                    onClick={onLeaveToLobby}
+                  >
+                    Back to Lobby
+                  </button>
+                )}
               </div>
             )}
           </div>
@@ -296,7 +401,39 @@ export function GameShell({
             overflowY: 'auto',
           }}
         >
-          {children}
+          <div
+            className="play-surface"
+            style={{
+              width: '100%',
+              flex: '1 1 auto',
+              minHeight: 0,
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: room.matchEnded ? 'flex-start' : 'center',
+            }}
+          >
+            {room.pausedBy && !room.matchEnded && (
+              <div className="pause-overlay" role="dialog" aria-label="Match paused">
+                <strong style={{ fontSize: 'var(--text-lg)' }}>Match Paused</strong>
+                <span style={{ color: 'var(--text-secondary)', fontSize: 'var(--text-sm)' }}>
+                  Timers and movement are frozen for everyone.
+                </span>
+                {onTogglePause && room.canAct && (
+                  <button
+                    type="button"
+                    className="btn-primary"
+                    onClick={() => onTogglePause(false)}
+                  >
+                    Resume Match
+                  </button>
+                )}
+              </div>
+            )}
+            <Suspense fallback={<div className="empty-state">Loading game board…</div>}>
+              {children}
+            </Suspense>
+          </div>
         </div>
       </main>
 
@@ -330,7 +467,7 @@ export function GameShell({
       <TutorialModal
         open={tutorialOpen}
         onClose={() => setTutorialOpen(false)}
-        gameMeta={meta}
+        gameMeta={meta ?? null}
       />
 
       <ReportProblemModal

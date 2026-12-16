@@ -15,6 +15,14 @@
     "./views": {
       "types": "./src/views.ts",
       "default": "./src/views.ts"
+    },
+    "./rulesSummary": {
+      "types": "./src/rulesSummary.ts",
+      "default": "./src/rulesSummary.ts"
+    },
+    "./shared/sfx": {
+      "types": "./src/shared/sfx.ts",
+      "default": "./src/shared/sfx.ts"
     }
   },
   "dependencies": {

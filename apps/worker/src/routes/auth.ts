@@ -561,6 +561,24 @@ export async function handleAuthRoutes(
     );
   }
 
+  if (pathname === '/api/auth/logout-all' && method === 'POST') {
+    const session = await authenticateRequest(request, env);
+    if (!session) {
+      return errorJson(401, 'UNAUTHORIZED', 'Authentication required');
+    }
+    await env.DB.prepare('DELETE FROM sessions WHERE user_id = ?')
+      .bind(session.user.id)
+      .run();
+    return json(
+      { ok: true, revokedAllDevices: true },
+      {
+        headers: {
+          'Set-Cookie': buildClearSessionCookieHeader(request),
+        },
+      }
+    );
+  }
+
   if (pathname === '/api/invites' && method === 'POST') {
     const session = await authenticateRequest(request, env);
     if (!session) {

@@ -13,6 +13,8 @@ export default defineConfig({
       '@ngl/engines': path.resolve(rootDir, 'packages/engines/src/index.ts'),
       '@ngl/games/registry': path.resolve(rootDir, 'packages/games/src/registry.ts'),
       '@ngl/games/views': path.resolve(rootDir, 'packages/games/src/views.ts'),
+      '@ngl/games/rulesSummary': path.resolve(rootDir, 'packages/games/src/rulesSummary.ts'),
+      '@ngl/games/shared/sfx': path.resolve(rootDir, 'packages/games/src/shared/sfx.ts'),
       '@ngl/games': path.resolve(rootDir, 'packages/games/src/index.ts'),
       '@ngl/content/utils': path.resolve(rootDir, 'packages/content/src/utils.ts'),
       '@ngl/content': path.resolve(rootDir, 'packages/content/src/index.ts'),
