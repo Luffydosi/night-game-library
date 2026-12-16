@@ -1,4 +1,4 @@
-import type { Game, GameEvent } from '@ngl/engines';
+import type { Game } from '@ngl/engines';
 import { buildScoreResult } from '../shared/scoreResult';
 
 export interface DotsAndBoxesState {
@@ -17,11 +17,7 @@ export interface DotsAndBoxesMove {
   index: number;
 }
 
-export const dotsAndBoxesGame: Game<DotsAndBoxesState, DotsAndBoxesMove> = {
-  slug: 'dots-and-boxes',
-  name: 'Dots and Boxes',
-  minPlayers: 2,
-  maxPlayers: 5,
+export const dotsAndBoxesGame: Game<DotsAndBoxesState, DotsAndBoxesMove, Record<string, never>> = {
   setup: (players) => ({
     players: [...players],
     hEdges: Array<number | null>(20).fill(null),

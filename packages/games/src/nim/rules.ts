@@ -1,4 +1,4 @@
-import type { Game, GameEvent } from '@ngl/engines';
+import type { Game } from '@ngl/engines';
 import { buildScoreResult } from '../shared/scoreResult';
 
 export interface NimState {
@@ -15,11 +15,7 @@ export interface NimMove {
   count: number;
 }
 
-export const nimGame: Game<NimState, NimMove> = {
-  slug: 'nim',
-  name: 'Nim',
-  minPlayers: 2,
-  maxPlayers: 5,
+export const nimGame: Game<NimState, NimMove, Record<string, never>> = {
   setup: (players) => ({
     players: [...players],
     heaps: [1, 3, 5, 7],

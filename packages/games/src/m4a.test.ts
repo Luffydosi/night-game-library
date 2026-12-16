@@ -10,7 +10,7 @@ import {
 } from './index';
 
 function runSim<S, M>(
-  game: Game<S, M>,
+  game: Game<S, M, Record<string, never>>,
   playerCount: number,
   matches: number,
   maxSteps: number,
@@ -18,7 +18,7 @@ function runSim<S, M>(
 ) {
   const players = Array.from({ length: playerCount }, (_, i) => `p${i + 1}`);
   for (let m = 0; m < matches; m++) {
-    const rng = createSeededRng(`${game.slug}-${playerCount}-${m}`);
+    const rng = createSeededRng(`sim-${playerCount}-${m}`);
     let state = game.setup(players, {}, rng);
     let steps = 0;
     let res: GameResult | null = game.result(state);

@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { createSeededRng, type Rng } from '@ngl/engines';
 import {
   bookCricketGame,
   liarsDiceGame,
@@ -10,9 +11,9 @@ import {
 
 function runSim(
   game: {
-    setup: (players: string[]) => any;
+    setup: (players: string[], s: any, rng: Rng) => any;
     validate: (state: any, player: string, move: any) => string | null;
-    apply: (state: any, player: string, move: any) => any;
+    apply: (state: any, player: string, move: any, rng: Rng) => any;
     view: (state: any, viewer: string) => any;
     result: (state: any) => any;
   },
@@ -20,7 +21,8 @@ function runSim(
   pickMove: (state: any, player: string) => any,
   maxSteps = 2000
 ) {
-  let state = game.setup(players);
+  const rng = createSeededRng(`m4b-${players.length}`);
+  let state = game.setup(players, {}, rng);
   let steps = 0;
   while (!state.done && steps < maxSteps) {
     const current = state.players[state.turnIndex];
@@ -29,7 +31,7 @@ function runSim(
     if (err) {
       throw new Error(`Invalid move ${JSON.stringify(move)} for ${current}: ${err}`);
     }
-    state = game.apply(state, current, move);
+    state = game.apply(state, current, move, rng);
     steps++;
   }
   expect(state.done).toBe(true);
@@ -40,10 +42,11 @@ function runSim(
 
 describe('M4 Batch B games', () => {
   it('snakes-and-ladders: ladder, snake, overshoot, and 1000-match sim (2..5p)', () => {
-    let s = snakesAndLaddersGame.setup(['p1', 'p2']);
-    s = snakesAndLaddersGame.apply(s, 'p1', { type: 'roll', die: 1 });
+    const rng = createSeededRng('snakes');
+    let s = snakesAndLaddersGame.setup(['p1', 'p2'], {}, rng);
+    s = snakesAndLaddersGame.apply(s, 'p1', { type: 'roll', die: 1 }, rng);
     expect(s.positions[0]).toBe(38); // ladder 1->38
-    s = snakesAndLaddersGame.apply(s, 'p2', { type: 'roll', die: 6 });
+    s = snakesAndLaddersGame.apply(s, 'p2', { type: 'roll', die: 6 }, rng);
     expect(s.positions[1]).toBe(6);
 
     for (const count of [2, 3, 4, 5]) {
@@ -55,10 +58,11 @@ describe('M4 Batch B games', () => {
   });
 
   it('ludo: yard entry on 6, move, and 1000-match sim (2..4p)', () => {
-    let s = ludoGame.setup(['p1', 'p2']);
-    s = ludoGame.apply(s, 'p1', { type: 'roll', die: 6 });
+    const rng = createSeededRng('ludo');
+    let s = ludoGame.setup(['p1', 'p2'], {}, rng);
+    s = ludoGame.apply(s, 'p1', { type: 'roll', die: 6 }, rng);
     expect(s.phase).toBe('move');
-    s = ludoGame.apply(s, 'p1', { type: 'move', tokenIndex: 0 });
+    s = ludoGame.apply(s, 'p1', { type: 'move', tokenIndex: 0 }, rng);
     expect(s.tokens[0]![0]).toBe(0);
 
     for (const count of [2, 3, 4]) {
@@ -86,10 +90,11 @@ describe('M4 Batch B games', () => {
   });
 
   it('pig-dice: roll 1 loses turnTotal, hold banks score, and 1000-match sim (2..5p)', () => {
-    let s = pigDiceGame.setup(['p1', 'p2']);
-    s = pigDiceGame.apply(s, 'p1', { type: 'roll', die: 5 });
+    const rng = createSeededRng('pig');
+    let s = pigDiceGame.setup(['p1', 'p2'], {}, rng);
+    s = pigDiceGame.apply(s, 'p1', { type: 'roll', die: 5 }, rng);
     expect(s.turnTotal).toBe(5);
-    s = pigDiceGame.apply(s, 'p1', { type: 'hold' });
+    s = pigDiceGame.apply(s, 'p1', { type: 'hold' }, rng);
     expect(s.scores[0]).toBe(5);
     expect(s.turnIndex).toBe(1);
 
@@ -107,9 +112,10 @@ describe('M4 Batch B games', () => {
   });
 
   it('liars-dice: hides other players dice in view and 1000-match sim (2..5p)', () => {
-    const s = liarsDiceGame.setup(['p1', 'p2', 'p3']);
-    const v1 = liarsDiceGame.view(s, 'p1');
-    const v2 = liarsDiceGame.view(s, 'p2');
+    const rng = createSeededRng('liars');
+    const s = liarsDiceGame.setup(['p1', 'p2', 'p3'], {}, rng);
+    const v1 = liarsDiceGame.view(s, 'p1') as any;
+    const v2 = liarsDiceGame.view(s, 'p2') as any;
     expect(v1.myDice).toEqual(s.dice[0]);
     expect(v2.myDice).toEqual(s.dice[1]);
     expect(JSON.stringify(v1)).not.toContain(JSON.stringify(s.dice[1]));
@@ -135,7 +141,8 @@ describe('M4 Batch B games', () => {
   });
 
   it('tambola: valid 3x9 tickets and 1000-match sim (2..5p)', () => {
-    const s = tambolaGame.setup(['p1', 'p2']);
+    const rng = createSeededRng('tambola');
+    const s = tambolaGame.setup(['p1', 'p2'], {}, rng);
     expect(s.tickets[0]!.flat().filter((x) => x !== null).length).toBe(15);
 
     for (const count of [2, 3, 4, 5]) {
@@ -147,10 +154,11 @@ describe('M4 Batch B games', () => {
   });
 
   it('book-cricket: scoring, outs, and 1000-match sim (2..5p)', () => {
-    let s = bookCricketGame.setup(['p1', 'p2']);
-    s = bookCricketGame.apply(s, 'p1', { type: 'bat', page: 14 });
+    const rng = createSeededRng('book');
+    let s = bookCricketGame.setup(['p1', 'p2'], {}, rng);
+    s = bookCricketGame.apply(s, 'p1', { type: 'bat', page: 14 }, rng);
     expect(s.runs[0]).toBe(4);
-    s = bookCricketGame.apply(s, 'p1', { type: 'bat', page: 20 });
+    s = bookCricketGame.apply(s, 'p1', { type: 'bat', page: 20 }, rng);
     expect(s.wickets[0]).toBe(1);
 
     for (const count of [2, 3, 4, 5]) {

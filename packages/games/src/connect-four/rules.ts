@@ -1,4 +1,4 @@
-import type { Game, GameEvent } from '@ngl/engines';
+import type { Game } from '@ngl/engines';
 import { buildScoreResult } from '../shared/scoreResult';
 
 export interface ConnectFourState {
@@ -49,12 +49,8 @@ export function createConnectFourGame(
   cols: number,
   minPlayers: number,
   maxPlayers: number,
-): Game<ConnectFourState, ConnectFourMove> {
+): Game<ConnectFourState, ConnectFourMove, Record<string, never>> {
   return {
-    slug,
-    name,
-    minPlayers,
-    maxPlayers,
     setup: (players) => ({
       players: [...players],
       rows,

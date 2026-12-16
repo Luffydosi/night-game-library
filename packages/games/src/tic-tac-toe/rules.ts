@@ -1,4 +1,4 @@
-import type { Game, GameEvent } from '@ngl/engines';
+import type { Game } from '@ngl/engines';
 import { buildScoreResult } from '../shared/scoreResult';
 
 export interface TicTacToeState {
@@ -48,12 +48,8 @@ export function createTicTacToeGame(
   size: number,
   minPlayers: number,
   maxPlayers: number,
-): Game<TicTacToeState, TicTacToeMove> {
+): Game<TicTacToeState, TicTacToeMove, Record<string, never>> {
   return {
-    slug,
-    name,
-    minPlayers,
-    maxPlayers,
     setup: (players) => ({
       players: [...players],
       size,
