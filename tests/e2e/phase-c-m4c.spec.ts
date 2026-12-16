@@ -57,7 +57,7 @@ async function playBattleshipToEnd(pages: Page[], s1Page: Page) {
     if (await isGameDone(s1Page)) break;
     const active = await getActivePage(pages);
     if (active) {
-      const cell = active.locator('button[data-cell]:not([disabled])').first();
+      const cell = active.locator('[data-cell]:not([data-fired="true"])').first();
       if ((await cell.count()) > 0) {
         await cell.click();
       }

@@ -232,7 +232,7 @@ export function GameShell({
         </section>
 
         <section className="gs-actions" aria-label="Match controls">
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem', alignItems: 'center' }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem', alignItems: 'center', width: '100%' }}>
             {actionsBar}
             {supportsSkip && (
               <button
@@ -253,6 +253,30 @@ export function GameShell({
               >
                 Undo by Vote
               </button>
+            )}
+            {room.matchEnded && (onRematch || onLeaveToLobby) && (
+              <div style={{ marginLeft: 'auto', display: 'flex', flexWrap: 'wrap', gap: '0.45rem' }}>
+                {onRematch && room.lobby?.hostUserId === currentUserId && (
+                  <button
+                    type="button"
+                    className="btn-teal"
+                    style={{ minHeight: '44px' }}
+                    onClick={onRematch}
+                  >
+                    Rematch
+                  </button>
+                )}
+                {onLeaveToLobby && (
+                  <button
+                    type="button"
+                    className="btn-primary"
+                    style={{ minHeight: '44px' }}
+                    onClick={onLeaveToLobby}
+                  >
+                    Back to Lobby
+                  </button>
+                )}
+              </div>
             )}
           </div>
         </section>
@@ -361,30 +385,6 @@ export function GameShell({
                 />
               ))}
             </div>
-            {(onRematch || onLeaveToLobby) && (
-              <div style={{ marginTop: '0.6rem', display: 'flex', justifyContent: 'flex-end', flexWrap: 'wrap', gap: '0.5rem' }}>
-                {onRematch && room.lobby?.hostUserId === currentUserId && (
-                  <button
-                    type="button"
-                    className="btn-teal"
-                    style={{ minHeight: '44px' }}
-                    onClick={onRematch}
-                  >
-                    Rematch
-                  </button>
-                )}
-                {onLeaveToLobby && (
-                  <button
-                    type="button"
-                    className="btn-primary"
-                    style={{ minHeight: '44px' }}
-                    onClick={onLeaveToLobby}
-                  >
-                    Back to Lobby
-                  </button>
-                )}
-              </div>
-            )}
           </div>
         )}
 

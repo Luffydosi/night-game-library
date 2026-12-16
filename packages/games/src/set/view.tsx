@@ -1,5 +1,7 @@
 import { useState } from 'react';
 import type { GameViewProps } from '../views';
+import { getDisplayName } from '../shared/BoardArt';
+import { playGameSfx, vibrateGame } from '../shared/sfx';
 import type { SetCard, SetMove } from './rules';
 
 const COLOR_HEX: Record<SetCard['color'], string> = {
@@ -19,35 +21,37 @@ function SetShapeSvg({ card }: { card: SetCard }) {
         : 'transparent';
 
   const shapeEl = (idx: number) => {
-    const x = idx * 24 + 6;
+    const x = idx * 26 + 6;
     if (card.shape === 'oval') {
-      return <rect key={idx} x={x} y={6} width={16} height={32} rx={8} fill={fill} stroke={color} strokeWidth={2.5} />;
+      return <rect key={idx} x={x} y={6} width={18} height={34} rx={9} fill={fill} stroke={color} strokeWidth={2.6} />;
     }
     if (card.shape === 'diamond') {
       return (
         <polygon
           key={idx}
-          points={`${x + 8},5 ${x + 16},22 ${x + 8},39 ${x},22`}
+          points={`${x + 9},5 ${x + 18},23 ${x + 9},41 ${x},23`}
           fill={fill}
           stroke={color}
-          strokeWidth={2.5}
+          strokeWidth={2.6}
+          strokeLinejoin="round"
         />
       );
     }
     return (
       <path
         key={idx}
-        d={`M${x + 4},7 C${x + 16},12 ${x + 2},28 ${x + 12},37 C${x + 4},35 ${x + 12},18 ${x + 2},9 Z`}
+        d={`M${x + 4},7 C${x + 17},12 ${x + 2},29 ${x + 13},39 C${x + 4},37 ${x + 13},18 ${x + 2},9 Z`}
         fill={fill}
         stroke={color}
-        strokeWidth={2.5}
+        strokeWidth={2.6}
+        strokeLinejoin="round"
       />
     );
   };
 
-  const width = card.count * 24 + 4;
+  const width = card.count * 26 + 4;
   return (
-    <svg viewBox={`0 0 ${width} 44`} className="h-10 w-auto">
+    <svg viewBox={`0 0 ${width} 46`} style={{ height: 42, width: 'auto', maxWidth: '100%' }} aria-hidden="true">
       <defs>
         <pattern id={patternId} width="4" height="4" patternUnits="userSpaceOnUse">
           <line x1="0" y1="0" x2="0" y2="4" stroke={color} strokeWidth="2" />
@@ -58,7 +62,7 @@ function SetShapeSvg({ card }: { card: SetCard }) {
   );
 }
 
-export function SetView({ view, onSendMove }: GameViewProps) {
+export function SetView({ view, lobby, onSendMove }: GameViewProps) {
   const v = view as {
     players: string[];
     table: SetCard[];
@@ -71,6 +75,7 @@ export function SetView({ view, onSendMove }: GameViewProps) {
 
   const toggle = (id: string) => {
     if (v.done) return;
+    playGameSfx('tap');
     setSelected((prev) => {
       if (prev.includes(id)) return prev.filter((x) => x !== id);
       if (prev.length >= 3) return [prev[1]!, prev[2]!, id];
@@ -80,26 +85,28 @@ export function SetView({ view, onSendMove }: GameViewProps) {
 
   const submitSet = () => {
     if (selected.length !== 3) return;
+    playGameSfx('card');
+    vibrateGame(16);
     onSendMove({ type: 'claim_set', cardIds: [selected[0]!, selected[1]!, selected[2]!] } satisfies SetMove);
     setSelected([]);
   };
 
   return (
-    <div className="flex flex-col gap-3 p-3 text-slate-100">
-      <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-300">
-        <span>Stock: {v.stockCount}</span>
-        <span>{v.lastAction}</span>
+    <div className="game-stage-col" style={{ justifyContent: 'center' }}>
+      <div className="banner" style={{ width: '100%' }}>
+        <span>
+          <strong>SET</strong> · Stock: {v.stockCount} · {v.lastAction}
+        </span>
+        <span style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem' }}>
+          {v.players.map((p) => (
+            <span key={p} className="badge">
+              {getDisplayName(lobby, p)}: {v.scores[p] ?? 0}
+            </span>
+          ))}
+        </span>
       </div>
 
-      <div className="flex flex-wrap gap-2 text-xs">
-        {v.players.map((p) => (
-          <span key={p} className="rounded bg-slate-800 px-2 py-1">
-            {p}: <strong>{v.scores[p] ?? 0}</strong>
-          </span>
-        ))}
-      </div>
-
-      <div className="grid grid-cols-3 gap-2 sm:grid-cols-4">
+      <div className="set-grid grid grid-cols-3">
         {v.table.map((card) => {
           const isSel = selected.includes(card.id);
           return (
@@ -107,9 +114,19 @@ export function SetView({ view, onSendMove }: GameViewProps) {
               key={card.id}
               type="button"
               onClick={() => toggle(card.id)}
-              className={`flex items-center justify-center rounded-lg border p-2 transition ${
-                isSel ? 'border-amber-400 bg-slate-800 ring-2 ring-amber-400' : 'border-slate-700 bg-slate-900'
-              }`}
+              aria-pressed={isSel}
+              aria-label={`${card.count} ${card.shading} ${card.color} ${card.shape}`}
+              style={{
+                minHeight: 58,
+                padding: '0.4rem 0.25rem',
+                borderRadius: 12,
+                background: isSel ? '#fefce8' : '#ffffff',
+                border: isSel ? '3px solid #f59e0b' : '2px solid #cbd5e1',
+                boxShadow: isSel ? '0 0 0 2px rgba(245,158,11,0.45), 0 6px 14px rgba(0,0,0,0.35)' : '0 4px 10px rgba(0,0,0,0.28)',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+              }}
             >
               <SetShapeSvg card={card} />
             </button>
@@ -118,14 +135,16 @@ export function SetView({ view, onSendMove }: GameViewProps) {
       </div>
 
       {!v.done && (
-        <button
-          type="button"
-          disabled={selected.length !== 3}
-          onClick={submitSet}
-          className="rounded-lg bg-amber-500 px-4 py-2 text-sm font-semibold text-slate-950 disabled:opacity-40"
-        >
-          Claim Set ({selected.length}/3)
-        </button>
+        <div className="wrap-controls">
+          <button
+            type="button"
+            className="btn-primary"
+            disabled={selected.length !== 3}
+            onClick={submitSet}
+          >
+            Claim Set ({selected.length}/3)
+          </button>
+        </div>
       )}
     </div>
   );

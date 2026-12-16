@@ -14,7 +14,7 @@ import { CustomGameScreen } from './screens/CustomGameScreen';
 import { TimeCapsuleScreen } from './screens/TimeCapsuleScreen';
 import { PhysicalScorePadScreen } from './screens/PhysicalScorePadScreen';
 import { GameShell } from './components/GameShell';
-import { getGameView } from './games/registry';
+import { getGameView, preloadGameView } from './games/registry';
 
 export function App() {
   useVisualViewport();
@@ -32,9 +32,34 @@ export function App() {
     createInitialRoomState()
   );
   const [subView, setSubView] = useState<LobbySubView>('lobby');
+  const [loadedGameSlug, setLoadedGameSlug] = useState<string | null>(null);
 
   const inActiveMatch = Boolean(user && room.matchId && room.game);
   useWakeLock(inActiveMatch);
+
+  useEffect(() => {
+    const selected = room.lobby?.selectedGame;
+    if (selected) {
+      void preloadGameView(selected).catch(() => {});
+    }
+  }, [room.lobby?.selectedGame]);
+
+  useEffect(() => {
+    const slug = room.game;
+    if (!slug) {
+      setLoadedGameSlug(null);
+      return;
+    }
+    let active = true;
+    void preloadGameView(slug)
+      .catch(() => {})
+      .finally(() => {
+        if (active) setLoadedGameSlug(slug);
+      });
+    return () => {
+      active = false;
+    };
+  }, [room.game]);
 
   useEffect(() => {
     const unsubscribe = client.subscribe(setRoom);
@@ -155,7 +180,8 @@ export function App() {
     );
   }
 
-  const ActiveGameView = room.game ? getGameView(room.game) : null;
+  const matchViewReady = Boolean(inActiveMatch && room.game && loadedGameSlug === room.game);
+  const ActiveGameView = matchViewReady && room.game ? getGameView(room.game) : null;
 
   return (
     <div className="app-container">
@@ -270,8 +296,9 @@ export function App() {
         </header>
       )}
 
-      {inActiveMatch && room.matchId && room.game && ActiveGameView ? (
-        <GameShell
+      {inActiveMatch && room.matchId && room.game ? (
+        ActiveGameView ? (
+          <GameShell
           room={room}
           currentUserId={user.id}
           activeTurnPlayerId={activeTurnPlayerId}
@@ -307,6 +334,11 @@ export function App() {
             onProposeUndo={() => client.proposeUndo()}
           />
         </GameShell>
+        ) : (
+          <div className="loading-stage" role="status" style={{ padding: '1rem', textAlign: 'center' }}>
+            Preparing game board…
+          </div>
+        )
       ) : subView === 'cards' ? (
         <CardEditorScreen onBack={() => setSubView('lobby')} />
       ) : subView === 'custom' ? (
