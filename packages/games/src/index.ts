@@ -72,6 +72,13 @@ import { othelloGame, getOthelloFlips, hasOthelloMove } from './othello/rules';
 import { backgammonGame, getLegalBackgammonMoves } from './backgammon/rules';
 import { mancalaGame } from './mancala/rules';
 import { goGame } from './go/rules';
+import { gomokuGame } from './gomoku/rules';
+import { nineMensMorrisGame } from './nine-mens-morris/rules';
+import { hexGame } from './hex/rules';
+import { quoridorGame } from './quoridor/rules';
+import { blokusGame } from './blokus/rules';
+import { dominoesGame } from './dominoes/rules';
+import { sequenceGame } from './sequence/rules';
 
 export const DEFAULT_GAME_REGISTRY: GameRegistry = createGameRegistry();
 
@@ -131,6 +138,13 @@ registerGame(DEFAULT_GAME_REGISTRY, 'othello', othelloGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'backgammon', backgammonGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'mancala', mancalaGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'go', goGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'gomoku', gomokuGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'nine-mens-morris', nineMensMorrisGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'hex', hexGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'quoridor', quoridorGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'blokus', blokusGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'dominoes', dominoesGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'sequence', sequenceGame);
 
 export {
   truthOrDareGame,
@@ -206,4 +220,11 @@ export {
   getLegalBackgammonMoves,
   mancalaGame,
   goGame,
+  gomokuGame,
+  nineMensMorrisGame,
+  hexGame,
+  quoridorGame,
+  blokusGame,
+  dominoesGame,
+  sequenceGame,
 };

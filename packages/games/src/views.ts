@@ -62,6 +62,13 @@ import { OthelloView } from './othello/View';
 import { BackgammonView } from './backgammon/View';
 import { MancalaView } from './mancala/View';
 import { GoView } from './go/View';
+import { GomokuView } from './gomoku/View';
+import { NineMensMorrisView } from './nine-mens-morris/View';
+import { HexView } from './hex/View';
+import { QuoridorView } from './quoridor/View';
+import { BlokusView } from './blokus/View';
+import { DominoesView } from './dominoes/View';
+import { SequenceView } from './sequence/View';
 
 export const GAME_VIEW_REGISTRY: Map<string, ComponentType<GameViewProps>> = new Map();
 
@@ -121,3 +128,10 @@ GAME_VIEW_REGISTRY.set('othello', OthelloView);
 GAME_VIEW_REGISTRY.set('backgammon', BackgammonView);
 GAME_VIEW_REGISTRY.set('mancala', MancalaView);
 GAME_VIEW_REGISTRY.set('go', GoView);
+GAME_VIEW_REGISTRY.set('gomoku', GomokuView);
+GAME_VIEW_REGISTRY.set('nine-mens-morris', NineMensMorrisView);
+GAME_VIEW_REGISTRY.set('hex', HexView);
+GAME_VIEW_REGISTRY.set('quoridor', QuoridorView);
+GAME_VIEW_REGISTRY.set('blokus', BlokusView);
+GAME_VIEW_REGISTRY.set('dominoes', DominoesView);
+GAME_VIEW_REGISTRY.set('sequence', SequenceView);

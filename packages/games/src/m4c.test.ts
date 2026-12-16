@@ -100,7 +100,7 @@ describe('M4 Batch C games', () => {
           pool[0]!.score > 0
             ? pool[0]!
             : r.pick(candidates);
-        return { type: 'move', from: pick.from, to: pick.to };
+        return { type: 'move' as const, from: pick.from, to: pick.to };
       });
     }
   }, 60000);

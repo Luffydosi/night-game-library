@@ -731,7 +731,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 4,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 4,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-D verified (rules, 1000-match sim, view, E2E)',
   },
   {
     slug: 'scrabble',
@@ -753,7 +754,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 4,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 4,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-D verified (rules, 1000-match sim, view, E2E)',
   },
   {
     slug: 'jenga',
@@ -932,7 +934,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 2,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 2,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-D verified (rules, 1000-match sim, view, E2E)',
   },
   {
     slug: 'nine-mens-morris',
@@ -943,7 +946,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 2,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 2,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-D verified (rules, 1000-match sim, view, E2E)',
   },
   {
     slug: 'hex',
@@ -954,7 +958,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 2,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 2,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-D verified (rules, 1000-match sim, view, E2E)',
   },
   {
     slug: 'quoridor',
@@ -965,7 +970,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 4,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 4,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-D verified (rules, 1000-match sim, view, E2E)',
   },
   {
     slug: 'blokus',
@@ -976,7 +982,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 4,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 4,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-D verified (rules, 1000-match sim, view, E2E)',
   },
   {
     slug: 'ticket-to-ride',
