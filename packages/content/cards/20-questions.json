@@ -1,0 +1,6302 @@
+[
+  {
+    "id": "20-questions-easy-veg-prompt-x001",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Coffee Mug",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x002",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Umbrella",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x003",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Bicycle",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x004",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Toothbrush",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x005",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Penguin",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x006",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Golden Retriever",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x007",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Giraffe",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x008",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Octopus",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x009",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Pineapple Pizza",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x010",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Ice Cream Cone",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x011",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Croissant",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x012",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Popcorn",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x013",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Movie Theater",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x014",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Public Library",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x015",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Airport",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x016",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Bakery",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x017",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Backpack",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x018",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Alarm Clock",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x019",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Elephant",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x020",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Watermelon",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x021",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Sunglasses",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x022",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Pillow",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x023",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Beach",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x024",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Dolphin",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x025",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Chocolate Chip Cookie",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x026",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Guitar",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x027",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Flashlight",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x028",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Amusement Park",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x029",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Kangaroo",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x030",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] French Fries",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x031",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Frying Pan",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x032",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Wristwatch",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x033",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Train Station",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x034",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Koala",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x035",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Pancake",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x036",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Headphones",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x037",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Stapler",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x038",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Flamingo",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x039",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Mango",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x040",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Aquarium",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x041",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Toaster",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x042",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Telescope",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x043",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Teapot",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x044",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Skateboard",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x045",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Hammock",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x046",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Puzzle Box",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x047",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Harmonica",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x048",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Compass",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x049",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Cactus",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x050",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Sandcastle",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x051",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Popcorn Machine",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x052",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Thermometer",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x053",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Bookend",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x054",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Raincoat",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x055",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Lantern",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x056",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Origami Crane",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x057",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Bonsai Tree",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x058",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Paper Airplane",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x059",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Snowman",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x060",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Wind Chime",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x061",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Watering Can",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x062",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Magnifying Glass",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x063",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Chessboard",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x064",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Suitcase",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x065",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Pinwheel",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x066",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Sourdough Loaf",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x067",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Mango Smoothie",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x068",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Churro",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x069",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Dumpling",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x070",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Cheesecake",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x071",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Dolphin Pod",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x072",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Snow Owl",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x073",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Sea Turtle",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x074",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Firefly",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x075",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Hedgehog",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x076",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Mountain Goat",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x077",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Monarch Butterfly",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x078",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Otter",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x079",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Treehouse",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x080",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Bookstore",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x081",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Ferris Wheel",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x082",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Botanical Garden",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x083",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Street Market",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x084",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Picnic Blanket",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x085",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Campfire",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x086",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Hammock Chair",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x087",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Roller Skates",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x088",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Polaroid Camera",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x089",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Vinyl Record",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x090",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Fountain Pen",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x091",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Waffle",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x092",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Avocado Toast",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x093",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Boba Tea",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x094",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Gelato",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x095",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Saffron",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x096",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Honeycomb",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x097",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Raindrop",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x098",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Shooting Star",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x099",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Lighthouse",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-veg-prompt-x100",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Wooden Bridge",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x001",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] First Coffee Date",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x002",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Secret Admirer Note",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x003",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Shared Umbrella in Rain",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x004",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Movie Night Cuddle",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x005",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Holding Hands Walking",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x006",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Rooftop Sunset",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x007",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Oversized Hoodie Borrowed",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x008",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Midnight Phone Call",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x009",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Flirty Wink",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x010",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Bouquet of Roses",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x011",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Bookstore Meet-Cute",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x012",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Slow Dance in Kitchen",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x013",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Heartbeat Butterfly Feeling",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x014",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Cute Goodnight Text",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x015",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Shared Earphones",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x016",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Polaroid Booth Kiss",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x017",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Car-Hood Stargazing",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x018",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Handwritten Love Letter",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x019",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Matching Coffee Orders",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x020",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Surprise Picnic",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x021",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Nervous First Hello",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x022",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Playful Shoulder Bump",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x023",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Cheek Kiss Goodbye",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x024",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Date-Night Playlist",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x025",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Candlelit Pasta Dinner",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x026",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Airport Welcome Hug",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x027",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Forehead Kiss",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x028",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Lingering Eye Contact",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x029",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Compliment on Smile",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x030",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Cozy Diner Booth",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x031",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Double-Texting Shamelessly",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x032",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Rain-Soaked Walk",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x033",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Secret Crush Playlist",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x034",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Fairground Ferris Wheel",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x035",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Gelato Shared Spoon",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x036",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Flirty Pickup Line",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x037",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Favorite Perfume Scent",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x038",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Window Seat Sunset",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x039",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Heart-Shaped Lock",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x040",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Late-Night Fries Together",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x041",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Sunset Walk",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x042",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Shared Scarf",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x043",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Coffee Meet-Cute",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x044",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] First Wink",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x045",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Warm Scarf",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x046",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Blush Reaction",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x047",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Love Song",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x048",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Cute Text",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x049",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Diner Milkshake",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x050",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Rainy Hug",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x051",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Park Bench Talk",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x052",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Flirty Banter",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x053",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Midnight Call",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x054",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Date Menu",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x055",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Movie Popcorn",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x056",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Warm Smile",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x057",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Car Ride Playlist",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x058",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Soft Laugh",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x059",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] First Flower",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x060",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Secret Crush",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x061",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Window Seat Gaze",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x062",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Bookshop Browse",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x063",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Coffee Order Remembered",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x064",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Chilly Hands Warmed",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x065",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Candid Photo",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x066",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Sweet Postcard",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x067",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Museum Walk",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x068",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Night Market Stroll",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x069",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Soft Whisper",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x070",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Surprise Ticket",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x071",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Matching Hoodies",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x072",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Sunday Brunch",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x073",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Acoustic Serenade",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x074",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Elevator Smile",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x075",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Ferry Breeze",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x076",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Birthday Note",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x077",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Art Gallery Date",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x078",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Warm Tea Cup",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x079",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Late Tram Ride",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x080",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Starlight Pier",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x081",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Playful Dare",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x082",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Gentle Tease",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x083",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Sweet Voice Note",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x084",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Sunset Ferry",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x085",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Cozy Booth",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x086",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Raindrop Umbrella",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x087",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Evening Jog Together",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x088",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Warm Embrace",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x089",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Sparkling Toast",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x090",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Goodnight Hug",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x091",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Hidden Note",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x092",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Lucky Coin",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x093",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Shared Umbrella",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x094",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Cinema Back Seat",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x095",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Winter Scarf Swap",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x096",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Autumn Park Bench",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x097",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Morning Bakery Run",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x098",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Late-Night Gelato",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x099",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Romance] Flirty Emoji",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-easy-nonveg-prompt-x100",
+    "game": "20-questions",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Date] Warm Handshake",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x001",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Pressure Cooker",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x002",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Swiss Army Knife",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x003",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Escalator",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x004",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Compass",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x005",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Platypus",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x006",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Chameleon",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x007",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Red Panda",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x008",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Praying Mantis",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x009",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Escape Room",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x010",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Lighthouse",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x011",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Botanical Greenhouse",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x012",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Submarine",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x013",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Sourdough Starter",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x014",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Wasabi",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x015",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Crème Brûlée",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x016",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Pomegranate",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x017",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Concept] Déjà Vu",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x018",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Concept] Jet Lag",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x019",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Metronome",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x020",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Kaleidoscope",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x021",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Snow Globe",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x022",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Narwhal",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x023",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Observatory",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x024",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Kimchi",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x025",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Abacus",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x026",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Thermos",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x027",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Windmill",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x028",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Sloth",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x029",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Barometer",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x030",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Hammock",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x031",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Treehouse",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x032",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Falafel",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x033",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Binoculars",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x034",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Animal] Meerkat",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x035",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Haunted Mansion",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x036",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Concept] Brain Freeze",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x037",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Waffle Iron",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x038",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Typewriter",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x039",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Hot Air Balloon",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x040",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Food] Espresso Martini (Mocktail)",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x041",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Periscope",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x042",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Hourglass",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x043",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Stethoscope",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x044",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Metronome",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x045",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Treadmill",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x046",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Chandelier",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x047",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Accordion",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x048",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Kite String",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x049",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Thermostat",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x050",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Kaleidoscope",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x051",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Microscope",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x052",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Submarine Hatch",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x053",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Escalator Step",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x054",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Vending Machine",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x055",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Espresso Tamp",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x056",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Barometer",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x057",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Sundial",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x058",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Ferris Cabin",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x059",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Record Player",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x060",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Typewriter Ribbon",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x061",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Saffron Thread",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x062",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Truffle Oil",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x063",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Artichoke",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x064",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Pomegranate Seed",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x065",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Wasabi Root",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x066",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Pretzel Knot",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x067",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Cinnamon Bark",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x068",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Caramel Custard",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x069",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Mango Chutney",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x070",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Chai Kettle",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x071",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Observatory Dome",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x072",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Clock Tower",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x073",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Salt Flat",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x074",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Glacier Lagoon",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x075",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Canyon Bridge",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x076",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Spice Bazaar",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x077",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Planetarium",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x078",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Greenhouse",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x079",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Subway Map",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x080",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Lighthouse Beam",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x081",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Albatross",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x082",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Axolotl",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x083",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Porcupine",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x084",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Capybara",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x085",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Swordfish",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x086",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Dragonfly",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x087",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Pangolin",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x088",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Manta Ray",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x089",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Snow Leopard",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x090",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Barn Owl",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x091",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Time Zone",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x092",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Muscle Memory",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x093",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Jet Stream",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x094",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Paper Trail",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x095",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Echo",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x096",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Mirage",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x097",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Ripple Effect",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x098",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Shortcut",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x099",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Everyday] Detour",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-veg-prompt-x100",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Mystery] Poker Face",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x001",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Awkward Blind Date",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x002",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Ghosting Someone",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x003",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Ex Texting at Midnight",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x004",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Mixed Signals",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x005",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Situationship",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x006",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Elevator Eye Contact",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x007",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Fake Emergency Call Rescue",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x008",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Rebound Date",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x009",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Reading Typing Bubbles",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x010",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Bumping into Ex in Public",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x011",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Friends-to-Lovers Moment",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x012",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Parked-Car Make-Out",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x013",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Covered-Up Hickey",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x014",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Secret Workplace Crush",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x015",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Double Date Tension",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x016",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Unsent Love Draft",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x017",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Calling Wrong Name",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x018",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Stalking Old Photos",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x019",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Slow-Burn Tension",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x020",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Midnight Confessions",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x021",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Wingperson Mission",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x022",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Leaving Party Early Together",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x023",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Checking Story Views",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x024",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Honest Closure Coffee",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x025",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] First-Date Check Split",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x026",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Oversized Borrowed Tee",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x027",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Sneaking Out Past Roommates",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x028",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Second Chance Spark",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x029",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Jealousy Over Comment",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x030",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Love Language Mismatch",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x031",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Flirting Out of Trouble",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x032",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Long-Distance Airport Goodbye",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x033",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Dating App Swipe Regret",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x034",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Heartbeat Skipping",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x035",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Playful Red Flag Warning",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x036",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Sunrise Walk Home",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x037",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Secret Admirer Mystery",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x038",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Make-Up Kiss After Fight",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x039",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Nervous Meet-the-Parents",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x040",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Unexpected Vacation Spark",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x041",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Second Date Pause",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x042",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Read Receipt",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x043",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Typing Indicator",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x044",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Ex Sighting",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x045",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Blind Date Setup",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x046",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Mixed Signal",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x047",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Wingman Bluff",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x048",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Unsent Draft",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x049",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Double Text",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x050",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Playlist Clue",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x051",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Late Reply",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x052",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Phone Face-Down",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x053",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Awkward Hug",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x054",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Truth Dare",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x055",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Curfew Dash",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x056",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Party Balcony",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x057",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Shared Secret",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x058",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Jealous Twinge",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x059",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Rebound Text",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x060",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Borrowed Jacket",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x061",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Midnight Walk",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x062",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Soft Confession",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x063",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Story Stalk",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x064",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Fake Busy Excuse",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x065",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Cute Nickname",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x066",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Parking Lot Talk",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x067",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Airport Goodbye",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x068",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Rainy Taxi",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x069",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Diner Booth",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x070",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Check Split",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x071",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Wedding Plus-One",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x072",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Elevator Silence",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x073",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Office Glance",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x074",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Coffee Spill",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x075",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Smooth Recovery",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x076",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Group Teasing",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x077",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] New Crush",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x078",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Old Flame",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x079",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Honest Talk",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x080",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Sweet Distraction",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x081",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Car-Hood Sit",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x082",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Slow Burn",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x083",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Sudden Spark",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x084",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Warm Tension",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x085",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Cheeky Bet",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x086",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Late-Night Drive",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x087",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Goodnight Call",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x088",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Sunday Morning",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x089",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Morning Coffee",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x090",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Hoodie Thief",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x091",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Voice Memo",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x092",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Candle Flicker",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x093",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Doorway Pause",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x094",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Warm Breath",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x095",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Soft Chin Lift",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x096",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Tangled Hands",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x097",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Shared Blanket",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x098",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Secret Glance",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x099",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Dating] Playful Shove",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-medium-nonveg-prompt-x100",
+    "game": "20-questions",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Tension] Heart Race",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x001",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Concept] Imposter Syndrome",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x002",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Concept] Schrödinger’s Cat",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x003",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Concept] Sunk Cost Fallacy",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x004",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Concept] Nostalgia",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x005",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Event Horizon",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x006",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Bioluminescence",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x007",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Aurora Borealis",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x008",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Butterfly Effect",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x009",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[History] Rosetta Stone",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x010",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[History] Printing Press",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x011",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[History] Sundial",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x012",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[History] Compass Needle",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x013",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Seismograph",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x014",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Astrolabe",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x015",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Pendulum Clock",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x016",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Geiger Counter",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x017",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Mariana Trench",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x018",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] International Space Station",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x019",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Underground Salt Mine",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x020",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Ancient Library",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x021",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Concept] Cognitive Dissonance",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x022",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Concept] Occam’s Razor",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x023",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Concept] Lucid Dream",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x024",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Concept] Quiet Courage",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x025",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Dark Matter",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x026",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Supernova",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x027",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Fibonacci Spiral",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x028",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Echo Chamber",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x029",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Morse Telegraph",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x030",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Periscope",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x031",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Tesla Coil",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x032",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Object] Tuning Fork",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x033",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Bermuda Triangle",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x034",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Place] Machu Picchu",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x035",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Concept] Paradox",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x036",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Concept] Catharsis",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x037",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Refraction Prism",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x038",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Tectonic Fault",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x039",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[History] Silk Road",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x040",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Concept] Synesthesia",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x041",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Occam’s Razor",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x042",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Doppler Effect",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x043",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Butterfly Effect",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x044",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Sunk Cost",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x045",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Cognitive Bias",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x046",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Lucid Dream",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x047",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Tectonic Shift",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x048",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Solar Eclipse",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x049",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Supernova",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x050",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Neutron Star",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x051",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Prism Spectrum",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x052",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Magnetic North",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x053",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Pendulum Swing",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x054",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Catalyst",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x055",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Resonance",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x056",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Equilibrium",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x057",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Symbiosis",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x058",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Metamorphosis",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x059",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Paradox",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x060",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Catharsis",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x061",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Empathy Gap",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x062",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Silent Boundary",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x063",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Moral Compass",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x064",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Quiet Resilience",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x065",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Grief Wave",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x066",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Silver Lining",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x067",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Turning Point",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x068",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Second Wind",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x069",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Leap of Faith",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x070",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Clear Conscience",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x071",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Unspoken Gratitude",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x072",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Inner Peace",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x073",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Time Capsule",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x074",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Memory Anchor",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x075",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Crossroads",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x076",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Blank Slate",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x077",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Hard Truth",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x078",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Mercy",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x079",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Humility",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x080",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Patience",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x081",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Rosetta Stone",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x082",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Antikythera Gear",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x083",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Astrolabe",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x084",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Sextant",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x085",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Chronometer",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x086",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Geiger Counter",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x087",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Barograph",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x088",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Pendulum",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x089",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Coral Bleaching",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x090",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Permafrost",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x091",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Deep Trench",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x092",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Stratosphere",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x093",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Solar Flare",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x094",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Gravity Well",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x095",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Event Horizon",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x096",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Redshift",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x097",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Origami Theorem",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x098",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Golden Ratio",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x099",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Philosophy] Prime Sieve",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-veg-prompt-x100",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "[Science] Fractal Coast",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x001",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Unspoken Heartbreak",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x002",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Rebuilding Broken Trust",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x003",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Emotional Safety",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x004",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Walking Away Still Loving",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x005",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Fear of Vulnerability",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x006",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Right Person Wrong Timing",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x007",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] One Who Got Away",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x008",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Quiet Resentment",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x009",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Choosing Self-Respect",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x010",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Unconditional Acceptance",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x011",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Grieving Lost Future",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x012",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Silent Stonewalling",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x013",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Deep Midnight Honesty",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x014",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Unrequited Devotion",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x015",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Letting Go Gracefully",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x016",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Armor Around Heart",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x017",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Healing Past Scars",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x018",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Fearless Confession",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x019",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Knowing Your Worth",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x020",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Safe Harbor Hug",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x021",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Forgiveness Without Access",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x022",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Outgrowing Comfortable Bond",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x023",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Shared Silence Comfort",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x024",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Honest Compatibility Talk",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x025",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Long-Term Effort",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x026",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Crossing Sacred Boundary",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x027",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Mutual Respect",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x028",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Breaking Toxic Pattern",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x029",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] First True Love",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x030",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Lifelong Loyalty",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x031",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Calm Nervous System",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x032",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Unfiltered Desire Talk",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x033",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Emotional Betrayal",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x034",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Quiet Devotion",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x035",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Second Chance Earned",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x036",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Independence in Love",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x037",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Protecting Couple Peace",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x038",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Honest Closure",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x039",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Unforgettable Soulmate",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x040",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Intimacy] Growing Together",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x041",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Silent Heartbreak",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x042",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Earned Trust",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x043",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Sacred Boundary",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x044",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Shared Grief",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x045",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] True Vulnerability",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x046",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Quiet Devotion",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x047",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Deep Forgiveness",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x048",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Hard Goodbye",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x049",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Unspoken Fear",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x050",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Real Intimacy",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x051",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Emotional Safety",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x052",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Lifelong Patience",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x053",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Self-Respect",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x054",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Clear Closure",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x055",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Past Baggage",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x056",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Fear of Rejection",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x057",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Honest Mirror",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x058",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Mutual Effort",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x059",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Calm Love",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x060",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Timing Gap",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x061",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Broken Promise",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x062",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Healed Heart",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x063",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Gentle Honesty",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x064",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Secret Longing",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x065",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Unconditional Care",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x066",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Soft Armor",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x067",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Tender Repair",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x068",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Loyal Presence",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x069",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Steady Anchor",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x070",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Fierce Protection",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x071",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Shared Silence",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x072",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Raw Truth",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x073",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Cold Distance",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x074",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Warm Reunion",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x075",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Hard Lesson",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x076",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Brave Leap",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x077",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Quiet Grace",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x078",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] True Compatibility",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x079",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Open Palms",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x080",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Deep Recognition",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x081",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Old Scar",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x082",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Fresh Chapter",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x083",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Honest Desire",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x084",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Unfiltered Soul",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x085",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Courageous Love",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x086",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Equal Partnership",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x087",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Graceful Exit",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x088",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Shared Future",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x089",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Sacred Privacy",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x090",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Patient Growth",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x091",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Warm Shelter",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x092",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Steady Heartbeat",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x093",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Honest Conflict",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x094",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Gentle Release",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x095",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Deep Appreciation",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x096",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Pure Presence",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x097",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Longing Glance",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x098",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Earned Peace",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x099",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Heart] Brave Apology",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-hard-nonveg-prompt-x100",
+    "game": "20-questions",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Truth] Lasting Home",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x001",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Silk Blindfold",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x002",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Whipped Cream Taste Test",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x003",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Midnight Skinny-Dip",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x004",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Elevator Door Kiss",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x005",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Strangers-at-Bar Roleplay",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x006",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Hotel Suite Power Outage",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x007",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Cheeky Collar Mark",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x008",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Kitchen Counter Make-Out",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x009",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Rain-Soaked T-Shirt Kiss",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x010",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] 5 a.m. Walk Holding Shoes",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x011",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Safe Word",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x012",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Candlelit Bubble Bath",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x013",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] One Bed Left in Hotel",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x014",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Whispered Naughty Riddle",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x015",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Secret Wedding Balcony",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x016",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Tangled Morning Sheets",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x017",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Ice Cube Tease",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x018",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Risky Back-Row Cinema",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x019",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Unbuttoned Collar Look",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x020",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Bold “Lock the Door” Text",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x021",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Rooftop Pool Trespass",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x022",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Borrowed Oversized Shirt",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x023",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Playful Silk Scarf Tie",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x024",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Breathless Hallway Ambush",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x025",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Spicy Polaroid Vault",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x026",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Steamy Bathroom Mirror Note",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x027",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Slow Neck Kiss",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x028",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Lip-Bite Smirk",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x029",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Midnight Drive Detour",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x030",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Enemies-to-Lovers Snap",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x031",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Under-Table Foot Tease",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x032",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Spicy Voice Memo",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x033",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Cheeky Coat Pocket Note",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x034",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Hot Tub Under Stars",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x035",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Slow Strip-Trivia",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x036",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Passionate Bookshelf Pin",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x037",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Caught by Roommates",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x038",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Tempting Strawberries",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x039",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] 4 a.m. No Sleep Night",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x040",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Unforgettable Afterglow",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x041",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Midnight Balcony",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x042",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Silk Scarf",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x043",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Hotel Keycard",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x044",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Candlelight",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x045",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Elevator Pause",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x046",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Rain-Soaked Walk",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x047",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Whispered Dare",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x048",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Locked Suite",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x049",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Velvet Couch",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x050",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] 5 a.m. Sprint",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x051",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Neck Kiss",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x052",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Slow Tango",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x053",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Collar Tug",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x054",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Waist Pull",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x055",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Blindfold Game",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x056",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Strawberry Taste",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x057",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Mirror Note",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x058",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Borrowed Shirt",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x059",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Power Outage",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x060",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Hot Tub Mist",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x061",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Back-Row Seat",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x062",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Rooftop Pool",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x063",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Cheeky Wink",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x064",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Lip Bite",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x065",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Stairwell Spark",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x066",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Warm Breath",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x067",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Tangled Sheets",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x068",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Spontaneous Drive",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x069",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Hidden Mark",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x070",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Forbidden Crush",
+    "is_reserve": 0
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x071",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Midnight Swim",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x072",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Hard Pull",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x073",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Soft Groan",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x074",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] After-Hours Bar",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x075",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Secret Escape",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x076",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Heart Racing",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x077",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Deep Shiver",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x078",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Naughty Riddle",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x079",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Playful Bet",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x080",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Low Voice",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x081",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Darkened Room",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x082",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Wild Weekend",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x083",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Kitchen Counter",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x084",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Bookshelf Kiss",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x085",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Warm Collarbone",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x086",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Scent Trail",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x087",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Sweet Surrender",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x088",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Reckless Spark",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x089",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Secret Polaroid",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x090",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Coat Pocket Note",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x091",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Stormy Cabin",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x092",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Airport Hotel",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x093",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Wedding Detour",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x094",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Phone Off Rule",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x095",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Dawn Light",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x096",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Breathless Laugh",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x097",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Electric Touch",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x098",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Tempting Smile",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x099",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[AfterHours] Lingering Heat",
+    "is_reserve": 1
+  },
+  {
+    "id": "20-questions-wild-nonveg-prompt-x100",
+    "game": "20-questions",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "[Spicy] Velvet Blindfold",
+    "is_reserve": 1
+  }
+]

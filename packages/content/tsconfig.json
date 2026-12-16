@@ -3,5 +3,5 @@
   "compilerOptions": {
     "types": []
   },
-  "include": ["src/**/*.ts", "cards/**/*.json"]
+  "include": ["src/**/*.ts", "cards/**/*.json", "packs/**/*.json"]
 }

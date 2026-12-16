@@ -6,7 +6,7 @@ import {
   type CardLevel,
   type CardMode,
 } from '@ngl/engines';
-import { normalizeCardText } from '@ngl/content';
+import { normalizeCardText } from '@ngl/content/utils';
 import {
   ApiError,
   createCard,
@@ -23,11 +23,13 @@ const QUESTION_GAMES = [
   'how-well-do-you-know-me',
   'two-truths-one-lie',
   'hot-seat',
+  'fibbage',
   'yes-or-no',
   'this-or-that',
   'paranoia',
-  'hot-takes',
+  'cards-against-humanity',
   'heads-up',
+  'hot-takes',
   '20-questions',
   'compliment-roulette',
   'memory-lane',

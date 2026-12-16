@@ -1,0 +1,6302 @@
+[
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x001",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Childhood food obsession",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x002",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Weirdest pet moment",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x003",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Funny school mishap",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x004",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Strange talent nobody expects",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x005",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Terrible haircut disaster",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x006",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Celebrity sighting or near-miss",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x007",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Bizarre dream story",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x008",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Favorite comfort movie trivia",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x009",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Holiday travel hiccup",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x010",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sports or game night triumph",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x011",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Worst cooking attempt",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x012",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Random item in your bag",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x013",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Childhood imaginary belief",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x014",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Funniest autocorrect fail",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x015",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Weirdest souvenir kept",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x016",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Favorite snack rule",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x017",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Rainy day adventure",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x018",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "First job memory",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x019",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sibling rivalry moment",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x020",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Funny teacher misunderstanding",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x021",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Childhood food obsession (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x022",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Childhood food obsession (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x023",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Childhood food obsession (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x024",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Childhood food obsession (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x025",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Childhood food obsession (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x026",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Weirdest pet moment (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x027",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Weirdest pet moment (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x028",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Weirdest pet moment (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x029",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Weirdest pet moment (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x030",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Weirdest pet moment (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x031",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funny school mishap (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x032",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funny school mishap (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x033",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funny school mishap (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x034",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funny school mishap (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x035",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funny school mishap (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x036",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Strange talent nobody expects (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x037",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Strange talent nobody expects (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x038",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Strange talent nobody expects (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x039",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Strange talent nobody expects (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x040",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Strange talent nobody expects (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x041",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Terrible haircut disaster (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x042",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Terrible haircut disaster (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x043",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Terrible haircut disaster (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x044",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Terrible haircut disaster (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x045",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Terrible haircut disaster (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x046",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Celebrity sighting or near-miss (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x047",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Celebrity sighting or near-miss (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x048",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Celebrity sighting or near-miss (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x049",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Celebrity sighting or near-miss (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x050",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Celebrity sighting or near-miss (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x051",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Bizarre dream story (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x052",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Bizarre dream story (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x053",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Bizarre dream story (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x054",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Bizarre dream story (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x055",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Bizarre dream story (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x056",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Favorite comfort movie trivia (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x057",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Favorite comfort movie trivia (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x058",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Favorite comfort movie trivia (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x059",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Favorite comfort movie trivia (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x060",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Favorite comfort movie trivia (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x061",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Holiday travel hiccup (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x062",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Holiday travel hiccup (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x063",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Holiday travel hiccup (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x064",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Holiday travel hiccup (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x065",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Holiday travel hiccup (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x066",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Sports or game night triumph (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x067",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Sports or game night triumph (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x068",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Sports or game night triumph (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x069",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Sports or game night triumph (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x070",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Sports or game night triumph (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x071",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Worst cooking attempt (how it started)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x072",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Worst cooking attempt (the twist ending)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x073",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Worst cooking attempt (who was there)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x074",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Worst cooking attempt (what went wrong)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x075",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Worst cooking attempt (why you hid it)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x076",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Random item in your bag (the twist ending)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x077",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Random item in your bag (who was there)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x078",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Random item in your bag (what went wrong)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x079",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Random item in your bag (why you hid it)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x080",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Random item in your bag (how it started)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x081",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Childhood imaginary belief (who was there)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x082",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Childhood imaginary belief (what went wrong)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x083",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Childhood imaginary belief (why you hid it)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x084",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Childhood imaginary belief (how it started)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x085",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Childhood imaginary belief (the twist ending)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x086",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funniest autocorrect fail (what went wrong)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x087",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funniest autocorrect fail (why you hid it)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x088",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funniest autocorrect fail (how it started)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x089",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funniest autocorrect fail (the twist ending)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x090",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funniest autocorrect fail (who was there)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x091",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Weirdest souvenir kept (why you hid it)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x092",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Weirdest souvenir kept (how it started)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x093",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Weirdest souvenir kept (the twist ending)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x094",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Weirdest souvenir kept (who was there)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x095",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Weirdest souvenir kept (what went wrong)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x096",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Favorite snack rule (how it started)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x097",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Favorite snack rule (the twist ending)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x098",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Favorite snack rule (who was there)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x099",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Favorite snack rule (what went wrong)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-veg-prompt-x100",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Favorite snack rule (why you hid it)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x001",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "First crush memory",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x002",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Awkward date moment",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x003",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Funniest pickup line heard",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x004",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Secret rom-com habit",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x005",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Cute barista or commuter crush",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x006",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Worst flirting fail",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x007",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playlist made for a crush",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x008",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Unexpected compliment received",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x009",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Late-night texting mishap",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x010",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "First-date outfit disaster",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x011",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Silly romantic daydream",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x012",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Cheesy gesture you loved",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x013",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Accidental old-photo like",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x014",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nervous butterfly moment",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x015",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Favorite date-night memory",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x016",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Movie-theater crush story",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x017",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playful bet with a date",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x018",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Fictional character crush",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x019",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Flattering candid story",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x020",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Smooth recovery from stumbling",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x021",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: First crush memory (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x022",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: First crush memory (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x023",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: First crush memory (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x024",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: First crush memory (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x025",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: First crush memory (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x026",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Awkward date moment (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x027",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Awkward date moment (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x028",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Awkward date moment (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x029",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Awkward date moment (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x030",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Awkward date moment (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x031",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funniest pickup line heard (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x032",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funniest pickup line heard (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x033",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funniest pickup line heard (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x034",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funniest pickup line heard (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x035",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funniest pickup line heard (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x036",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret rom-com habit (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x037",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret rom-com habit (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x038",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret rom-com habit (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x039",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret rom-com habit (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x040",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret rom-com habit (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x041",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Cute barista or commuter crush (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x042",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Cute barista or commuter crush (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x043",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Cute barista or commuter crush (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x044",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Cute barista or commuter crush (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x045",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Cute barista or commuter crush (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x046",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Worst flirting fail (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x047",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Worst flirting fail (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x048",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Worst flirting fail (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x049",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Worst flirting fail (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x050",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Worst flirting fail (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x051",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Playlist made for a crush (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x052",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Playlist made for a crush (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x053",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Playlist made for a crush (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x054",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Playlist made for a crush (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x055",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Playlist made for a crush (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x056",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Unexpected compliment received (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x057",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Unexpected compliment received (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x058",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Unexpected compliment received (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x059",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Unexpected compliment received (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x060",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Unexpected compliment received (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x061",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Late-night texting mishap (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x062",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Late-night texting mishap (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x063",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Late-night texting mishap (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x064",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Late-night texting mishap (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x065",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Late-night texting mishap (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x066",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: First-date outfit disaster (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x067",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: First-date outfit disaster (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x068",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: First-date outfit disaster (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x069",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: First-date outfit disaster (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x070",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: First-date outfit disaster (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x071",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Silly romantic daydream (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x072",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Silly romantic daydream (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x073",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Silly romantic daydream (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x074",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Silly romantic daydream (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x075",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Silly romantic daydream (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x076",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Cheesy gesture you loved (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x077",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Cheesy gesture you loved (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x078",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Cheesy gesture you loved (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x079",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Cheesy gesture you loved (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x080",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Cheesy gesture you loved (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x081",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Accidental old-photo like (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x082",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Accidental old-photo like (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x083",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Accidental old-photo like (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x084",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Accidental old-photo like (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x085",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Accidental old-photo like (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x086",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Nervous butterfly moment (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x087",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Nervous butterfly moment (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x088",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Nervous butterfly moment (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x089",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Nervous butterfly moment (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x090",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Nervous butterfly moment (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x091",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Favorite date-night memory (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x092",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Favorite date-night memory (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x093",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Favorite date-night memory (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x094",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Favorite date-night memory (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x095",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Favorite date-night memory (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x096",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Movie-theater crush story (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x097",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Movie-theater crush story (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x098",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Movie-theater crush story (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x099",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Movie-theater crush story (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-easy-nonveg-prompt-x100",
+    "game": "two-truths-one-lie",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Movie-theater crush story (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x001",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Wildest travel detour",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x002",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Secret impulse purchase",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x003",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sneaky rule you bent",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x004",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Time you talked out of trouble",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x005",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Biggest white lie told politely",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x006",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Random brush with minor fame",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x007",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Abandoned expensive hobby",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x008",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Midnight kitchen disaster",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x009",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Chaotic airport or train dash",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x010",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Weirdest job or side gig",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x011",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Secret guilty-pleasure show",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x012",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Petty board-game victory",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x013",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Funny mistaken-identity moment",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x014",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Secret collection you hid",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x015",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Wildest weather survival story",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x016",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Lost-and-found miracle",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x017",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Disaster DIY repair",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x018",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Unexpected kindness from stranger",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x019",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Cringe school presentation",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x020",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spontaneous ticket booked at midnight",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x021",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest travel detour (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x022",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest travel detour (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x023",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest travel detour (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x024",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest travel detour (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x025",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest travel detour (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x026",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret impulse purchase (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x027",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret impulse purchase (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x028",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret impulse purchase (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x029",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret impulse purchase (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x030",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret impulse purchase (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x031",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Sneaky rule you bent (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x032",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Sneaky rule you bent (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x033",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Sneaky rule you bent (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x034",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Sneaky rule you bent (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x035",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Sneaky rule you bent (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x036",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time you talked out of trouble (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x037",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time you talked out of trouble (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x038",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time you talked out of trouble (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x039",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time you talked out of trouble (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x040",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time you talked out of trouble (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x041",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Biggest white lie told politely (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x042",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Biggest white lie told politely (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x043",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Biggest white lie told politely (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x044",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Biggest white lie told politely (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x045",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Biggest white lie told politely (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x046",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Random brush with minor fame (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x047",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Random brush with minor fame (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x048",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Random brush with minor fame (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x049",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Random brush with minor fame (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x050",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Random brush with minor fame (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x051",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Abandoned expensive hobby (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x052",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Abandoned expensive hobby (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x053",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Abandoned expensive hobby (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x054",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Abandoned expensive hobby (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x055",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Abandoned expensive hobby (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x056",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Midnight kitchen disaster (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x057",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Midnight kitchen disaster (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x058",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Midnight kitchen disaster (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x059",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Midnight kitchen disaster (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x060",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Midnight kitchen disaster (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x061",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Chaotic airport or train dash (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x062",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Chaotic airport or train dash (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x063",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Chaotic airport or train dash (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x064",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Chaotic airport or train dash (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x065",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Chaotic airport or train dash (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x066",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Weirdest job or side gig (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x067",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Weirdest job or side gig (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x068",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Weirdest job or side gig (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x069",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Weirdest job or side gig (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x070",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Weirdest job or side gig (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x071",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret guilty-pleasure show (how it started)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x072",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret guilty-pleasure show (the twist ending)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x073",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret guilty-pleasure show (who was there)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x074",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret guilty-pleasure show (what went wrong)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x075",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret guilty-pleasure show (why you hid it)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x076",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Petty board-game victory (the twist ending)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x077",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Petty board-game victory (who was there)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x078",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Petty board-game victory (what went wrong)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x079",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Petty board-game victory (why you hid it)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x080",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Petty board-game victory (how it started)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x081",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funny mistaken-identity moment (who was there)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x082",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funny mistaken-identity moment (what went wrong)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x083",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funny mistaken-identity moment (why you hid it)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x084",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funny mistaken-identity moment (how it started)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x085",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funny mistaken-identity moment (the twist ending)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x086",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret collection you hid (what went wrong)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x087",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret collection you hid (why you hid it)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x088",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret collection you hid (how it started)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x089",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret collection you hid (the twist ending)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x090",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret collection you hid (who was there)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x091",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest weather survival story (why you hid it)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x092",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest weather survival story (how it started)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x093",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest weather survival story (the twist ending)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x094",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest weather survival story (who was there)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x095",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest weather survival story (what went wrong)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x096",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Lost-and-found miracle (how it started)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x097",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Lost-and-found miracle (the twist ending)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x098",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Lost-and-found miracle (who was there)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x099",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Lost-and-found miracle (what went wrong)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-veg-prompt-x100",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Lost-and-found miracle (why you hid it)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x001",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Bold first move story",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x002",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Surprise kiss setting",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x003",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Secret situationship era",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x004",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Funniest bad-date escape",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x005",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Ex-partner awkward run-in",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x006",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Ignored red flag tale",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x007",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Vacation spark story",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x008",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Caught sneaking in or out",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x009",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wildest dating app opener",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x010",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Double-date chaos",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x011",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Secret admirer mystery",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x012",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Unexpected second chance",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x013",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-distance surprise visit",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x014",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Chemistry vs compatibility lesson",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x015",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Flirted out of trouble",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x016",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hickey cover-up mission",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x017",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Party balcony moment",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x018",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Friend-circle crush secret",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x019",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Mixed signal misunderstanding",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x020",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Midnight drive confession",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x021",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Bold first move story (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x022",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Bold first move story (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x023",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Bold first move story (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x024",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Bold first move story (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x025",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Bold first move story (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x026",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Surprise kiss setting (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x027",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Surprise kiss setting (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x028",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Surprise kiss setting (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x029",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Surprise kiss setting (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x030",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Surprise kiss setting (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x031",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret situationship era (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x032",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret situationship era (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x033",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret situationship era (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x034",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret situationship era (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x035",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret situationship era (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x036",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funniest bad-date escape (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x037",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funniest bad-date escape (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x038",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funniest bad-date escape (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x039",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funniest bad-date escape (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x040",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Funniest bad-date escape (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x041",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Ex-partner awkward run-in (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x042",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Ex-partner awkward run-in (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x043",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Ex-partner awkward run-in (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x044",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Ex-partner awkward run-in (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x045",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Ex-partner awkward run-in (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x046",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Ignored red flag tale (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x047",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Ignored red flag tale (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x048",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Ignored red flag tale (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x049",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Ignored red flag tale (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x050",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Ignored red flag tale (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x051",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Vacation spark story (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x052",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Vacation spark story (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x053",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Vacation spark story (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x054",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Vacation spark story (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x055",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Vacation spark story (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x056",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Caught sneaking in or out (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x057",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Caught sneaking in or out (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x058",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Caught sneaking in or out (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x059",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Caught sneaking in or out (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x060",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Caught sneaking in or out (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x061",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest dating app opener (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x062",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest dating app opener (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x063",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest dating app opener (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x064",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest dating app opener (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x065",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest dating app opener (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x066",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Double-date chaos (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x067",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Double-date chaos (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x068",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Double-date chaos (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x069",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Double-date chaos (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x070",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Double-date chaos (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x071",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret admirer mystery (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x072",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret admirer mystery (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x073",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret admirer mystery (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x074",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret admirer mystery (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x075",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret admirer mystery (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x076",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Unexpected second chance (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x077",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Unexpected second chance (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x078",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Unexpected second chance (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x079",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Unexpected second chance (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x080",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Unexpected second chance (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x081",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Long-distance surprise visit (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x082",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Long-distance surprise visit (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x083",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Long-distance surprise visit (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x084",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Long-distance surprise visit (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x085",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Long-distance surprise visit (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x086",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Chemistry vs compatibility lesson (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x087",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Chemistry vs compatibility lesson (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x088",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Chemistry vs compatibility lesson (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x089",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Chemistry vs compatibility lesson (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x090",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Chemistry vs compatibility lesson (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x091",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Flirted out of trouble (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x092",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Flirted out of trouble (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x093",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Flirted out of trouble (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x094",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Flirted out of trouble (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x095",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Flirted out of trouble (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x096",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hickey cover-up mission (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x097",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hickey cover-up mission (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x098",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hickey cover-up mission (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x099",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hickey cover-up mission (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-medium-nonveg-prompt-x100",
+    "game": "two-truths-one-lie",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hickey cover-up mission (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x001",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Proudest quiet risk taken",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x002",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Hard lesson learned late",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x003",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Time pride cost you",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x004",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Secret dream still alive",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x005",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Fear you finally conquered",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x006",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Biggest mindset flip over 5 years",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x007",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Moment you stood completely alone",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x008",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Unexpected mentor who helped",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x009",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Hardest honest apology given",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x010",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Kindness you never forgot",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x011",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Time intuition saved you",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x012",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Goal you happily outgrew",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x013",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Boundary that changed your life",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x014",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Moment you chose peace",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x015",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Hard setback turned lucky",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x016",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Promise kept against all odds",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x017",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Secret creative project",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x018",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Time you started over from zero",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x019",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Lesson learned from an elder",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x020",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Proudest silent sacrifice",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x021",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Proudest quiet risk taken (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x022",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Proudest quiet risk taken (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x023",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Proudest quiet risk taken (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x024",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Proudest quiet risk taken (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x025",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Proudest quiet risk taken (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x026",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hard lesson learned late (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x027",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hard lesson learned late (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x028",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hard lesson learned late (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x029",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hard lesson learned late (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x030",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hard lesson learned late (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x031",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time pride cost you (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x032",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time pride cost you (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x033",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time pride cost you (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x034",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time pride cost you (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x035",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time pride cost you (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x036",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret dream still alive (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x037",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret dream still alive (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x038",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret dream still alive (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x039",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret dream still alive (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x040",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret dream still alive (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x041",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Fear you finally conquered (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x042",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Fear you finally conquered (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x043",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Fear you finally conquered (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x044",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Fear you finally conquered (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x045",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Fear you finally conquered (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x046",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Biggest mindset flip over 5 years (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x047",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Biggest mindset flip over 5 years (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x048",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Biggest mindset flip over 5 years (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x049",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Biggest mindset flip over 5 years (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x050",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Biggest mindset flip over 5 years (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x051",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Moment you stood completely alone (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x052",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Moment you stood completely alone (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x053",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Moment you stood completely alone (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x054",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Moment you stood completely alone (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x055",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Moment you stood completely alone (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x056",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Unexpected mentor who helped (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x057",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Unexpected mentor who helped (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x058",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Unexpected mentor who helped (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x059",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Unexpected mentor who helped (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x060",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Unexpected mentor who helped (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x061",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hardest honest apology given (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x062",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hardest honest apology given (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x063",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hardest honest apology given (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x064",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hardest honest apology given (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x065",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hardest honest apology given (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x066",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Kindness you never forgot (why you hid it)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x067",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Kindness you never forgot (how it started)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x068",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Kindness you never forgot (the twist ending)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x069",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Kindness you never forgot (who was there)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x070",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Kindness you never forgot (what went wrong)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x071",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time intuition saved you (how it started)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x072",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time intuition saved you (the twist ending)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x073",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time intuition saved you (who was there)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x074",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time intuition saved you (what went wrong)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x075",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time intuition saved you (why you hid it)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x076",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Goal you happily outgrew (the twist ending)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x077",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Goal you happily outgrew (who was there)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x078",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Goal you happily outgrew (what went wrong)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x079",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Goal you happily outgrew (why you hid it)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x080",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Goal you happily outgrew (how it started)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x081",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Boundary that changed your life (who was there)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x082",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Boundary that changed your life (what went wrong)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x083",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Boundary that changed your life (why you hid it)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x084",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Boundary that changed your life (how it started)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x085",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Boundary that changed your life (the twist ending)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x086",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Moment you chose peace (what went wrong)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x087",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Moment you chose peace (why you hid it)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x088",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Moment you chose peace (how it started)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x089",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Moment you chose peace (the twist ending)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x090",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Moment you chose peace (who was there)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x091",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hard setback turned lucky (why you hid it)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x092",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hard setback turned lucky (how it started)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x093",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hard setback turned lucky (the twist ending)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x094",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hard setback turned lucky (who was there)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x095",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hard setback turned lucky (what went wrong)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x096",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Promise kept against all odds (how it started)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x097",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Promise kept against all odds (the twist ending)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x098",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Promise kept against all odds (who was there)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x099",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Promise kept against all odds (what went wrong)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-veg-prompt-x100",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Promise kept against all odds (why you hid it)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x001",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Biggest heartbreak lesson",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x002",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Boldest romantic leap",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x003",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Moment you knew it was over",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x004",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hardest honest goodbye",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x005",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Time vulnerability changed everything",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x006",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confession you never sent",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x007",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Pattern in love you broke",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x008",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Unexpected healing moment",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x009",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Time you chose self-respect",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x010",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Deepest trust lesson learned",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x011",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Truth about love learned late",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x012",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Moment chemistry misled you",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x013",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Silent longing story",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x014",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Forgiveness story without apology",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x015",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term turning point",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x016",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Boundary you wish you set earlier",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x017",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Risk that led to true closeness",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x018",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Unforgettable midnight conversation",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x019",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Time timing beat feelings",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x020",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Most honest mirror moment",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x021",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Biggest heartbreak lesson (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x022",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Biggest heartbreak lesson (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x023",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Biggest heartbreak lesson (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x024",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Biggest heartbreak lesson (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x025",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Biggest heartbreak lesson (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x026",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Boldest romantic leap (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x027",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Boldest romantic leap (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x028",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Boldest romantic leap (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x029",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Boldest romantic leap (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x030",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Boldest romantic leap (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x031",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Moment you knew it was over (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x032",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Moment you knew it was over (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x033",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Moment you knew it was over (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x034",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Moment you knew it was over (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x035",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Moment you knew it was over (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x036",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hardest honest goodbye (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x037",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hardest honest goodbye (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x038",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hardest honest goodbye (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x039",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hardest honest goodbye (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x040",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Hardest honest goodbye (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x041",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time vulnerability changed everything (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x042",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time vulnerability changed everything (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x043",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time vulnerability changed everything (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x044",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time vulnerability changed everything (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x045",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time vulnerability changed everything (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x046",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Confession you never sent (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x047",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Confession you never sent (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x048",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Confession you never sent (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x049",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Confession you never sent (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x050",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Confession you never sent (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x051",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Pattern in love you broke (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x052",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Pattern in love you broke (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x053",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Pattern in love you broke (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x054",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Pattern in love you broke (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x055",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Pattern in love you broke (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x056",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Unexpected healing moment (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x057",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Unexpected healing moment (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x058",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Unexpected healing moment (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x059",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Unexpected healing moment (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x060",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Unexpected healing moment (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x061",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time you chose self-respect (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x062",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time you chose self-respect (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x063",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time you chose self-respect (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x064",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time you chose self-respect (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x065",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Time you chose self-respect (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x066",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Deepest trust lesson learned (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x067",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Deepest trust lesson learned (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x068",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Deepest trust lesson learned (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x069",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Deepest trust lesson learned (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x070",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Deepest trust lesson learned (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x071",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Truth about love learned late (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x072",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Truth about love learned late (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x073",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Truth about love learned late (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x074",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Truth about love learned late (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x075",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Truth about love learned late (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x076",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Moment chemistry misled you (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x077",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Moment chemistry misled you (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x078",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Moment chemistry misled you (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x079",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Moment chemistry misled you (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x080",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Moment chemistry misled you (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x081",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Silent longing story (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x082",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Silent longing story (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x083",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Silent longing story (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x084",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Silent longing story (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x085",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Silent longing story (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x086",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Forgiveness story without apology (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x087",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Forgiveness story without apology (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x088",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Forgiveness story without apology (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x089",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Forgiveness story without apology (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x090",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Forgiveness story without apology (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x091",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Long-term turning point (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x092",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Long-term turning point (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x093",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Long-term turning point (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x094",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Long-term turning point (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x095",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Long-term turning point (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x096",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Boundary you wish you set earlier (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x097",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Boundary you wish you set earlier (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x098",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Boundary you wish you set earlier (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x099",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Boundary you wish you set earlier (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-hard-nonveg-prompt-x100",
+    "game": "two-truths-one-lie",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Boundary you wish you set earlier (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x001",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Riskiest make-out spot",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x002",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spontaneous weekend escape",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x003",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wildest wedding or party detour",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x004",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Cheeky dare you accepted",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x005",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Skinny-dipping or midnight swim",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x006",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Elevator or stairwell spark",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x007",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Boldest 2 a.m. invite",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x008",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Secret hotel suite weekend",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x009",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Strangers-roleplay or disguise story",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x010",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Breathless confession whispered",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x011",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Caught by friends or roommates",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x012",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wildest vacation fling",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x013",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dangerous charm story",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x014",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Midnight rainstorm kiss",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x015",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rule you broke in 24 hours",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x016",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spicy secret note or photo",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x017",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Unexpected hallway ambush",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x018",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "All-nighter till 6 a.m.",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x019",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wild truth game escalation",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x020",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Most chaotic morning-after escape",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x021",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Riskiest make-out spot (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x022",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Riskiest make-out spot (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x023",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Riskiest make-out spot (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x024",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Riskiest make-out spot (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x025",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Riskiest make-out spot (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x026",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Spontaneous weekend escape (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x027",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Spontaneous weekend escape (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x028",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Spontaneous weekend escape (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x029",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Spontaneous weekend escape (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x030",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Spontaneous weekend escape (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x031",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest wedding or party detour (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x032",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest wedding or party detour (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x033",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest wedding or party detour (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x034",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest wedding or party detour (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x035",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest wedding or party detour (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x036",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Cheeky dare you accepted (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x037",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Cheeky dare you accepted (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x038",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Cheeky dare you accepted (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x039",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Cheeky dare you accepted (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x040",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Cheeky dare you accepted (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x041",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Skinny-dipping or midnight swim (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x042",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Skinny-dipping or midnight swim (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x043",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Skinny-dipping or midnight swim (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x044",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Skinny-dipping or midnight swim (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x045",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Skinny-dipping or midnight swim (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x046",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Elevator or stairwell spark (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x047",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Elevator or stairwell spark (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x048",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Elevator or stairwell spark (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x049",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Elevator or stairwell spark (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x050",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Elevator or stairwell spark (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x051",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Boldest 2 a.m. invite (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x052",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Boldest 2 a.m. invite (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x053",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Boldest 2 a.m. invite (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x054",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Boldest 2 a.m. invite (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x055",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Boldest 2 a.m. invite (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x056",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret hotel suite weekend (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x057",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret hotel suite weekend (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x058",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret hotel suite weekend (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x059",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret hotel suite weekend (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x060",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Secret hotel suite weekend (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x061",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Strangers-roleplay or disguise story (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x062",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Strangers-roleplay or disguise story (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x063",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Strangers-roleplay or disguise story (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x064",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Strangers-roleplay or disguise story (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x065",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Strangers-roleplay or disguise story (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x066",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Breathless confession whispered (the real aftermath)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x067",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Breathless confession whispered (the unexpected twist)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x068",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Breathless confession whispered (who noticed first)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x069",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Breathless confession whispered (what happened after)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x070",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Breathless confession whispered (how bold it got)",
+    "is_reserve": 0
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x071",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Caught by friends or roommates (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x072",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Caught by friends or roommates (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x073",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Caught by friends or roommates (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x074",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Caught by friends or roommates (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x075",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Caught by friends or roommates (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x076",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest vacation fling (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x077",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest vacation fling (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x078",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest vacation fling (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x079",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest vacation fling (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x080",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Wildest vacation fling (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x081",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Dangerous charm story (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x082",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Dangerous charm story (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x083",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Dangerous charm story (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x084",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Dangerous charm story (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x085",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Dangerous charm story (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x086",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Midnight rainstorm kiss (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x087",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Midnight rainstorm kiss (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x088",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Midnight rainstorm kiss (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x089",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Midnight rainstorm kiss (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x090",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Midnight rainstorm kiss (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x091",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Rule you broke in 24 hours (the real aftermath)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x092",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Rule you broke in 24 hours (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x093",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Rule you broke in 24 hours (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x094",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Rule you broke in 24 hours (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x095",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Rule you broke in 24 hours (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x096",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Spicy secret note or photo (the unexpected twist)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x097",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Spicy secret note or photo (who noticed first)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x098",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Spicy secret note or photo (what happened after)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x099",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Spicy secret note or photo (how bold it got)",
+    "is_reserve": 1
+  },
+  {
+    "id": "two-truths-one-lie-wild-nonveg-prompt-x100",
+    "game": "two-truths-one-lie",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotlight Theme: Spicy secret note or photo (the real aftermath)",
+    "is_reserve": 1
+  }
+]

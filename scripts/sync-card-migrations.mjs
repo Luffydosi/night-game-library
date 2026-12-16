@@ -104,7 +104,7 @@ function loadAndValidateCards() {
 function formatInsertBlock(cards) {
   if (cards.length === 0) return '';
   const chunks = [];
-  const BATCH_SIZE = 100;
+  const BATCH_SIZE = 250;
   for (let i = 0; i < cards.length; i += BATCH_SIZE) {
     const slice = cards.slice(i, i + BATCH_SIZE);
     const values = slice

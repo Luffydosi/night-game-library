@@ -1,0 +1,72 @@
+{
+  "disasters": [
+    "Stuck in a skyscraper elevator for a week with only flickering emergency lights",
+    "Stranded on a tiny rocky island with two palm trees and an unimpressed seagull",
+    "Snowed into a remote mountain cabin during a 10-day blizzard with dead Wi-Fi",
+    "Floating down a calm river on an inflatable kiddie pool toward mild rapids",
+    "Locked overnight inside a giant closed furniture warehouse with baffling shortcuts",
+    "Emergency landing in an empty desert town where only a broken vending machine works",
+    "Trapped on a broken Ferris wheel during a breezy autumn festival",
+    "Adrift on a wooden dock after forgetting to tie the rope to the pier",
+    "Locked inside a bizarre 24-hour laundromat during a city-wide power outage",
+    "Stuck in a traffic jam on an endless bridge during a sudden heatwave",
+    "Accidentally locked in a museum wing after hours with zero phone signal",
+    "Stranded in an ice-skating rink overnight with the Zamboni out of fuel"
+  ],
+  "items": {
+    "easy": [
+      "Swiss Army knife",
+      "Solar-powered flashlight",
+      "Waterproof matches",
+      "Heavy wool blanket",
+      "20-liter water filter bottle",
+      "First-aid kit",
+      "Roll of silver duct tape",
+      "Portable power bank",
+      "50 feet of paracord rope",
+      "Box of protein bars",
+      "Warm waterproof tarp",
+      "Signal whistle & flare",
+      "Cast-iron pan",
+      "Jar of peanut butter",
+      "Thermal sleeping bag",
+      "Hand-crank emergency radio"
+    ],
+    "medium": [
+      "Half-charged walkie-talkie",
+      "Giant bag of uncooked rice",
+      "Slightly bent frying pan",
+      "Three lemons and salt",
+      "Deck of waterproof playing cards",
+      "Scented lavender candle",
+      "200 plastic zip ties",
+      "Broken umbrella with good fabric",
+      "Empty glass mason jar",
+      "Wool winter scarf",
+      "Half-empty sunscreen bottle",
+      "Wooden broomstick",
+      "Bag of marshmallows",
+      "Cheap plastic binoculars",
+      "Roll of aluminum foil",
+      "Old paper road atlas"
+    ],
+    "hard": [
+      "A single left roller skate",
+      "Inflatable flamingo cup holder",
+      "Manual for a 1998 microwave",
+      "Bag of soggy confetti",
+      "Broken cassette player with one polka tape",
+      "Plastic toy lightsaber (no batteries)",
+      "Jar of decorative marbles",
+      "Feather duster",
+      "Novelty singing fish wall plaque",
+      "Left-handed ceramic soup ladle",
+      "Half-melted scented crayon",
+      "Tiny porcelain garden gnome",
+      "Box of mismatched shoelaces",
+      "Expired coupon for bowling",
+      "Empty sparkly snow globe",
+      "Inflatable cactus balloon"
+    ]
+  }
+}

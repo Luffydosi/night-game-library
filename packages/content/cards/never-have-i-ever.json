@@ -5,7 +5,8 @@
     "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "fallen asleep in a class or meeting"
+    "text": "fallen asleep in a class or meeting",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-easy-veg-prompt-02",
@@ -13,7 +14,8 @@
     "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "pretended my phone died"
+    "text": "pretended my phone died",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-easy-veg-prompt-03",
@@ -21,7 +23,8 @@
     "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "laughed at the wrong moment"
+    "text": "laughed at the wrong moment",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-easy-veg-prompt-04",
@@ -29,7 +32,8 @@
     "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "re-gifted a present"
+    "text": "re-gifted a present",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-easy-veg-prompt-05",
@@ -37,7 +41,8 @@
     "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "talked to myself in public"
+    "text": "talked to myself in public",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-easy-veg-prompt-06",
@@ -45,7 +50,8 @@
     "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "forgotten a friend's birthday"
+    "text": "forgotten a friend's birthday",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-easy-veg-prompt-07",
@@ -53,7 +59,8 @@
     "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "eaten something off the floor"
+    "text": "eaten something off the floor",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-easy-veg-prompt-08",
@@ -61,135 +68,836 @@
     "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "sung loudly thinking I was alone"
+    "text": "sung loudly thinking I was alone",
+    "is_reserve": 0
   },
   {
-    "id": "never-have-i-ever-medium-veg-prompt-01",
+    "id": "never-have-i-ever-easy-veg-prompt-x001",
     "game": "never-have-i-ever",
-    "level": "medium",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "cancelled plans and then enjoyed the night alone"
+    "text": "waved back at someone who was waving behind me",
+    "is_reserve": 0
   },
   {
-    "id": "never-have-i-ever-medium-veg-prompt-02",
+    "id": "never-have-i-ever-easy-veg-prompt-x002",
     "game": "never-have-i-ever",
-    "level": "medium",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "read a message and replied days later on purpose"
+    "text": "dropped my phone directly onto my own face in bed",
+    "is_reserve": 0
   },
   {
-    "id": "never-have-i-ever-medium-veg-prompt-03",
+    "id": "never-have-i-ever-easy-veg-prompt-x003",
     "game": "never-have-i-ever",
-    "level": "medium",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "blamed someone else for my mistake"
+    "text": "walked into a room and forgotten why I walked in",
+    "is_reserve": 0
   },
   {
-    "id": "never-have-i-ever-medium-veg-prompt-04",
+    "id": "never-have-i-ever-easy-veg-prompt-x004",
     "game": "never-have-i-ever",
-    "level": "medium",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "checked my own profile as a stranger would"
+    "text": "said “you too” when a waiter said enjoy your meal",
+    "is_reserve": 0
   },
   {
-    "id": "never-have-i-ever-medium-veg-prompt-05",
+    "id": "never-have-i-ever-easy-veg-prompt-x005",
     "game": "never-have-i-ever",
-    "level": "medium",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "lied about having seen a film"
+    "text": "pretended to look busy on my phone to avoid small talk",
+    "is_reserve": 0
   },
   {
-    "id": "never-have-i-ever-medium-veg-prompt-06",
+    "id": "never-have-i-ever-easy-veg-prompt-x006",
     "game": "never-have-i-ever",
-    "level": "medium",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "cried at an advertisement"
+    "text": "eaten breakfast food at midnight",
+    "is_reserve": 0
   },
   {
-    "id": "never-have-i-ever-medium-veg-prompt-07",
+    "id": "never-have-i-ever-easy-veg-prompt-x007",
     "game": "never-have-i-ever",
-    "level": "medium",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "taken credit for food I did not make"
+    "text": "searched for my glasses while wearing them",
+    "is_reserve": 0
   },
   {
-    "id": "never-have-i-ever-medium-veg-prompt-08",
+    "id": "never-have-i-ever-easy-veg-prompt-x008",
     "game": "never-have-i-ever",
-    "level": "medium",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "muted a friend"
+    "text": "tripped over absolutely flat ground",
+    "is_reserve": 0
   },
   {
-    "id": "never-have-i-ever-hard-veg-prompt-01",
+    "id": "never-have-i-ever-easy-veg-prompt-x009",
     "game": "never-have-i-ever",
-    "level": "hard",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "felt jealous of a friend's success"
+    "text": "clicked “ignore” on an alarm ten times in a row",
+    "is_reserve": 0
   },
   {
-    "id": "never-have-i-ever-hard-veg-prompt-02",
+    "id": "never-have-i-ever-easy-veg-prompt-x010",
     "game": "never-have-i-ever",
-    "level": "hard",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "hidden that I was struggling"
+    "text": "watched the same comfort show for the fourth time instead of starting something new",
+    "is_reserve": 0
   },
   {
-    "id": "never-have-i-ever-hard-veg-prompt-03",
+    "id": "never-have-i-ever-easy-veg-prompt-x011",
     "game": "never-have-i-ever",
-    "level": "hard",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "ended a friendship without explaining"
+    "text": "put salt instead of sugar in tea or coffee",
+    "is_reserve": 0
   },
   {
-    "id": "never-have-i-ever-hard-veg-prompt-04",
+    "id": "never-have-i-ever-easy-veg-prompt-x012",
     "game": "never-have-i-ever",
-    "level": "hard",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "said \"I'm fine\" and wished someone would ask again"
+    "text": "sung the wrong lyrics loudly with full confidence",
+    "is_reserve": 0
   },
   {
-    "id": "never-have-i-ever-hard-veg-prompt-05",
+    "id": "never-have-i-ever-easy-veg-prompt-x013",
     "game": "never-have-i-ever",
-    "level": "hard",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "doubted I belonged in a group"
+    "text": "kept a shopping cart open online for weeks and bought nothing",
+    "is_reserve": 0
   },
   {
-    "id": "never-have-i-ever-hard-veg-prompt-06",
+    "id": "never-have-i-ever-easy-veg-prompt-x014",
     "game": "never-have-i-ever",
-    "level": "hard",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "read something I should not have"
+    "text": "blamed autocorrect for a typo I actually made",
+    "is_reserve": 0
   },
   {
-    "id": "never-have-i-ever-hard-veg-prompt-07",
+    "id": "never-have-i-ever-easy-veg-prompt-x015",
     "game": "never-have-i-ever",
-    "level": "hard",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "held a grudge for over a year"
+    "text": "tried to push a door clearly marked pull",
+    "is_reserve": 0
   },
   {
-    "id": "never-have-i-ever-hard-veg-prompt-08",
+    "id": "never-have-i-ever-easy-veg-prompt-x016",
     "game": "never-have-i-ever",
-    "level": "hard",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "lied to protect someone"
+    "text": "checked the fridge three times hoping new food appeared",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x017",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "adopted a weird accent for no reason while home alone",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x018",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "forgotten where I parked and panicked for five minutes",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x019",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "left food in the microwave and found it hours later",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x020",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "laughed at a meme nobody else understood",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x021",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "re-watched a trailer five times and still skipped the movie",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x022",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "opened the wrong car door thinking it was my ride",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x023",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "typed a whole reply and forgot to hit send",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x024",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "used a textbook or shoe box as a makeshift table",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x025",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "paused music just to see better while parking or reading",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x026",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "worn mismatched socks all day on purpose",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x027",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "acted like I understood a rule in a board game just to start playing",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x028",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "practiced what to say before making a simple phone call",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x029",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "spilled water on myself right before leaving the house",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x030",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "eaten straight out of the pot to save washing one bowl",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x031",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "hit “snooze” on a weekend and slept through lunch",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x032",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "taken 15 photos of food before taking one bite",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x033",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "started a hobby, bought supplies, and quit in one week",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x034",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "listened to one song on repeat for an entire commute",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x035",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "faked coughing to cover an awkward laugh",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x036",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "lost my keys while holding them in my hand",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x037",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "tried to zoom in on a printed paper magazine",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x038",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "named a houseplant or kitchen appliance",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x039",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "sneaked snacks into a movie theater",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x040",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "had a full conversation with a pet expecting an answer",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x041",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "spent 40 minutes picking a film and fallen asleep in 10",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x042",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "ordered the exact same menu item at a restaurant for years",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x043",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "pretended to know a celebrity someone mentioned",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x044",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "turned down the car radio to find an address",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x045",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "kept an empty box because it felt like a good box",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x046",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "accidentally sent a voice note of pocket noise",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x047",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "dropped toast butter-side down and still picked it up fast",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x048",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "checked if a hot pan was hot by poking it",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x049",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "walked the wrong way on the street and checked my phone to turn around naturally",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x050",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "forgotten my own age for two seconds when asked",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x051",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "made a dramatic face in a dark phone screen reflection",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x052",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "kept a birthday balloon around until it shriveled completely",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x053",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "spent an hour organizing folders and abandoned the task",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x054",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "bought fancy stationery I am too afraid to write in",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x055",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "answered “I’m on my way” while still in pajamas",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x056",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "opened an umbrella indoors and felt superstitious",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x057",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "laughed at a dad joke while pretending to groan",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x058",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "left a sticker on a new mug for months",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x059",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "tried to balance a light switch directly in the middle",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x060",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "counted steps while walking up stairs for no reason",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x061",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "read the last page of a book first just out of curiosity",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x062",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "put my shirt on inside out and noticed at noon",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x063",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "celebrated when plans got canceled so I could nap",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x064",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "used a random mug as a pen holder forever",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x065",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "walked past someone twice and tried to decide whether to nod again",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x066",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "played rock-paper-scissors with myself in a mirror",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x067",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "saved 100 recipes online and cooked zero of them",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x068",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "made sound effects while parallel parking or dodging obstacles",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x069",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "looked in the mirror right after crying just to see how dramatic I looked",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x070",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "held the elevator door open only to realize nobody was coming",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x071",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "replied “haha yeah” when I didn’t hear a word they said",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x072",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "used the back of a chair as a permanent wardrobe",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x073",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "searched my own name online out of pure curiosity",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x074",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "kept an umbrella in my bag for three sunny weeks and forgot it when it rained",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x075",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "tried to catch a falling knife or glass with a reflex I definitely didn’t have",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x076",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "finished a tub of ice cream “just leveling it out”",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x077",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "laughed before finishing my own joke",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x078",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "sat in my parked car for 15 minutes scrolling after arriving home",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x079",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "tried to wake a sleeping limb by aggressively stomping",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x080",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "put a wet spoon back in the sugar jar and panicked",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x081",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "pretended a tiny scratch was a major battle wound",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x082",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "kept twenty browser tabs open for a trip I never booked",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x083",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "drank milk or juice directly from the carton when home alone",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x084",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "cheered for the villain just because they were funnier",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x085",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "bought matching mugs or socks just for the aesthetic",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x086",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "watched cooking videos while eating instant noodles",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x087",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "stared blankly at a menu for five minutes and ordered fries",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x088",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "forgotten someone’s name two seconds after shaking hands",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x089",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "checked the lock three times before walking away",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x090",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "rearranged furniture at midnight on a sudden burst of energy",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x091",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "smiled at a baby in public and got stared down instead",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-veg-prompt-x092",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "wished someone “happy birthday” on the wrong month",
+    "is_reserve": 1
   },
   {
     "id": "never-have-i-ever-easy-nonveg-prompt-01",
@@ -197,7 +905,8 @@
     "level": "easy",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "had a crush on a friend's friend"
+    "text": "had a crush on a friend's friend",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-easy-nonveg-prompt-02",
@@ -205,7 +914,8 @@
     "level": "easy",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "practised a flirty face in the mirror"
+    "text": "practised a flirty face in the mirror",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-easy-nonveg-prompt-03",
@@ -213,7 +923,8 @@
     "level": "easy",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "liked an old photo by mistake while stalking"
+    "text": "liked an old photo by mistake while stalking",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-easy-nonveg-prompt-04",
@@ -221,7 +932,8 @@
     "level": "easy",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "blushed because of a text"
+    "text": "blushed because of a text",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-easy-nonveg-prompt-05",
@@ -229,7 +941,8 @@
     "level": "easy",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "had a crush on a cartoon character"
+    "text": "had a crush on a cartoon character",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-easy-nonveg-prompt-06",
@@ -237,7 +950,8 @@
     "level": "easy",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "flirted with a stranger for fun"
+    "text": "flirted with a stranger for fun",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-easy-nonveg-prompt-07",
@@ -245,7 +959,8 @@
     "level": "easy",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "written a name in a notebook"
+    "text": "written a name in a notebook",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-easy-nonveg-prompt-08",
@@ -253,7 +968,1736 @@
     "level": "easy",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "dressed up just to be noticed"
+    "text": "dressed up just to be noticed",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x001",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a crush on someone purely because of their voice",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x002",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "checked a crush’s last-seen timestamp like a detective",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x003",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "dressed up extra just in case I bumped into someone cute",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x004",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "re-read a flirty text ten times with a giant grin",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x005",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "accidentally sent a risky meme to a family chat instead of a friend",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x006",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "created a secret playlist named after someone I liked",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x007",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "stayed up till 3 a.m. texting someone who lives ten minutes away",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x008",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "pretended to be terrible at something just so a crush would help",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x009",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "liked someone’s really old vacation photo while deep-scrolling",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x010",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten butterflies from a simple “text me when you get home”",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x011",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "flirted with a stranger in line purely for the ego boost",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x012",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "practiced a cool greeting before meeting a date",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x013",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a totally fictional argument or wedding in my head with a crush",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x014",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "switched seats in class or at a café just to be closer to someone",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x015",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kept a cute movie ticket or receipt from a great date",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x016",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "sent a “what are you up to?” text hoping it led to hanging out",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x017",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten distracted mid-sentence because someone walked past looking too good",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x018",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "secretly hoped my phone screen didn’t light up with a certain name around parents",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x019",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "tried out a terrible pickup line just to see if it worked",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x020",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "deleted and retyped a two-word reply five times",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x021",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "fallen hard for someone I only talked to online for a week",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x022",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "blushed instantly when someone called me out on a crush",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x023",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "chosen a perfume or cologne specifically hoping one person noticed",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x024",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "watched a terrible show just because my crush loved it",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x025",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "taken twenty selfies before sending one casual snap",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x026",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "smiled at my phone in public and tried to look serious fast",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x027",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "waited an exact number of minutes to reply so I wouldn’t look too eager",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x028",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten jealous over a totally harmless comment on a crush’s post",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x029",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "asked a friend to spy or scout out someone’s Instagram",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x030",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "daydreamed during a boring meeting about a slow-dance scene",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x031",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kept a hoodie, pen, or hair tie that smelled like someone I liked",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x032",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "stumbled over my own words trying to sound smooth",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x033",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "pretended I knew a song just to vibe next to a crush",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x034",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "dropped a subtle hint that went completely unnoticed",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x035",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a crush on a friend’s older sibling",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x036",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "saved a flattering photo just to send if someone asked what I was wearing",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x037",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "walked past someone’s desk or table three times looking for a reason to talk",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x038",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten unreasonably happy over a three-word compliment",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x039",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "checked my reflection in a car window right before ringing the doorbell",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x040",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "imagined a dramatic airport reunion with someone I barely knew",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x041",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "sent a voice note just to hear how my voice sounded back",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x042",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "overanalyzed a single period vs exclamation mark in a flirtatious text",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x043",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "asked someone “what’s your type?” hoping they’d describe me",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x044",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "laughed way too hard at a crush’s unfunny joke",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x045",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "muted a group chat just to keep one private chat at the top",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x046",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "written someone’s initials or heart doodle and erased it fast",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x047",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "held eye contact one second too long and looked away grinning",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x048",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "worn heels or uncomfortable shoes on a date purely for style",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x049",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten nervous ordering food in front of someone I wanted to impress",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x050",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "chosen a profile photo specifically to catch one person’s eye",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x051",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "lied about being free just because a cute person asked last minute",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x052",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "faked liking coffee or tea to go on a café date",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x053",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "forgotten what I was saying halfway through looking at someone’s lips",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x054",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a crush on a barista, trainer, or regular commuter",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x055",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "checked if someone viewed my story within five minutes of posting",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x056",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "made a bold bet just as an excuse to hang out one-on-one",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x057",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "shared headphones just to sit shoulder-to-shoulder",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x058",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten flustered when someone playfully teased my outfit",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x059",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "pretended my battery was dying just to switch to a voice call",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x060",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "saved someone’s contact under a cute secret nickname",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x061",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "stayed in an awkward group hangout just for five minutes alone with one person",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x062",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "overthought what emoji is flirty without being too obvious",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x063",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "secretly hoped for rain so we’d have to share one umbrella",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x064",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "noticed someone’s cologne or perfume and thought about it all day",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x065",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "asked a friend “do you think they like me or are they just friendly?”",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x066",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "tried to look effortlessly cool while actually panicking inside",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x067",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "left a cute comment and then deleted it two minutes later out of shyness",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x068",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "picked the window seat just to catch the sunset lighting on a ride",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x069",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "rehearsed a smooth goodbye and ended up doing an awkward wave",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x070",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "worn my favorite outfit twice in a week hoping a crush would finally see it",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x071",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "agreed with someone’s terrible food opinion purely out of attraction",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x072",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "looked forward to a Monday only because I’d see my crush",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x073",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kept scrolling past someone’s profile just to see their smile again",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x074",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "invented an errand just to stop by where someone worked",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x075",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten hyped up by friends before hitting send on a risky DM",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x076",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "pretended I didn’t see someone while fixing my hair fast",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x077",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "felt an instant spark during a five-second handshake",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x078",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "hidden my phone screen angle so friends couldn’t read who texted",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x079",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "written a playful caption clearly aimed at one single person",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x080",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "spent an hour choosing an outfit for a “casual” hangout",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x081",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "tried to read someone’s body language like a body-language expert",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x082",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "remembered a tiny detail a crush mentioned months ago",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x083",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "turned red the second a friend teased a name out loud",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x084",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "shared dessert just for the excuse to sit closer",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x085",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "thought “oh no, they’re actually funny too” and knew I was doomed",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x086",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "archived a chat just so I wouldn’t keep staring at it",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x087",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "wondered what someone’s hand would feel like while walking beside them",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x088",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "left a party early with someone just to grab midnight fries together",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x089",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "secretly loved when someone playfully stole my hat or jacket",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x090",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "got caught staring at someone across a table",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x091",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "sent “goodnight” twice in one night because we couldn’t stop talking",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-easy-nonveg-prompt-x092",
+    "game": "never-have-i-ever",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "blamed a typo on autocorrect when a text came out way too sweet",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-01",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "cancelled plans and then enjoyed the night alone",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-02",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "read a message and replied days later on purpose",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-03",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "blamed someone else for my mistake",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-04",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "checked my own profile as a stranger would",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-05",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "lied about having seen a film",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-06",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "cried at an advertisement",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-07",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "taken credit for food I did not make",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-08",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "muted a friend",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x001",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "told someone I was busy when I was really lying on the couch doing nothing",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x002",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "peeked at a gift early and acted totally surprised later",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x003",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "left a group chat silently hoping nobody noticed",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x004",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "taken credit for a group project where I did 10% of the work",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x005",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "snooped through a sibling’s or roommate’s drawer out of curiosity",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x006",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "told a dramatic story embellishing one detail to make it funnier",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x007",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "faked a phone call to escape an awkward street encounter",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x008",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "eaten someone else’s labeled snack from the fridge",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x009",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "unfollowed someone and pretended my app glitched",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x010",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "re-used an old excuse word-for-word because it worked the first time",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x011",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "cried out of pure frustration at an inanimate object",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x012",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "checked out a friend’s ex on social media out of solidarity",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x013",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "pretended I had read a famous book everyone kept quoting",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x014",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "kept a secret account just to browse peacefully",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x015",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "given terrible directions confidently and walked away",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x016",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "broken something small at a friend’s place and quietly fixed it back",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x017",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "re-gifted something back to the wider circle it came from",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x018",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "watched a spoilery recap and pretended I sat through the whole film",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x019",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "used “bad Wi-Fi” as an excuse to hang up on a dull call",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x020",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "held onto a petty score in a board game for years",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x021",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "cried happy tears over an internet animal video",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x022",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "lied on a resume about how proficient I am in Excel",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x023",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "cheated at a family board game when I was younger and never confessed",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x024",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "muted someone’s stories while still liking their main posts",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x025",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "screen-recorded or screenshotted something to dissect in the best-friend chat",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x026",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "tried a DIY haircut and deeply regretted it within ten minutes",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x027",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "pretended to know wine, coffee, or art terms just to sound fancy",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x028",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "left someone on read for three days and opened with “crazy week!”",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x029",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "returned clothes right after wearing them once (with tags tucked)",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x030",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "gotten kicked out or politely asked to leave a venue for being loud",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x031",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "slept through an important morning event and made up a heroic excuse",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x032",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "judged a stranger’s grocery cart and invented their whole life story",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x033",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "forgotten to pay someone back until they gently hinted twice",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x034",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "eavesdropped on strangers’ juicy drama at a café",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x035",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "changed my mind in the middle of ordering and blamed a friend",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x036",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "spent money from my “never touch” savings on something totally frivolous",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x037",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "told someone “let’s catch up soon” knowing we’d never schedule it",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x038",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "skipped a workout in workout clothes while eating snacks",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x039",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "lost a bet and paid it off in the pettiest way possible",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x040",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "kept an old jacket or trophy from high school pretending it still fits",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x041",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "said “I know a shortcut” and added 25 minutes to the drive",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x042",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "used someone else’s streaming account long after we stopped talking",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x043",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "lied about my height, spice tolerance, or driving skills",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x044",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "pretended not to see an acquaintance in the grocery aisle",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x045",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "left a terrible tip or awkward review when service was truly chaotic",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x046",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "snuck out of a boring event without saying goodbye to anyone",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x047",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "broken a small promise to myself on day two of a resolution",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x048",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "ordered takeout twice in one day from the exact same spot",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x049",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "blamed traffic when I hadn’t even stepped into the shower yet",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x050",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "started deep cleaning at midnight to avoid doing actual urgent work",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x051",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "told a kid a wildly fake fact just to make them laugh",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x052",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "acted calm during turbulence or a scary ride while panicking inside",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x053",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "used a discount code meant for new customers on a fourth email",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x054",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "watched an entire drama unfold from across the street eating popcorn",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x055",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "fallen asleep mid-conversation on a late voice call",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x056",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "accidentally replied to a group message thinking it was private",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x057",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "hidden a bad purchase in the back of the closet for a month",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x058",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "gotten caught talking to myself in full dramatic monologue",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x059",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "lied about how much something cost so nobody would judge me",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x060",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "pretended to love a dish someone cooked when it needed help",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x061",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "kept screenshots of receipts just in case someone denies saying something",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x062",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "taken the last slice after asking “anyone want this?” super fast",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x063",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "missed a flight, train, or exam because I underestimated time",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x064",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "downloaded a productivity app and deleted it the same night",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x065",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "lied about being allergic or on a diet just to avoid a dish",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x066",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "used a friend’s photo editing preset and claimed natural lighting",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x067",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "joined a club or event solely for the free food",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x068",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "told someone I hated a song that I secretly play in the shower",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x069",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "sat in the wrong classroom or meeting for ten minutes before realizing",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x070",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "overheard my own name and froze completely to hear the rest",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x071",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "laughed at a friend falling down before asking if they were okay",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x072",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "stayed angry at someone in real life because of what they did in my dream",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x073",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "checked my bank balance with one eye half-closed",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x074",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "spent an absurd amount on delivery fees for one drink",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x075",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "promised to wake up at 6 a.m. and slept till noon",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x076",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "pretended my mic wasn’t working on a Zoom call to skip answering",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x077",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "rehearsed an argument in the shower and won by a landslide",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x078",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "told a friend “trust me” right before everything went sideways",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x079",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "kept an old birthday card solely because it had cash inside once",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x080",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "googled symptoms at 2 a.m. and decided I had three days left",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x081",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "switched teams mid-argument just to annoy someone",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x082",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "used a friend’s embarrassing photo as their contact picture",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x083",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "gotten way too invested in reality TV drama I mocked earlier",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x084",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "claimed a song was “underground” when I found it on TikTok",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x085",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "taken a tiny hotel shampoo bottle collection like it’s treasure",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x086",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "fallen out of a chair in front of people and tried to stretch casually",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x087",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "spent more time picking a background playlist than cleaning",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x088",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "faked enthusiasm for a surprise party I had zero interest in",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x089",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "hidden dirty dishes in the oven right before guests arrived",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x090",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "blamed the dog, sibling, or wind for a weird noise",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x091",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "forgotten to bring cash to a cash-only spot and panicked politely",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-veg-prompt-x092",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "made a dramatic exit only to forget my keys and walk right back in",
+    "is_reserve": 1
   },
   {
     "id": "never-have-i-ever-medium-nonveg-prompt-01",
@@ -261,7 +2705,8 @@
     "level": "medium",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "kissed someone I had just met"
+    "text": "kissed someone I had just met",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-medium-nonveg-prompt-02",
@@ -269,7 +2714,8 @@
     "level": "medium",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "sent a risky text to the wrong person"
+    "text": "sent a risky text to the wrong person",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-medium-nonveg-prompt-03",
@@ -277,7 +2723,8 @@
     "level": "medium",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "ghosted someone after a date"
+    "text": "ghosted someone after a date",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-medium-nonveg-prompt-04",
@@ -285,7 +2732,8 @@
     "level": "medium",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "flirted with two people in one day"
+    "text": "flirted with two people in one day",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-medium-nonveg-prompt-05",
@@ -293,7 +2741,8 @@
     "level": "medium",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "gone back to an ex"
+    "text": "gone back to an ex",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-medium-nonveg-prompt-06",
@@ -301,7 +2750,8 @@
     "level": "medium",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "pretended a kiss was good"
+    "text": "pretended a kiss was good",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-medium-nonveg-prompt-07",
@@ -309,7 +2759,8 @@
     "level": "medium",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "been caught mid make-out"
+    "text": "been caught mid make-out",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-medium-nonveg-prompt-08",
@@ -317,7 +2768,1736 @@
     "level": "medium",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "dreamt about someone in this contact list"
+    "text": "dreamt about someone in this contact list",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x001",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kissed someone on the very first hangout",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x002",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "ghosted someone and then awkwardly ran into them in public",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x003",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gone back to an ex after swearing to my friends I was done",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x004",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "sent a risky text and immediately thrown my phone across the bed",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x005",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "caught feelings for someone while insisting it was purely casual",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x006",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "dated someone purely because my friends dared or hyped me up",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x007",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kissed two different people in the same weekend",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x008",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "snooped through a partner’s notifications or got tempted to",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x009",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "slid into someone’s DMs with a totally random reply to a story",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x010",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had an awkward morning-after breakfast with zero memory of how we got talking",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x011",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "left a bad date within 30 minutes using a friend’s fake emergency call",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x012",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "fantasized about someone sitting right next to me in a serious meeting",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x013",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kept an old spicy chat or photo way longer than I probably should have",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x014",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "fallen for someone who was terrible at texting yet magic in person",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x015",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten caught sneaking out or sneaking someone in quietly",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x016",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "turned a harmless truth-or-dare round way more intense than planned",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x017",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kissed someone just to settle a bet or see what the hype was about",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x018",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "told a date I loved something in bed or romance just to be polite",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x019",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "felt jealous watching an ex move on faster than I did",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x020",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "hooked up or kissed a friend and agreed “never speak of this again”",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x021",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "lied to a partner about how many people I had dated before",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x022",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gone on a rebound date and talked about my ex anyway",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x023",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "used a dating app while sitting at a wedding or family dinner",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x024",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had someone tell me they loved me and replied “thank you”",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x025",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "made out in the backseat of a parked car like a teenager",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x026",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten a hickey and spent all morning covering it with scarves or concealer",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x027",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "blocked someone cleanly and unblocked them weeks later out of curiosity",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x028",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kissed someone whose name I genuinely couldn’t remember five minutes later",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x029",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a workplace or college crush everyone else clocked before me",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x030",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "sent a voice note late at night that I cringed listening to next morning",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x031",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "told my friends “we’re just talking” for six straight months",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x032",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "pretended to be asleep so someone wouldn’t ask for a serious relationship talk",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x033",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten caught by a roommate or relative mid-make-out",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x034",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "flirted my way out of trouble or into a free upgrade",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x035",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a secret “situationship” nobody in this chat knew about at the time",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x036",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "written a long emotional paragraph, sent it, and regretted it immediately",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x037",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "felt instant regret the exact moment someone leaned in to kiss me",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x038",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "crossed paths with two people I’d dated at the exact same venue",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x039",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "shared a wild secret with someone purely because late-night tension took over",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x040",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten turned on by someone playfully arguing a silly point",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x041",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kissed someone on New Year’s Eve just so midnight wouldn’t feel lonely",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x042",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "ended things over text when it definitely deserved a real talk",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x043",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "accepted a drink or ride knowing I wasn’t going to text back",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x044",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "told a friend not to date someone, then caught feelings for them myself",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x045",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "stayed at someone’s place without planning to and borrowed way too big clothes",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x046",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had an ex reach out out of nowhere the exact week I finally moved on",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x047",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "played a slow song on purpose when alone with someone I wanted to kiss",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x048",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "lied about being single or taken just to dodge awkwardness",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x049",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "felt butterflies from a partner grabbing my waist or hand unexpectedly",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x050",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kept a spare toothbrush or shirt at someone’s place way too early",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x051",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "laughed right in the middle of a passionate kiss because something bumped",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x052",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten turned off instantly by a single awkward phrase mid-flirt",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x053",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "made a bold first move because waiting was driving me crazy",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x054",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kissed someone in an elevator, stairwell, or balcony",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x055",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "caught someone staring at me and held their gaze instead of looking away",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x056",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gone out looking amazing solely hoping my ex would see the photos",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x057",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten teased mercilessly for falling way too fast",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x058",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "broken my own “no texting exes after midnight” rule",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x059",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "secretly ranked my past kisses in my head",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x060",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "stayed in a bad match because the physical chemistry was absurd",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x061",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "asked someone to stay “just ten more minutes” three times in a row",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x062",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "felt zero spark on paper and crazy sparks in person",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x063",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a crush on someone twice as outgoing or shy as me",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x064",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten a little too competitive during strip or dare party games",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x065",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "caught feelings from a single long hug",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x066",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "ignored ten obvious red flags because their smile was unfair",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x067",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "given someone a second chance they definitely did not earn",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x068",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "pretended not to care when someone canceled a date last minute",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x069",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "sent a “did you get home safe?” text just to keep talking till 2 a.m.",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x070",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "fallen asleep wrapped around someone and woken up with zero circulation in my arm",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x071",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "told someone I’m terrible at commitment right before falling completely",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x072",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a wild story from a trip that I only tell after midnight",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x073",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten caught checking someone out in a mirror reflection",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x074",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "made a move at a house party while everyone else was in the next room",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x075",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "tested a date by mentioning a dealbreaker casually to watch their reaction",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x076",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "deleted an entire chat thread so I’d stop re-reading it",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x077",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "felt my heart drop when someone introduced me as “just a friend”",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x078",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kissed someone in the rain or snow just for the cinematic moment",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x079",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "said “I don’t usually do this” and definitely meant it… mostly",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x080",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a friend catch the exact tension between me and someone across the room",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x081",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten way closer to someone during a long car ride home",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x082",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kept an ex’s number unsaved yet still memorized the last four digits",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x083",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "shared a secret glance with someone at dinner nobody else caught",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x084",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "switched from playful banter to serious eye contact in one second",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x085",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten teased about someone I insisted I couldn’t stand, then liked them",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x086",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "stayed out till dawn just walking and talking with one person",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x087",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "taken a spontaneous weekend trip with someone I’d barely dated a month",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x088",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "felt an electric spark from someone fixing my collar or hair",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x089",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "realized halfway through a date that I liked their best friend more",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x090",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "told a wild lie to escape a clingy admirer politely",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x091",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "written a song, poem, or note inspired by someone who broke my heart",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-medium-nonveg-prompt-x092",
+    "game": "never-have-i-ever",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "laughed with someone so hard we forgot we were supposed to be flirting",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-01",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "felt jealous of a friend's success",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-02",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "hidden that I was struggling",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-03",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "ended a friendship without explaining",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-04",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "said \"I'm fine\" and wished someone would ask again",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-05",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "doubted I belonged in a group",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-06",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "read something I should not have",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-07",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "held a grudge for over a year",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-08",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "lied to protect someone",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x001",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "said “I’m fine” when I was actually on the verge of breaking down",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x002",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "cut someone out of my life without giving them a warning",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x003",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "felt secretly jealous of a close friend’s big win before cheering for them",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x004",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "regretted not standing up for myself in an important moment",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x005",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "apologized even when I knew I wasn’t the one in the wrong",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x006",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "hid a major failure from my family until months later",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x007",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "stayed in a job or routine way too long purely out of fear of change",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x008",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "doubted whether my closest friends truly liked me",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x009",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "pushed away someone good because I didn’t feel ready to be seen clearly",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x010",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "held onto resentment for years over one careless comment",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x011",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "broken down crying in a bathroom at work, school, or a party",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x012",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "compared my life timeline to others and felt horribly behind",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x013",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "made a major life choice mainly to prove someone wrong",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x014",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "realized too late that I took someone’s loyalty for granted",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x015",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "lied about how confident I felt just to lead others cleanly",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x016",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "felt lonely even when surrounded by a big loud group",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x017",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "kept a painful truth to myself to keep peace at home",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x018",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "walked away from a dream purely because one person mocked it",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x019",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "pretended to share a strong opinion just to fit into a new circle",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x020",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "looked back at an old photo and barely recognized how anxious I used to be",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x021",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "forgiven someone silently without ever telling them they hurt me",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x022",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "put everyone else’s comfort ahead of my own limits until I burned out",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x023",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "felt genuinely terrified of letting the people I love down",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x024",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "canceled on someone because anxiety convinced me I wasn’t wanted there",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x025",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "wished I could tell my younger self to stop worrying about people who left",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x026",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "realized I had become the toxic or stubborn one in an old friendship",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x027",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "cried from relief the moment a hard chapter finally ended",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x028",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "kept an important message unsent for over a year",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x029",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "lied to myself about being happy in a place I had clearly outgrown",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x030",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "lost sleep worrying about a conversation that ended up taking five minutes",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x031",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "watched a friendship fade quietly and did nothing to stop it",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x032",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "held back honest praise because I assumed they already knew",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x033",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "pretended not to care about a rejection that stung for months",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x034",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "learned a hard truth about a role model and felt the pedestal crack",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x035",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "kept working or smiling through real grief so nobody would ask questions",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x036",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "felt torn between chasing my own path and staying close to home",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x037",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "missed a once-in-a-lifetime chance because I waited to feel “ready”",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x038",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "judged my own mistakes ten times harsher than I’d ever judge a friend",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x039",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "had to become my own parent or mentor during a tough stretch",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x040",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "secretly feared that if I slowed down, everything would fall apart",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x041",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "changed who I was around certain people until I forgot what I liked",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x042",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "started over from zero and felt secretly proud of surviving it",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x043",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "told a parent or mentor something brutal only years after it mattered",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x044",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "kept quiet in an unfair room because I didn’t want to be labeled difficult",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x045",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "looked for validation from people who weren’t even happy themselves",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x046",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "felt guilty for finally choosing myself",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x047",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "shed tears over losing an old version of life even when the new one was better",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x048",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "kept a notebook or notes-app dump full of feelings I never spoke aloud",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x049",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "discovered a family secret nobody expected me to find out",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x050",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "regretted an impulsive anger outburst the very next second",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x051",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "felt like an imposter at a milestone I worked years to earn",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x052",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "waited way too long to ask for help when drowning in stress",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x053",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "let pride stop me from calling someone I really missed",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x054",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "said yes to everyone else until I had zero energy left for myself",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x055",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "realized someone only reached out when they needed something",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x056",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "felt heartbroken watching a childhood place change completely",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x057",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "overcame a fear I truly thought would control me forever",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x058",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "kept a brave face on a birthday or holiday that felt painfully quiet",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x059",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "changed my mind on something core and got judged for growing",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x060",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "realized I deserved way better than what I used to settle for",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x061",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "felt pure peace sitting completely alone with zero distractions",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x062",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "learned to accept an apology I never actually got",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x063",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "cried listening to a song because one lyric hit way too close",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x064",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "held a grudge against myself far longer than anyone else did",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x065",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "noticed how much happier I got the month I stopped chasing approval",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x066",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "feared success almost as much as failure because of the expectations",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x067",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "protected someone’s secret even when it made me look bad",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x068",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "looked at my current friends and thought “I genuinely got lucky here”",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x069",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "had a quiet breakthrough at 2 a.m. that changed how I live",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x070",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "realized I never actually wanted the goal I spent years chasing",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x071",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "walked out of an environment the exact day I knew my worth",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x072",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "held onto a broken item just because of who gave it to me",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x073",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "felt seen in a single sentence from someone who barely knew me",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x074",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "wished I had spoken up faster when someone else was being treated unfairly",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x075",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "faked confidence through an interview or big moment and pulled it off",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x076",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "felt overwhelmed by how fast time is moving for people I love",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x077",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "admitted out loud that I didn’t know what I was doing—and felt lighter",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x078",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "caught myself repeating a pattern I swore I’d never repeat",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x079",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "stayed awake wondering if someone from years ago still thinks of me",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x080",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "forgave a parent or older sibling once I saw them as human too",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x081",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "made peace with a chapter ending without neat answers",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x082",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "chosen honesty even when lying would have been ten times easier",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x083",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "felt proud looking back at the version of me who almost gave up",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x084",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "realized silence after an argument hurts louder than yelling",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x085",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "kept a quiet ritual just to stay grounded when life gets chaotic",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x086",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "grieved a friendship breakup harder than a romantic one",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x087",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "trusted my gut against everyone else’s advice and been right",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x088",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "felt genuinely grateful for the hard detours that shaped who I am",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x089",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "realized being liked by everyone isn’t even a goal worth having",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x090",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "told someone I loved them and meant every syllable without fear",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x091",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "decided to stop shrinking myself to keep others comfortable",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-veg-prompt-x092",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "looked at tonight’s group and realized these are my people",
+    "is_reserve": 1
   },
   {
     "id": "never-have-i-ever-hard-nonveg-prompt-01",
@@ -325,7 +4505,8 @@
     "level": "hard",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "had a secret relationship"
+    "text": "had a secret relationship",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-hard-nonveg-prompt-02",
@@ -333,7 +4514,8 @@
     "level": "hard",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "fallen for someone who was unavailable and kept it to myself"
+    "text": "fallen for someone who was unavailable and kept it to myself",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-hard-nonveg-prompt-03",
@@ -341,7 +4523,8 @@
     "level": "hard",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "stayed with someone only out of habit"
+    "text": "stayed with someone only out of habit",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-hard-nonveg-prompt-04",
@@ -349,7 +4532,8 @@
     "level": "hard",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "regretted an intimate moment"
+    "text": "regretted an intimate moment",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-hard-nonveg-prompt-05",
@@ -357,7 +4541,8 @@
     "level": "hard",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "wanted a friend to be more than a friend"
+    "text": "wanted a friend to be more than a friend",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-hard-nonveg-prompt-06",
@@ -365,7 +4550,8 @@
     "level": "hard",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "checked a partner's phone"
+    "text": "checked a partner's phone",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-hard-nonveg-prompt-07",
@@ -373,7 +4559,8 @@
     "level": "hard",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "had a no-strings situation"
+    "text": "had a no-strings situation",
+    "is_reserve": 0
   },
   {
     "id": "never-have-i-ever-hard-nonveg-prompt-08",
@@ -381,6 +4568,1735 @@
     "level": "hard",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "pretended to be satisfied when I was not"
+    "text": "pretended to be satisfied when I was not",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x001",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "told someone I loved them just because I didn’t want to lose them yet",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x002",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "stayed in a dead relationship months past its expiry date out of comfort",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x003",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "checked an ex’s new partner’s profile and instantly compared myself",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x004",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "fallen hard for someone I knew was terrible for my peace",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x005",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "slept or stayed next to someone feeling miles apart emotionally",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x006",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "lied about being “over it” while still hurting every week",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x007",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "felt a lingering spark with an ex even after meeting someone new",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x008",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "ended something good because I got scared of how real it was getting",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x009",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "caught feelings for two people at once and hated choosing",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x010",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kept a backup or safety net around because being alone scared me",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x011",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "hidden a huge part of my dating life from my closest friends",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x012",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "settled for breadcrumbs of affection because I missed feeling wanted",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x013",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "wondered “what if” about one specific person years later",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x014",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "ignored a partner’s genuine sadness because I didn’t want a heavy night",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x015",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "been the toxic one in a relationship and only recognized it way later",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x016",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kissed or crossed a line with someone knowing it would hurt a third person",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x017",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "cried right after leaving someone’s house because I knew it was the last time",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x018",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "pretended physical intimacy could fix emotional distance",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x019",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "wanted someone to fight for me when I finally walked away, and they didn’t",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x020",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "felt guilty for feeling relieved the day a long relationship ended",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x021",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "shared a deep secret with a romantic partner that they later used against me",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x022",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "been tempted to text someone I promised myself I’d never speak to again",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x023",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "dated someone purely because I couldn’t stand sleeping alone anymore",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x024",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "faked enthusiasm in romance just to avoid hurting someone’s pride",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x025",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had my trust broken so hard it took years to stop flinching around new people",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x026",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "fallen for someone strictly unavailable and convinced myself I was fine with scraps",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x027",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kept quiet about a boundary being crossed because I didn’t want to seem needy",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x028",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "regretted rushing physical closeness before actually knowing someone",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x029",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "watched someone slowly fall out of love with me in real time",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x030",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "felt completely invisible in a relationship I poured everything into",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x031",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "been caught in a love triangle that hurt everyone involved",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x032",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "compared every kiss after one unforgettable person",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x033",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "said something cruel during a breakup solely to make leaving easier",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x034",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "stayed friends with an ex while secretly hoping we’d get back together",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x035",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "felt terrified of being truly known without any armor on",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x036",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "crossed a line with a friend and broke the dynamic forever",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x037",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "lied to protect a partner’s ego when honesty would have saved us months",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x038",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "discovered someone was hiding a whole other person behind my back",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x039",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten completely lost in someone’s world and forgotten my own goals",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x040",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "asked myself “do I even like them, or do I just like being chased?”",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x041",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "let jealousy make me act petty instead of just saying I felt insecure",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x042",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "realized someone loved the idea of me rather than who I actually am",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x043",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "walked away from someone I still loved because loving them hurt too much",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x044",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "spent months decoding mixed signals instead of respecting a clear “no”",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x045",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kept romantic mementos in a hidden box years after moving on",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x046",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "feared that my best years of passion were already behind me",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x047",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "sabotaged a healthy, calm partner because chaos felt more familiar",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x048",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "promised “forever” at an age when neither of us knew ourselves yet",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x049",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "felt deeply ashamed of how easily someone manipulated my feelings",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x050",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "watched a close friend make the exact dating mistake I couldn’t stop",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x051",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "chosen chemistry over kindness and paid the price immediately",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x052",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "felt bitter watching someone treat their new partner the way I begged for",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x053",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kept my phone face-down around a partner even with nothing to hide, just for privacy",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x054",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "wished an ex had apologized honestly instead of pretending nothing happened",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x055",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "realized too late that someone was genuinely trying to love me gently",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x056",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "used humor to dodge every single serious question about my heart",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x057",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "been terrified of repeating my parents’ relationship mistakes",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x058",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "noticed I only fall for people who keep me guessing",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x059",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kissed someone goodbye knowing both of us wished we had more time",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x060",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "spent a birthday or anniversary feeling lonelier with a partner than solo",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x061",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a secret late-night cry over someone nobody knew meant that much",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x062",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kept quiet when a friend’s partner crossed a line, unsure how to tell them",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x063",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "found out something about a partner that changed everything in five seconds",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x064",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "realized forgiveness doesn’t mean letting someone back into my bed or heart",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x065",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "felt torn between two completely different visions of love and commitment",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x066",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "let one bad heartbreak make me cold toward someone genuinely sweet",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x067",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "wished I could erase one specific romantic memory cleanly",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x068",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "acted tough after getting ghosted by someone I actually pictured a future with",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x069",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "felt guilty for losing feelings for a genuinely wonderful person",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x070",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "stayed quiet about what I actually want romantically for fear of sounding “too much”",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x071",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "used work or busyness to numb a breakup for months",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x072",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "realized I confuse anxiety and butterflies more often than I should",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x073",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "looked at an old text thread and pitied how much I begged for basics",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x074",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "promised never to beg for attention again—and kept that promise hard",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x075",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "felt genuinely scared of trusting my own judgment in love",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x076",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had to grieve a future with someone who is still alive and well",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x077",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "realized closure was just me deciding to stop looking backward",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x078",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "discovered what true respect feels like and vowed never to accept less",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x079",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "wondered if someone I hurt ever healed from my carelessness",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x080",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "felt a sudden wave of tenderness for a version of me who loved too blindly",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x081",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "told someone “you deserve better” when I really meant “I won’t grow up for you”",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x082",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "chosen my own self-respect over a connection that felt intoxicating",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x083",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "finally recognized the difference between peace and boredom in love",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x084",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "opened up completely to someone and discovered they actually stayed",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x085",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kept a secret spark alive way longer than common sense allowed",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x086",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had an unforgettable honest midnight talk that saved a relationship",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x087",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "learned that silence during intimacy hurts far worse than awkward words",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x088",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "realized the bravest romantic move is saying exactly what I feel first",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x089",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "let go of someone gently without making them the villain",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x090",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "felt whole on my own for the first time in years",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x091",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "realized love isn’t supposed to feel like walking on eggshells",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-hard-nonveg-prompt-x092",
+    "game": "never-have-i-ever",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "looked back at my hardest breakup and felt thankful it freed me",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x001",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kissed someone within twenty minutes of meeting them for the first time",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x002",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "snuck off during a party or wedding for a secret make-out session",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x003",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a spicy dream about someone in my actual friend circle and woken up confused",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x004",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kept an unforgettable night completely secret from even my best friend",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x005",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "sent a boldly suggestive text to the wrong thread and died for five seconds",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x006",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "flirted outrageously just to see someone else get visibly flustered",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x007",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a wild whirlwind weekend romance while traveling",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x008",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "skinny-dipped or gone on a daring midnight swim",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x009",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "made out with someone in a spot way too public to be safe",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x010",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "received a compliment so bold it left me completely speechless",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x011",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "taken someone’s breath away—or had mine taken—with one whispered line",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x012",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "played a party game that escalated way faster than the host intended",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x013",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "dated someone purely for the thrill knowing it was pure chaos",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x014",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kissed someone just inches away from friends without them noticing",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x015",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a late-night drive turn into an unexpected sunrise together",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x016",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "caught feelings during what was strictly supposed to be a one-night spark",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x017",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "worn something daring purely to watch one person’s jaw drop",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x018",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a secret rule-breaking crush at work, gym, or college",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x019",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "answered a risky truth honestly just to stun the whole table",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x020",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "received a naughty voice note at the worst possible public moment",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x021",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "made out in the rain, on a rooftop, or against a locked door",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x022",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "fantasized about someone’s hands, voice, or smile mid-conversation",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x023",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had someone pull me close by the waist and totally shut down my brain",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x024",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "sent a daring photo or outfit teaser and waited impatiently for the reply",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x025",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "broken a “no roommates / no coworkers / no friends” rule immediately",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x026",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had an ex try to win me back with sheer physical chemistry",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x027",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten flustered by a partner speaking in a totally different tone",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x028",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kissed someone solely because the dare in truth-or-dare gave me an excuse",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x029",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "whispered something bold in someone’s ear in a crowded room",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x030",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "stayed in a hotel or cabin where we barely left the room all weekend",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x031",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "caught someone biting their lip while looking at me and lost my train of thought",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x032",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had an undeniable attraction to a rival or someone I claimed to dislike",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x033",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "accepted a bold midnight “come over” invite in under two minutes",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x034",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "tried something totally new in romance just to surprise a partner",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x035",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a secret code word with a partner for wanting to leave a party early",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x036",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "spent an entire evening trading subtle touches under a dinner table",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x037",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten caught coming home way too early in the morning in yesterday’s outfit",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x038",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "dared someone to prove they were as bold as they talked",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x039",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had someone trace a finger down my back and immediately lose focus",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x040",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "dated someone whose reputation scared my friends—and loved the rush",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x041",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a spicy inside joke with someone that made both of us smirk in public",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x042",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "turned off every light except candles or string lights on purpose",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x043",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten an unexpectedly bold text while sitting at family dinner",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x044",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had someone leave a subtle mark right where a collar barely hides it",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x045",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kissed someone in a movie theater back row like a teenager",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x046",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "played a “who breaks eye contact first” game that ended in a kiss",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x047",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kept a spare dress shirt or hoodie strictly for unforgettable mornings after",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x048",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "sent a bold message and switched my phone to airplane mode immediately",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x049",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had someone pull me into an empty room just to talk… and definitely not talk",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x050",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "felt an instant magnetic pull across a dance floor",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x051",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a midnight balcony conversation turn dangerously romantic",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x052",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "blushed furiously when someone repeated what I’d whispered the night before",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x053",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "dated someone older or totally out of my usual circle for the adventure",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x054",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "made out while a ridiculous comedy or kids’ movie played in the background",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x055",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a partner surprise me dressed to kill when I opened the door",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x056",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "crossed off a romantic bucket-list moment I never expected to actually try",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x057",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten playfully pinned against a wall mid-laugh",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x058",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had to straighten my hair and clothes fast before walking back to friends",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x059",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten a bold compliment on my scent, skin, or voice that I still remember",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x060",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kept a secret weekend away completely off social media",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x061",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "initiated a kiss completely out of nowhere mid-sentence",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x062",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had someone take my hand and put it on their heartbeat",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x063",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "traded outfits or oversized shirts at midnight as an excuse to hang out",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x064",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "laughed breathlessly because we both couldn’t keep our hands steady",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x065",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "told a bold little lie to ditch a dull event and meet someone else",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x066",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a slow-burn tension snap all at once in a parked car",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x067",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten way too distracted cooking dinner together",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x068",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "sent a risky “wish you were here right now” text from a quiet room",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x069",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had someone whisper “say that again” in a low voice",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x070",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "shared a bath, hot tub, or midnight pool dip under stars",
+    "is_reserve": 0
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x071",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "spent twenty minutes saying goodbye in a hallway and never actually left",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x072",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "felt dizzy from one really good kiss",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x073",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "let someone lead a dance way closer than usual",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x074",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten caught smiling at a dirty joke nobody else in the room heard",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x075",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kept a wild party story strictly locked in the vault until tonight",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x076",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a partner wake me up with kisses instead of an alarm",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x077",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "broken my own curfew for a single goodnight kiss",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x078",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had someone steal my breath just by adjusting my necklace or tie",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x079",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten completely swept up in the heat of the moment on vacation",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x080",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "answered a cheeky “what are you wearing?” honestly",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x081",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "turned a boring rainy Sunday inside into an unforgettable day",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x082",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "caught my own reflection mid-smile knowing I looked dangerously happy",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x083",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "heard a compliment in the dark that stayed with me all week",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x084",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "played along with a risky dare just to see how far someone else would go",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x085",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had someone’s perfume or cologne stay on my pillow for three days",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x086",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "fallen for someone strictly because their energy felt electric",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x087",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "secretly hoped a power outage or storm would trap us inside longer",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x088",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "laughed about a clumsy intimate moment right as it happened",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x089",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "shared a cheeky wink across a serious dinner table",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x090",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a thrilling secret nobody in this room would ever guess about me",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x091",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "told someone exactly how attractive they looked without holding back",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x092",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "broken a minor rule just to steal ten private minutes together",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x093",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "shared one bed “strictly to sleep” and barely slept an hour",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x094",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "gotten butterflies remembering a single wild night from years ago",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x095",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "ended an amazing night thinking “oh, we are definitely trouble”",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x096",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "checked the clock at 4 a.m. wondering where the whole night vanished",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x097",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "kept a spicy souvenir note tucked inside a book or wallet",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x098",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "met someone whose gaze felt like a dare all on its own",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x099",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "felt zero hesitation saying “yes” when the moment finally arrived",
+    "is_reserve": 1
+  },
+  {
+    "id": "never-have-i-ever-wild-nonveg-prompt-x100",
+    "game": "never-have-i-ever",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "had a night so good even my friends noticed the glow next morning",
+    "is_reserve": 1
   }
 ]

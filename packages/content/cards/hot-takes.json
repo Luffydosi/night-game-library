@@ -1,0 +1,6302 @@
+[
+  {
+    "id": "hot-takes-easy-veg-prompt-x001",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pineapple absolutely belongs on spicy pizza.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x002",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Breakfast food tastes three times better at dinner.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x003",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Voice notes longer than 45 seconds should require prior written consent.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x004",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Cereal is technically a cold sweet soup.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x005",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sitting in a parked car for 15 minutes after arriving home is essential self-care.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x006",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Smooth peanut butter beats crunchy peanut butter every day.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x007",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Autumn is objectively the superior season.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x008",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Dark chocolate clears milk chocolate by a mile.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x009",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Rewatching comfort shows beats starting stressful new prestige dramas.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x010",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Fries dipped in ice cream or milkshake is elite engineering.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x011",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Cats are actually way more affectionate than people give them credit for.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x012",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "People who clap when an airplane lands are bringing great energy.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x013",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Morning workouts feel fake; evening workouts are when real strength appears.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x014",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Hot sauce fixes at least 80 percent of mediocre meals.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x015",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Aisle seats on flights beat window seats for anyone over age 22.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x016",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Water tastes completely different depending on cup temperature.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x017",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Group projects teach you more about human psychology than any class.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x018",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sunday evenings feel five times shorter than Tuesday mornings.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x019",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Leftover pizza cold from the fridge rivals fresh pizza.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x020",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Reading spoilers actually makes watching stressful shows way more relaxing.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x021",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Board games reveal a person’s true character faster than job interviews.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x022",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Mint chocolate does not taste like toothpaste—toothpaste stole its vibe.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x023",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Two pillows is the minimum acceptable number for a decent bed.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x024",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Street food almost always outclasses overpriced fine dining.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x025",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Tea beats coffee when it is pouring rain outside.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x026",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Putting ice in milk is an unforgivable crime.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x027",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Movie theater popcorn is better before the trailers even finish.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x028",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Flip-flops should never be worn anywhere further than a pool or beach.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x029",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "A nap under 20 minutes is just a cruel tease.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x030",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Homemade grilled cheese beats almost every gourmet sandwich.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x031",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Dog parks are the happiest places in any city.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x032",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Socks should never come off during an overnight flight.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x033",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Puzzles are basically calm solo escape rooms.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x034",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Car karaoke is peak musical performance.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x035",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sprinkles add zero flavor and purely texture chaos.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x036",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "A great intro song never gets skipped even on binge episode 19.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x037",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Corner brownies with crispy edges are the only acceptable brownies.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x038",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Audio books count completely as reading a book.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x039",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Checking the menu online three days before dinner is mandatory.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x040",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sparkling water tastes like static television with a fruit rumor.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x041",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "brunch with friends is wildly overrated compared to expensive tasting menus.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x042",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "brunch with friends is wildly overrated compared to noisy crowded clubs.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x043",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "brunch with friends is wildly overrated compared to soggy delivery bowls.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x044",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "brunch with friends is wildly overrated compared to sugary energy drinks.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x045",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "brunch with friends is wildly overrated compared to sweaty midday hikes.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x046",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "brunch with friends is wildly overrated compared to scrolling silently alone.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x047",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "brunch with friends is wildly overrated compared to third cup of iced coffee.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x048",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "brunch with friends is wildly overrated compared to listening politely in silence.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x049",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "fancy formal dinners is wildly overrated compared to noisy crowded clubs.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x050",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "fancy formal dinners is wildly overrated compared to soggy delivery bowls.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x051",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "fancy formal dinners is wildly overrated compared to sugary energy drinks.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x052",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "fancy formal dinners is wildly overrated compared to sweaty midday hikes.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x053",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "fancy formal dinners is wildly overrated compared to scrolling silently alone.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x054",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "fancy formal dinners is wildly overrated compared to third cup of iced coffee.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x055",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "fancy formal dinners is wildly overrated compared to listening politely in silence.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x056",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "fancy formal dinners is wildly overrated compared to expensive tasting menus.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x057",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "hot crispy street fries is wildly overrated compared to soggy delivery bowls.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x058",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "hot crispy street fries is wildly overrated compared to sugary energy drinks.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x059",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "hot crispy street fries is wildly overrated compared to sweaty midday hikes.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x060",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "hot crispy street fries is wildly overrated compared to scrolling silently alone.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x061",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "hot crispy street fries is wildly overrated compared to third cup of iced coffee.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x062",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "hot crispy street fries is wildly overrated compared to listening politely in silence.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x063",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "hot crispy street fries is wildly overrated compared to expensive tasting menus.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x064",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "hot crispy street fries is wildly overrated compared to noisy crowded clubs.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x065",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "iced green tea is wildly overrated compared to sugary energy drinks.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x066",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "iced green tea is wildly overrated compared to sweaty midday hikes.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x067",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "iced green tea is wildly overrated compared to scrolling silently alone.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x068",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "iced green tea is wildly overrated compared to third cup of iced coffee.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x069",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "iced green tea is wildly overrated compared to listening politely in silence.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x070",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "iced green tea is wildly overrated compared to expensive tasting menus.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x071",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "iced green tea is wildly overrated compared to noisy crowded clubs.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x072",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "iced green tea is wildly overrated compared to soggy delivery bowls.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x073",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "cozy rainy walks is wildly overrated compared to sweaty midday hikes.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x074",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "cozy rainy walks is wildly overrated compared to scrolling silently alone.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x075",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "cozy rainy walks is wildly overrated compared to third cup of iced coffee.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x076",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "cozy rainy walks is wildly overrated compared to listening politely in silence.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x077",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "cozy rainy walks is wildly overrated compared to expensive tasting menus.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x078",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "cozy rainy walks is wildly overrated compared to noisy crowded clubs.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x079",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "cozy rainy walks is wildly overrated compared to soggy delivery bowls.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x080",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "cozy rainy walks is wildly overrated compared to sugary energy drinks.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x081",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "board game marathons is wildly overrated compared to scrolling silently alone.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x082",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "board game marathons is wildly overrated compared to third cup of iced coffee.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x083",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "board game marathons is wildly overrated compared to listening politely in silence.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x084",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "board game marathons is wildly overrated compared to expensive tasting menus.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x085",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "board game marathons is wildly overrated compared to noisy crowded clubs.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x086",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "board game marathons is wildly overrated compared to soggy delivery bowls.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x087",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "board game marathons is wildly overrated compared to sugary energy drinks.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x088",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "board game marathons is wildly overrated compared to sweaty midday hikes.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x089",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "afternoon power naps is wildly overrated compared to third cup of iced coffee.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x090",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "afternoon power naps is wildly overrated compared to listening politely in silence.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x091",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "afternoon power naps is wildly overrated compared to expensive tasting menus.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x092",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "afternoon power naps is wildly overrated compared to noisy crowded clubs.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x093",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "afternoon power naps is wildly overrated compared to soggy delivery bowls.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x094",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "afternoon power naps is wildly overrated compared to sugary energy drinks.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x095",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "afternoon power naps is wildly overrated compared to sweaty midday hikes.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x096",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "afternoon power naps is wildly overrated compared to scrolling silently alone.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x097",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "car karaoke duets is wildly overrated compared to listening politely in silence.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x098",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "car karaoke duets is wildly overrated compared to expensive tasting menus.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x099",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "car karaoke duets is wildly overrated compared to noisy crowded clubs.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-veg-prompt-x100",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "car karaoke duets is wildly overrated compared to soggy delivery bowls.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x001",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "First-date coffee walks beat expensive three-course dinners every single time.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x002",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Texting compatibility predicts almost nothing about real-life chemistry.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x003",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "“Hey” as a first dating-app message deserves an automatic polite skip.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x004",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playing hard to get is outdated; clear enthusiasm is ten times hotter.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x005",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Shared humor matters far more long-term than shared hobbies.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x006",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Holding hands while walking beats almost every grand romantic gesture.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x007",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Good cologne or perfume adds at least two instant points to attraction.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x008",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Friends-to-lovers clears strangers-to-lovers as the best love trope.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x009",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Checking a crush’s playlist tells you more than checking their horoscope.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x010",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Double-texting shamelessly when you actually care is refreshing, not desperate.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x011",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Split bills on a casual first date keeps things super low-pressure.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x012",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A warm genuine laugh is infinitely sexier than trying to act mysterious.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x013",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Good morning texts are sweet when natural, robotic when forced daily.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x014",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Bookstore dates are severely underrated.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x015",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "You can tell within twenty minutes of dinner if a second date makes sense.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x016",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Matching energy in texting pace matters way more than punctuation.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x017",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A bad sense of humor is an instant chemistry killer.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x018",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Making the first move is attractive regardless of gender.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x019",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Height preferences are wildly exaggerated compared to actual presence and charm.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x020",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Voice notes early on speed up comfort way faster than texting.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x021",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sharing dessert off one plate is mandatory cozy date etiquette.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x022",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Complimenting someone’s style beats generic “you’re hot” openers.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x023",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Car-ride late-night talks beat loud club nights easily.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x024",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Having high standards keeps your peace safer than rushing into matches.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x025",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Slow dancing in kitchen socks beats any overpriced Valentine’s reservation.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x026",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Flirting playfully keeps even five-year relationships feeling electric.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x027",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Punctuality on a first date is secretly one of the hottest green flags.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x028",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A great smile carries way further than flawless features.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x029",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "People who treat waitstaff warmly instantly become ten times more attractive.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x030",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Small thoughtful surprises beat giant scripted anniversary gifts.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x031",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Falling for someone’s voice happens way more often than people admit.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x032",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Romantic tension over eye contact is undefeated.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x033",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honesty on a first date saves everyone months of guesswork.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x034",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rainy-day dates have an unfair 10x cinematic advantage.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x035",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Cheesy rom-coms secretly set great standards for tiny acts of care.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x036",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sharing music headphones is peak modern romance.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x037",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Being genuinely curious and asking good questions beats flexing accomplishments.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x038",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Taking candids of your date without them posing is elite affection.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x039",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A calm confident presence beats loud bragging in any room.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x040",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Goodnight calls beat dry “gn” texts every night of the week.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x041",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "playful witty teasing always beats scripted pickup lines on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x042",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "playful witty teasing always beats stiff fancy steak dinners on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x043",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "playful witty teasing always beats awkward formal goodbyes on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x044",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "playful witty teasing always beats checking phones constantly on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x045",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "playful witty teasing always beats dry one-word replies on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x046",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "playful witty teasing always beats loud nightclub yelling on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x047",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "playful witty teasing always beats posing stiffly for selfies on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x048",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "playful witty teasing always beats over-the-top generic gifts on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x049",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "shared midnight fries always beats stiff fancy steak dinners on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x050",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "shared midnight fries always beats awkward formal goodbyes on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x051",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "shared midnight fries always beats checking phones constantly on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x052",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "shared midnight fries always beats dry one-word replies on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x053",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "shared midnight fries always beats loud nightclub yelling on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x054",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "shared midnight fries always beats posing stiffly for selfies on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x055",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "shared midnight fries always beats over-the-top generic gifts on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x056",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "shared midnight fries always beats scripted pickup lines on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x057",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "holding hands naturally always beats awkward formal goodbyes on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x058",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "holding hands naturally always beats checking phones constantly on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x059",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "holding hands naturally always beats dry one-word replies on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x060",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "holding hands naturally always beats loud nightclub yelling on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x061",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "holding hands naturally always beats posing stiffly for selfies on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x062",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "holding hands naturally always beats over-the-top generic gifts on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x063",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "holding hands naturally always beats scripted pickup lines on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x064",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "holding hands naturally always beats stiff fancy steak dinners on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x065",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "lingering eye contact always beats checking phones constantly on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x066",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "lingering eye contact always beats dry one-word replies on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x067",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "lingering eye contact always beats loud nightclub yelling on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x068",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "lingering eye contact always beats posing stiffly for selfies on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x069",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "lingering eye contact always beats over-the-top generic gifts on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x070",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "lingering eye contact always beats scripted pickup lines on a memorable date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x071",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "lingering eye contact always beats stiff fancy steak dinners on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x072",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "lingering eye contact always beats awkward formal goodbyes on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x073",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "honest voice memos always beats dry one-word replies on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x074",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "honest voice memos always beats loud nightclub yelling on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x075",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "honest voice memos always beats posing stiffly for selfies on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x076",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "honest voice memos always beats over-the-top generic gifts on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x077",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "honest voice memos always beats scripted pickup lines on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x078",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "honest voice memos always beats stiff fancy steak dinners on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x079",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "honest voice memos always beats awkward formal goodbyes on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x080",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "honest voice memos always beats checking phones constantly on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x081",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "rainy bookstore browsing always beats loud nightclub yelling on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x082",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "rainy bookstore browsing always beats posing stiffly for selfies on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x083",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "rainy bookstore browsing always beats over-the-top generic gifts on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x084",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "rainy bookstore browsing always beats scripted pickup lines on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x085",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "rainy bookstore browsing always beats stiff fancy steak dinners on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x086",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "rainy bookstore browsing always beats awkward formal goodbyes on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x087",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "rainy bookstore browsing always beats checking phones constantly on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x088",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "rainy bookstore browsing always beats dry one-word replies on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x089",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "slow kitchen dancing always beats posing stiffly for selfies on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x090",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "slow kitchen dancing always beats over-the-top generic gifts on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x091",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "slow kitchen dancing always beats scripted pickup lines on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x092",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "slow kitchen dancing always beats stiff fancy steak dinners on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x093",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "slow kitchen dancing always beats awkward formal goodbyes on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x094",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "slow kitchen dancing always beats checking phones constantly on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x095",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "slow kitchen dancing always beats dry one-word replies on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x096",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "slow kitchen dancing always beats loud nightclub yelling on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x097",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "remembering tiny details always beats over-the-top generic gifts on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x098",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "remembering tiny details always beats scripted pickup lines on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x099",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "remembering tiny details always beats stiff fancy steak dinners on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-easy-nonveg-prompt-x100",
+    "game": "hot-takes",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "remembering tiny details always beats awkward formal goodbyes on a memorable date.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x001",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Ghosting an acquaintance after three failed reschedules is completely fair.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x002",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Tipping culture has gotten way out of hand for basic counter pickups.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x003",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Working four 10-hour days clears five 8-hour days effortlessly.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x004",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "People who reply to texts days later yet post stories hourly are lying about being busy.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x005",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Luxury clothing logos mostly scream insecurity rather than taste.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x006",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Weddings should max out at 50 guests and end with giant midnight snacks.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x007",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Giving unsolicited advice to friends rarely helps unless they explicitly ask.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x008",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Most meetings could have been a crisp four-bullet message.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x009",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Tipping off friends about surprise parties ruins 90 percent of the magic.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x010",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Hustle culture glorifies chronic exhaustion and calls it ambition.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x011",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Being brutally blunt without kindness isn’t honesty—it’s laziness.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x012",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Adult friendships require scheduling like flights and that is totally normal.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x013",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spending money on travel memories outperforms buying fancy depreciating gadgets.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x014",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Splitting a group restaurant bill evenly when someone ordered lobster is robbery.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x015",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Everyone needs one solo vacation before age 30.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x016",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Most “morning people” just secretly enjoy feeling superior before 8 a.m.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x017",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Phones should have a mandatory 1-hour lock after midnight on weekends.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x018",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Lending money to close friends should always be mentally treated as a gift.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x019",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "People who leave shopping carts loose in parking spots cannot be trusted with power.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x020",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Social media detoxes reveal how few people you actually miss talking to.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x021",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Birthday weeks are chaotic; you get one birthday day and maybe one dinner.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x022",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Quiet confidence scares loud manipulators faster than arguing.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x023",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Saying “no” without offering a fake detailed excuse is an essential adult skill.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x024",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "True maturity is realizing nobody else thinks about your awkward moments for five minutes.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x025",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Living completely alone for at least one year transforms self-reliance.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x026",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Gift cards are wildly underappreciated compared to clutter nobody wants.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x027",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Group chats over eight people inevitably split into secret sub-chats.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x028",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Being 15 minutes early is polite; showing up 15 minutes early unannounced to someone’s house is chaos.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x029",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Most nostalgia is just forgetting how stressed we actually were at age 17.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x030",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Admitting “I have no idea” immediately makes someone seem smarter.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x031",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Reclining an airplane seat all the way on a short 90-minute hop is selfish.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x032",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keeping pets indoors or supervised keeps both pets and wildlife safer.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x033",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Checking work emails on Sunday evening steals peace for zero extra reward.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x034",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Financial literacy should replace half of high school calculus for everyday life.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x035",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Friends who gently call out your blind spots are worth ten yes-men.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x036",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Public speakerphone calls on quiet trains should earn an instant $50 fine.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x037",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Cooking three simple meals cleanly beats owning twenty fancy unused kitchen appliances.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x038",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Comparing life milestones at age 28 is completely meaningless.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x039",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Taking pride in zero sleep is weird, not impressive.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x040",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Leaving a party quietly without a 20-minute farewell tour is elite.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x041",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing protecting Sunday quiet over hustling every weekend says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x042",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing protecting Sunday quiet over making elaborate fake excuses says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x043",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing protecting Sunday quiet over dragging massive suitcases says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x044",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing protecting Sunday quiet over defending wrong turns stubbornly says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x045",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing protecting Sunday quiet over 20-person loud restaurant checks says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x046",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing protecting Sunday quiet over buying flashy status logos says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x047",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing protecting Sunday quiet over hoarding unread newsletters says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x048",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing protecting Sunday quiet over 25-minute farewell hugs says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x049",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing saying no gracefully over making elaborate fake excuses says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x050",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing saying no gracefully over dragging massive suitcases says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x051",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing saying no gracefully over defending wrong turns stubbornly says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x052",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing saying no gracefully over 20-person loud restaurant checks says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x053",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing saying no gracefully over buying flashy status logos says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x054",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing saying no gracefully over hoarding unread newsletters says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x055",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing saying no gracefully over 25-minute farewell hugs says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x056",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing saying no gracefully over hustling every weekend says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x057",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing traveling solo lightly over dragging massive suitcases says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x058",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing traveling solo lightly over defending wrong turns stubbornly says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x059",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing traveling solo lightly over 20-person loud restaurant checks says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x060",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing traveling solo lightly over buying flashy status logos says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x061",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing traveling solo lightly over hoarding unread newsletters says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x062",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing traveling solo lightly over 25-minute farewell hugs says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x063",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing traveling solo lightly over hustling every weekend says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x064",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing traveling solo lightly over making elaborate fake excuses says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x065",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing admitting mistakes early over defending wrong turns stubbornly says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x066",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing admitting mistakes early over 20-person loud restaurant checks says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x067",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing admitting mistakes early over buying flashy status logos says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x068",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing admitting mistakes early over hoarding unread newsletters says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x069",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing admitting mistakes early over 25-minute farewell hugs says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x070",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing admitting mistakes early over hustling every weekend says everything about your personality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x071",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing admitting mistakes early over making elaborate fake excuses says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x072",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing admitting mistakes early over dragging massive suitcases says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x073",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing deep 2-person dinners over 20-person loud restaurant checks says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x074",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing deep 2-person dinners over buying flashy status logos says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x075",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing deep 2-person dinners over hoarding unread newsletters says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x076",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing deep 2-person dinners over 25-minute farewell hugs says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x077",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing deep 2-person dinners over hustling every weekend says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x078",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing deep 2-person dinners over making elaborate fake excuses says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x079",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing deep 2-person dinners over dragging massive suitcases says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x080",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing deep 2-person dinners over defending wrong turns stubbornly says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x081",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing saving quietly for freedom over buying flashy status logos says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x082",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing saving quietly for freedom over hoarding unread newsletters says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x083",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing saving quietly for freedom over 25-minute farewell hugs says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x084",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing saving quietly for freedom over hustling every weekend says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x085",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing saving quietly for freedom over making elaborate fake excuses says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x086",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing saving quietly for freedom over dragging massive suitcases says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x087",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing saving quietly for freedom over defending wrong turns stubbornly says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x088",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing saving quietly for freedom over 20-person loud restaurant checks says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x089",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing learning practical crafts over hoarding unread newsletters says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x090",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing learning practical crafts over 25-minute farewell hugs says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x091",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing learning practical crafts over hustling every weekend says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x092",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing learning practical crafts over making elaborate fake excuses says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x093",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing learning practical crafts over dragging massive suitcases says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x094",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing learning practical crafts over defending wrong turns stubbornly says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x095",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing learning practical crafts over 20-person loud restaurant checks says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x096",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing learning practical crafts over buying flashy status logos says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x097",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing leaving dull parties quietly over 25-minute farewell hugs says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x098",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing leaving dull parties quietly over hustling every weekend says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x099",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing leaving dull parties quietly over making elaborate fake excuses says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-veg-prompt-x100",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choosing leaving dull parties quietly over dragging massive suitcases says everything about your personality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x001",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Staying friends with an ex only works once zero lingering attraction remains on both sides.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x002",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Situationships mostly survive because someone enjoys benefits without clarity.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x003",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Checking a partner’s phone regularly means trust is already broken.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x004",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "“Right person, wrong time” is usually just an excuse for mismatched effort.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x005",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Closure comes from your own decision, almost never from an ex’s final speech.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x006",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "If someone leaves you constantly anxious, that is not butterflies—it’s inconsistency.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x007",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Keeping backup flirts around while in a committed match is emotional cheating.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x008",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Mixed signals should always be translated cleanly as a polite “no”.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x009",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dating apps turned romance into an exhausting comparison shopping catalog.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x010",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Splitting finances fairly beats hidden resentment over who pays.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x011",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sharing every relationship argument with your friend group makes healing harder later.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x012",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Physical chemistry can spark day one, yet true intimacy takes months of safety.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x013",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Going through an ex’s rebounds publicly online helps nobody heal.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x014",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "“I’m just bad at texting” vanishes magically when they truly like someone.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x015",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Settling out of fear of loneliness hurts worse than being solo peacefully.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x016",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Love languages are useful only if both partners actually practice the other’s language.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x017",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "First-kiss spark is awesome, though awkwardness on kiss one means nothing long-term.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x018",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Keeping ex-partner spicy photos after entering a new relationship is disrespectful.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x019",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Healthy conflict strengthens bonds; silent stonewalling destroys them.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x020",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dating someone purely to fix or rescue them never works.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x021",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Being fiercely selective saves years compared to giving endless benefit of doubt.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x022",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Waiting three days to text back after a great date is juvenile mind games.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x023",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long distance only survives with an explicit end date on the calendar.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x024",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A partner’s relationship with their own boundaries predicts how they treat yours.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x025",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Fierce loyalty in tiny everyday choices outweighs flashy grand gestures.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x026",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Emotional cheating hurts just as sharply as physical betrayal.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x027",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Jealousy isn’t proof of deep love—it’s usually unaddressed insecurity.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x028",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Everyone brings baggage; maturity is packing it neatly instead of dumping it on a date.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x029",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Publicly bashing an ex online after a quiet breakup makes everyone look petty.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x030",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Taking three months completely off dating after a long breakup should be mandatory.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x031",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Attraction can absolutely grow slowly once real warmth and safety click.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x032",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Refusing to meet halfway on basic communication kills even wild chemistry.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x033",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Romantic privacy protects early relationships from unsolicited group opinions.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x034",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "“You deserve better” is almost always code for “I won’t step up”.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x035",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Respecting a clean “no” gracefully makes someone infinitely more admirable.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x036",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Healthy couples still need solo nights and independent friendships.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x037",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Falling for potential instead of present behavior is the number-one heartbreak trap.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x038",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest incompatibility talks at month one are a gift, not cruelty.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x039",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Real peace feels calm and exciting together, never chaotic.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x040",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "People show you who they are in how they handle minor disappointments.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x041",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, ghosting without clarity destroys attraction faster than honest gentle closure.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x042",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, ghosting without clarity destroys attraction faster than clear direct intentions.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x043",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, ghosting without clarity destroys attraction faster than calm vulnerable listening.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x044",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, ghosting without clarity destroys attraction faster than protecting couple privacy.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x045",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, ghosting without clarity destroys attraction faster than slowing down to observe.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x046",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, ghosting without clarity destroys attraction faster than saying “I’m excited to see you”.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x047",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, ghosting without clarity destroys attraction faster than loving present reality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x048",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, ghosting without clarity destroys attraction faster than fighting problems not partners.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x049",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, keeping backup exes around destroys attraction faster than clear direct intentions.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x050",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, keeping backup exes around destroys attraction faster than calm vulnerable listening.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x051",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, keeping backup exes around destroys attraction faster than protecting couple privacy.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x052",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, keeping backup exes around destroys attraction faster than slowing down to observe.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x053",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, keeping backup exes around destroys attraction faster than saying “I’m excited to see you”.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x054",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, keeping backup exes around destroys attraction faster than loving present reality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x055",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, keeping backup exes around destroys attraction faster than fighting problems not partners.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x056",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, keeping backup exes around destroys attraction faster than honest gentle closure.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x057",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, playing cool three-day games destroys attraction faster than calm vulnerable listening.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x058",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, playing cool three-day games destroys attraction faster than protecting couple privacy.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x059",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, playing cool three-day games destroys attraction faster than slowing down to observe.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x060",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, playing cool three-day games destroys attraction faster than saying “I’m excited to see you”.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x061",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, playing cool three-day games destroys attraction faster than loving present reality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x062",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, playing cool three-day games destroys attraction faster than fighting problems not partners.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x063",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, playing cool three-day games destroys attraction faster than honest gentle closure.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x064",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, playing cool three-day games destroys attraction faster than clear direct intentions.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x065",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, sharing every fight online destroys attraction faster than protecting couple privacy.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x066",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, sharing every fight online destroys attraction faster than slowing down to observe.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x067",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, sharing every fight online destroys attraction faster than saying “I’m excited to see you”.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x068",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, sharing every fight online destroys attraction faster than loving present reality.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x069",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, sharing every fight online destroys attraction faster than fighting problems not partners.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x070",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, sharing every fight online destroys attraction faster than honest gentle closure.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x071",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, sharing every fight online destroys attraction faster than clear direct intentions.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x072",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, sharing every fight online destroys attraction faster than calm vulnerable listening.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x073",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, ignoring early red flags destroys attraction faster than slowing down to observe.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x074",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, ignoring early red flags destroys attraction faster than saying “I’m excited to see you”.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x075",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, ignoring early red flags destroys attraction faster than loving present reality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x076",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, ignoring early red flags destroys attraction faster than fighting problems not partners.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x077",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, ignoring early red flags destroys attraction faster than honest gentle closure.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x078",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, ignoring early red flags destroys attraction faster than clear direct intentions.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x079",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, ignoring early red flags destroys attraction faster than calm vulnerable listening.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x080",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, ignoring early red flags destroys attraction faster than protecting couple privacy.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x081",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, hiding real intentions destroys attraction faster than saying “I’m excited to see you”.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x082",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, hiding real intentions destroys attraction faster than loving present reality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x083",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, hiding real intentions destroys attraction faster than fighting problems not partners.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x084",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, hiding real intentions destroys attraction faster than honest gentle closure.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x085",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, hiding real intentions destroys attraction faster than clear direct intentions.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x086",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, hiding real intentions destroys attraction faster than calm vulnerable listening.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x087",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, hiding real intentions destroys attraction faster than protecting couple privacy.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x088",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, hiding real intentions destroys attraction faster than slowing down to observe.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x089",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, comparing dates publicly destroys attraction faster than loving present reality.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x090",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, comparing dates publicly destroys attraction faster than fighting problems not partners.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x091",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, comparing dates publicly destroys attraction faster than honest gentle closure.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x092",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, comparing dates publicly destroys attraction faster than clear direct intentions.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x093",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, comparing dates publicly destroys attraction faster than calm vulnerable listening.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x094",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, comparing dates publicly destroys attraction faster than protecting couple privacy.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x095",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, comparing dates publicly destroys attraction faster than slowing down to observe.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x096",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, comparing dates publicly destroys attraction faster than saying “I’m excited to see you”.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x097",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, passive-aggressive silence destroys attraction faster than fighting problems not partners.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x098",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, passive-aggressive silence destroys attraction faster than honest gentle closure.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x099",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, passive-aggressive silence destroys attraction faster than clear direct intentions.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-medium-nonveg-prompt-x100",
+    "game": "hot-takes",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In dating, passive-aggressive silence destroys attraction faster than calm vulnerable listening.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x001",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Most people value safety over truth even when claiming they want honesty.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x002",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Forgiving someone does not obligate you to ever reopen access to your life.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x003",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Luck plays a far larger role in wild career wins than successful people admit.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x004",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Outgrowing lifelong friends quietly is sadder yet healthier than forcing fake closeness.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x005",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Parents are just flawed humans improvising too, and realizing that stings before it heals.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x006",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Silence in the face of subtle cruelty makes bystanders partly responsible.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x007",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Regret over risks never taken outlasts embarrassment over public failures.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x008",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Absolute fairness is a myth; deliberate kindness makes life livable.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x009",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Most strong opinions online exist for tribal belonging rather than real conviction.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x010",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Success without anyone genuine to celebrate with feels remarkably empty.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x011",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Changing your mind publicly after new evidence is peak intellectual strength.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x012",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Grief never shrinks—your life simply grows wider around it slowly.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x013",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Chasing perfection is mostly sophisticated procrastination wearing fancy clothes.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x014",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "People judge themselves by intentions and judge everyone else strictly by outcomes.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x015",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Loyalty to broken systems hurts the kindest contributors first.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x016",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Happiness isn’t a destination; contentment with imperfect days is.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x017",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "True confidence looks remarkably quiet compared to performative arrogance.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x018",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Many “lazy” people are actually exhausted, burnt-out, or quietly terrified of failing.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x019",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Cutting off toxic family ties can be an act of self-preservation, not selfishness.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x020",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Wealth buys freedom and calm far more reliably than it buys deeper joy.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x021",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Most misunderstandings stem from unspoken expectations nobody agreed to.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x022",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Healing from trauma requires grieving versions of life that never happened.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x023",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Curiosity beats certainty in almost every worthwhile human conversation.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x024",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Self-respect is built in tiny private promises kept when nobody applauds.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x025",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Real courage is speaking warmly and steadily while your hands are visibly shaking.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x026",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "You cannot rescue someone who actively chooses not to swim.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x027",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Aging brings far more clarity and self-compassion than youth ever promised.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x028",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "A slow ordinary life lived intentionally outweighs flashy hustle burnt out at 40.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x029",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Empathy without boundaries eventually turns into quiet resentment.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x030",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Knowing when to walk away cleanly is twice as hard as knowing when to grind.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x031",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Real integrity shows when telling the truth directly costs you something valuable.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x032",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Unspoken expectations are premeditated resentments waiting for a spark.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x033",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Nobody owes you closure—making peace on your own is true independence.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x034",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Being slightly misunderstood beats shrinking endlessly to fit small rooms.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x035",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "True friendship survives years of silence and resumes in five effortless minutes.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x036",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pain does not automatically make you wiser unless you actually reflect without bitterness.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x037",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Fear of disappointment stops more dreams than lack of talent ever did.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x038",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Humility means knowing you might be wrong without collapsing into self-doubt.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x039",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Gratitude changes perspective only when it doesn’t silence real pain.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x040",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Peace of mind is worth walking away from rooms where you constantly shrink.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x041",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing uncomfortable personal truth even when everyone picks popular applause.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x042",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing uncomfortable personal truth even when everyone picks loud performative speeches.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x043",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing uncomfortable personal truth even when everyone picks clinging to dead routines.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x044",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing uncomfortable personal truth even when everyone picks holding bitter grudges.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x045",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing uncomfortable personal truth even when everyone picks unsolicited quick lecturing.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x046",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing uncomfortable personal truth even when everyone picks winning petty ego points.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x047",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing uncomfortable personal truth even when everyone picks blaming bad luck forever.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x048",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing uncomfortable personal truth even when everyone picks easy short-term approval.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x049",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing quiet daily integrity even when everyone picks loud performative speeches.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x050",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing quiet daily integrity even when everyone picks clinging to dead routines.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x051",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing quiet daily integrity even when everyone picks holding bitter grudges.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x052",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing quiet daily integrity even when everyone picks unsolicited quick lecturing.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x053",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing quiet daily integrity even when everyone picks winning petty ego points.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x054",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing quiet daily integrity even when everyone picks blaming bad luck forever.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x055",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing quiet daily integrity even when everyone picks easy short-term approval.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x056",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing quiet daily integrity even when everyone picks popular applause.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x057",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing walking away peacefully even when everyone picks clinging to dead routines.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x058",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing walking away peacefully even when everyone picks holding bitter grudges.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x059",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing walking away peacefully even when everyone picks unsolicited quick lecturing.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x060",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing walking away peacefully even when everyone picks winning petty ego points.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x061",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing walking away peacefully even when everyone picks blaming bad luck forever.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x062",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing walking away peacefully even when everyone picks easy short-term approval.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x063",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing walking away peacefully even when everyone picks popular applause.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x064",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing walking away peacefully even when everyone picks loud performative speeches.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x065",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing forgiving without access even when everyone picks holding bitter grudges.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x066",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing forgiving without access even when everyone picks unsolicited quick lecturing.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x067",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing forgiving without access even when everyone picks winning petty ego points.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x068",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing forgiving without access even when everyone picks blaming bad luck forever.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x069",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing forgiving without access even when everyone picks easy short-term approval.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x070",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing forgiving without access even when everyone picks popular applause.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x071",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing forgiving without access even when everyone picks loud performative speeches.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x072",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing forgiving without access even when everyone picks clinging to dead routines.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x073",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing listening without fixing even when everyone picks unsolicited quick lecturing.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x074",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing listening without fixing even when everyone picks winning petty ego points.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x075",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing listening without fixing even when everyone picks blaming bad luck forever.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x076",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing listening without fixing even when everyone picks easy short-term approval.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x077",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing listening without fixing even when everyone picks popular applause.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x078",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing listening without fixing even when everyone picks loud performative speeches.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x079",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing listening without fixing even when everyone picks clinging to dead routines.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x080",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing listening without fixing even when everyone picks holding bitter grudges.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x081",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing curiosity during disagreement even when everyone picks winning petty ego points.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x082",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing curiosity during disagreement even when everyone picks blaming bad luck forever.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x083",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing curiosity during disagreement even when everyone picks easy short-term approval.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x084",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing curiosity during disagreement even when everyone picks popular applause.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x085",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing curiosity during disagreement even when everyone picks loud performative speeches.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x086",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing curiosity during disagreement even when everyone picks clinging to dead routines.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x087",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing curiosity during disagreement even when everyone picks holding bitter grudges.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x088",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing curiosity during disagreement even when everyone picks unsolicited quick lecturing.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x089",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing honest self-reflection even when everyone picks blaming bad luck forever.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x090",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing honest self-reflection even when everyone picks easy short-term approval.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x091",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing honest self-reflection even when everyone picks popular applause.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x092",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing honest self-reflection even when everyone picks loud performative speeches.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x093",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing honest self-reflection even when everyone picks clinging to dead routines.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x094",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing honest self-reflection even when everyone picks holding bitter grudges.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x095",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing honest self-reflection even when everyone picks unsolicited quick lecturing.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x096",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing honest self-reflection even when everyone picks winning petty ego points.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x097",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing choosing long-term peace even when everyone picks easy short-term approval.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x098",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing choosing long-term peace even when everyone picks popular applause.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x099",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing choosing long-term peace even when everyone picks loud performative speeches.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-veg-prompt-x100",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Growth demands choosing choosing long-term peace even when everyone picks clinging to dead routines.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x001",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Love alone is completely insufficient without shared respect, timing, and effort.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x002",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Peace in a mature partnership feels gentler than movies pretend—and infinitely better.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x003",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "People rarely cheat out of sheer accident; a dozen tiny boundary choices precede it.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x004",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Fear of genuine vulnerability sabotages more good relationships than distance does.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x005",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Staying together “for history” steals years both people could spend truly seen.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x006",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choosing safety without spark eventually breeds quiet grief just like chaos without safety.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x007",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "You teach partners how to treat you by what disrespect you tolerate silently.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x008",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Real intimacy requires risking rejection by stating desires plainly.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x009",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Passion evolves naturally over decades; effort and curiosity keep warmth alive.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x010",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Falling out of love can happen gently without either person being a monster.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x011",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Keeping walls ten feet high protects you from heartbreak and locks joy outside too.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x012",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Most relationship fights about chores are actually unspoken fights about feeling unseen.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x013",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Forgiving betrayal without rebuilding concrete accountability just invites repeats.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x014",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Being deeply desired means nothing if your partner cannot hold your tears kindly.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x015",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Unhealed wounds from past lovers routinely punish innocent new partners.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x016",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "True compatibility shows brightest during grief, illness, and financial stress.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x017",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wanting deep romance and fierce personal independence can coexist cleanly.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x018",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Staying with someone purely because they need rescuing breeds hidden contempt.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x019",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Love is an active daily verb long after initial chemistry fades into rhythm.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x020",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nobody completes you—two whole humans simply choose to walk beside each other.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x021",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Intimacy thrives on curiosity; assuming you already know everything kills desire.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x022",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Walking away while you still care hurts cleanly compared to waiting until hate settles.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x023",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Emotional safety is the strongest aphrodisiac for long-term attraction.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x024",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Protecting a partner’s ego with dishonesty silently rots real closeness.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x025",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Comparing current love against idealized past flames steals present joy.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x026",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Genuine apology requires changed behavior, not dramatic tears and flowers.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x027",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Mutual respect outlasts physical attraction through every season of life.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x028",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Asking openly for reassurance is healthy adulthood, never weakness.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x029",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Settling into quiet loneliness next to a partner hurts ten times worse than solo peace.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x030",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "True partnership means fighting the problem together instead of fighting each other.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x031",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Secrecy in a relationship poisons far more bonds than awkward honesty.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x032",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Attraction needs space and individuality to stay alive inside closeness.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x033",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choosing who you build a life with is the highest-stakes financial and emotional decision.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x034",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Patience during hard chapters creates depth instant sparks can never counterfeit.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x035",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honesty about physical and emotional desires isn’t greedy—it prevents quiet resentment.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x036",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sometimes loving someone means letting them grow far away from you.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x037",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A partner who celebrates your growth without feeling threatened is priceless.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x038",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Broken trust never returns to factory settings; it becomes something brand new if rebuilt.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x039",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Self-love sets the exact floor for what affection you ever accept again.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x040",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Calm honesty whispered safely beats grand theatrical romance every single year.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x041",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on calm emotional safety than on high-drama fireworks.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x042",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on calm emotional safety than on silent week-long stonewalling.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x043",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on calm emotional safety than on guessing games in bed.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x044",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on calm emotional safety than on codependent rescuing.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x045",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on calm emotional safety than on flashy empty apologies.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x046",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on calm emotional safety than on wearing cold armor forever.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x047",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on calm emotional safety than on testing loyalty with jealousy.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x048",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on calm emotional safety than on shrinking to stay safe.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x049",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on repairing conflict kindly than on silent week-long stonewalling.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x050",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on repairing conflict kindly than on guessing games in bed.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x051",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on repairing conflict kindly than on codependent rescuing.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x052",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on repairing conflict kindly than on flashy empty apologies.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x053",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on repairing conflict kindly than on wearing cold armor forever.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x054",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on repairing conflict kindly than on testing loyalty with jealousy.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x055",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on repairing conflict kindly than on shrinking to stay safe.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x056",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on repairing conflict kindly than on high-drama fireworks.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x057",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on honest awkward desire talks than on guessing games in bed.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x058",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on honest awkward desire talks than on codependent rescuing.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x059",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on honest awkward desire talks than on flashy empty apologies.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x060",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on honest awkward desire talks than on wearing cold armor forever.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x061",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on honest awkward desire talks than on testing loyalty with jealousy.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x062",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on honest awkward desire talks than on shrinking to stay safe.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x063",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on honest awkward desire talks than on high-drama fireworks.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x064",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on honest awkward desire talks than on silent week-long stonewalling.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x065",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on independent mutual support than on codependent rescuing.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x066",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on independent mutual support than on flashy empty apologies.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x067",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on independent mutual support than on wearing cold armor forever.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x068",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on independent mutual support than on testing loyalty with jealousy.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x069",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on independent mutual support than on shrinking to stay safe.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x070",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on independent mutual support than on high-drama fireworks.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x071",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on independent mutual support than on silent week-long stonewalling.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x072",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on independent mutual support than on guessing games in bed.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x073",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on consistent daily loyalty than on flashy empty apologies.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x074",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on consistent daily loyalty than on wearing cold armor forever.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x075",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on consistent daily loyalty than on testing loyalty with jealousy.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x076",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on consistent daily loyalty than on shrinking to stay safe.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x077",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on consistent daily loyalty than on high-drama fireworks.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x078",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on consistent daily loyalty than on silent week-long stonewalling.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x079",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on consistent daily loyalty than on guessing games in bed.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x080",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on consistent daily loyalty than on codependent rescuing.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x081",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on staying soft after storms than on wearing cold armor forever.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x082",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on staying soft after storms than on testing loyalty with jealousy.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x083",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on staying soft after storms than on shrinking to stay safe.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x084",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on staying soft after storms than on high-drama fireworks.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x085",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on staying soft after storms than on silent week-long stonewalling.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x086",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on staying soft after storms than on guessing games in bed.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x087",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on staying soft after storms than on codependent rescuing.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x088",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on staying soft after storms than on flashy empty apologies.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x089",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on respecting quiet boundaries than on testing loyalty with jealousy.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x090",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on respecting quiet boundaries than on shrinking to stay safe.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x091",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on respecting quiet boundaries than on high-drama fireworks.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x092",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on respecting quiet boundaries than on silent week-long stonewalling.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x093",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on respecting quiet boundaries than on guessing games in bed.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x094",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on respecting quiet boundaries than on codependent rescuing.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x095",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on respecting quiet boundaries than on flashy empty apologies.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x096",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on respecting quiet boundaries than on wearing cold armor forever.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x097",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on celebrating each other’s growth than on shrinking to stay safe.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x098",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on celebrating each other’s growth than on high-drama fireworks.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x099",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on celebrating each other’s growth than on silent week-long stonewalling.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-hard-nonveg-prompt-x100",
+    "game": "hot-takes",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long-term love depends far more on celebrating each other’s growth than on guessing games in bed.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x001",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Slow intense eye contact in silence builds more heat than any pickup line.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x002",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playing a little dangerously bold on dates makes life infinitely more memorable.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x003",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Verbal teasing for an hour before even kissing is peak tension engineering.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x004",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Good chemistry can turn a boring rainy kitchen night better than a five-star resort.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x005",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spontaneous midnight kisses beat planned romantic dinners every time.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x006",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Knowing exactly what you want and asking confidently is breathtakingly attractive.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x007",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Keeping a strictly two-person wild secret makes every normal room feel electric.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x008",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "An unexpectedly bold voice change mid-conversation is dangerously effective.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x009",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Laughing breathlessly right in the middle of passion makes intimacy way better.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x010",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Morning-after tangled sheets and oversized tees beat midnight glamour easily.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x011",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A partner who initiates unexpectedly while doing boring chores keeps sparks eternal.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x012",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Risky hallway or elevator kisses bring back instant teenager-thrill butterflies.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x013",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confidence beats conventional looks nine times out of ten when tension starts.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x014",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Saying “lock the door” calmly is one of the hottest three-word sentences.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x015",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sensory mystery—candlelight, music, slow touch—beats rushing every single time.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x016",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Complimenting someone’s scent or voice quietly hits deeper than calling them hot.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x017",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "An unbothered wicked smirk beats over-rehearsed smoothness.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x018",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Staying strictly clothed during an outrageous flirt dare can still turn the room electric.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x019",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A sudden rainstorm kiss deserves every cheesy romance movie cliché.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x020",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "People who seem super reserved in public often hold the wildest surprises.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x021",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Great kissing chemistry is completely impossible to fake.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x022",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Roleplaying meeting as complete strangers at a hotel bar keeps long bonds spicy.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x023",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Trading bold whispers across a crowded room is elite couple mischief.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x024",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Slow fingers through hair can shut down a clever brain in three seconds flat.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x025",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Taking zero phones on a weekend suite trip should be a yearly rule.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x026",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playful neck kisses defeat almost every defense mechanism known to science.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x027",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A fearless direct “come here” works ten times better than vague hinting.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x028",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Good intimacy thrives on playful curiosity without taking yourself too seriously.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x029",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Leaving subtle collar-hidden marks is cheeky when both partners adore it.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x030",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Turning off every bright overhead light makes every touch feel twice as vivid.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x031",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Tangled 4 a.m. conversations feel straighter and braver than daylight talks.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x032",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dancing way too close in an empty kitchen clears every nightclub easily.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x033",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Flirting effortlessly with your own partner after years together is true mastery.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x034",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Knowing when to hush teasing with a sudden soft kiss is an art form.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x035",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Midnight rooftop breezes and shared coats create instant romance.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x036",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest unguarded desire beats awkward fake coolness every time.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x037",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A cheeky truth-or-dare game among consenting adults unlocks laughter fast.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x038",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Waking up to slow lazy kisses beats every alarm clock invented.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x039",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spontaneous detour drives with zero destination turn into the best nights.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x040",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Zero awkwardness the morning after is the hallmark of amazing chemistry.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x041",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than slow lingering neck kisses paired with muted background playlists.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x042",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than slow lingering neck kisses paired with locked hotel privacy.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x043",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than slow lingering neck kisses paired with playful power banter.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x044",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than slow lingering neck kisses paired with shared hot cocoa.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x045",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than slow lingering neck kisses paired with slow unhurried pacing.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x046",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than slow lingering neck kisses paired with breathless laughter.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x047",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than slow lingering neck kisses paired with open unfiltered curiosity.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x048",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than slow lingering neck kisses paired with stolen hallway moments.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x049",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than candlelit rainstorms paired with locked hotel privacy.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x050",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than candlelit rainstorms paired with playful power banter.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x051",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than candlelit rainstorms paired with shared hot cocoa.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x052",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than candlelit rainstorms paired with slow unhurried pacing.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x053",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than candlelit rainstorms paired with breathless laughter.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x054",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than candlelit rainstorms paired with open unfiltered curiosity.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x055",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than candlelit rainstorms paired with stolen hallway moments.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x056",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than candlelit rainstorms paired with muted background playlists.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x057",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than cheeky whispered dares paired with playful power banter.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x058",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than cheeky whispered dares paired with shared hot cocoa.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x059",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than cheeky whispered dares paired with slow unhurried pacing.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x060",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than cheeky whispered dares paired with breathless laughter.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x061",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than cheeky whispered dares paired with open unfiltered curiosity.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x062",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than cheeky whispered dares paired with stolen hallway moments.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x063",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than cheeky whispered dares paired with muted background playlists.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x064",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than cheeky whispered dares paired with locked hotel privacy.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x065",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than midnight balcony talks paired with shared hot cocoa.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x066",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than midnight balcony talks paired with slow unhurried pacing.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x067",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than midnight balcony talks paired with breathless laughter.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x068",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than midnight balcony talks paired with open unfiltered curiosity.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x069",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than midnight balcony talks paired with stolen hallway moments.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x070",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than midnight balcony talks paired with muted background playlists.",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x071",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than midnight balcony talks paired with locked hotel privacy.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x072",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than midnight balcony talks paired with playful power banter.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x073",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than unexpected waist pulls paired with slow unhurried pacing.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x074",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than unexpected waist pulls paired with breathless laughter.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x075",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than unexpected waist pulls paired with open unfiltered curiosity.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x076",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than unexpected waist pulls paired with stolen hallway moments.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x077",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than unexpected waist pulls paired with muted background playlists.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x078",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than unexpected waist pulls paired with locked hotel privacy.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x079",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than unexpected waist pulls paired with playful power banter.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x080",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than unexpected waist pulls paired with shared hot cocoa.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x081",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than blindfolded taste games paired with breathless laughter.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x082",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than blindfolded taste games paired with open unfiltered curiosity.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x083",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than blindfolded taste games paired with stolen hallway moments.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x084",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than blindfolded taste games paired with muted background playlists.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x085",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than blindfolded taste games paired with locked hotel privacy.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x086",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than blindfolded taste games paired with playful power banter.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x087",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than blindfolded taste games paired with shared hot cocoa.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x088",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than blindfolded taste games paired with slow unhurried pacing.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x089",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than locking phones away paired with open unfiltered curiosity.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x090",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than locking phones away paired with stolen hallway moments.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x091",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than locking phones away paired with muted background playlists.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x092",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than locking phones away paired with locked hotel privacy.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x093",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than locking phones away paired with playful power banter.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x094",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than locking phones away paired with shared hot cocoa.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x095",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than locking phones away paired with slow unhurried pacing.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x096",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than locking phones away paired with breathless laughter.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x097",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than tangled 5 a.m. mornings paired with stolen hallway moments.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x098",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than tangled 5 a.m. mornings paired with muted background playlists.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x099",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than tangled 5 a.m. mornings paired with locked hotel privacy.",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-takes-wild-nonveg-prompt-x100",
+    "game": "hot-takes",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nothing heats up a wild night faster than tangled 5 a.m. mornings paired with playful power banter.",
+    "is_reserve": 1
+  }
+]

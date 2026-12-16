@@ -1,0 +1,6302 @@
+[
+  {
+    "id": "heads-up-easy-veg-prompt-x001",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Brushing teeth while dancing",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x002",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Missed the last train",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x003",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Eating sour lemon",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x004",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Riding a rollercoaster",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x005",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Trying to catch a fly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x006",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Parallel parking badly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x007",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Blowing up a giant balloon",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x008",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Walking a stubborn dog",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x009",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Making pancakes and flipping high",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x010",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Stepping on a Lego barefoot",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x011",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sneezing in a quiet library",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x012",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Juggling three oranges",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x013",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Hailing a cab in rain",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x014",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Playing air guitar heroically",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x015",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Slipping on a banana peel",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x016",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Threading a tiny needle",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x017",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Washing a soapy cat",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x018",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Trying on tiny shoes",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x019",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Rowing a leaky boat",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x020",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Lifting a heavy fridge",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x021",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Inflating an air mattress",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x022",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Chasing a runaway hat",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x023",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Opening a stuck pickle jar",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x024",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Taking a group selfie",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x025",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Feeding angry geese",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x026",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Learning to ice skate",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x027",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Swatting mosquitoes at night",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x028",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Peeling hot boiled eggs",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x029",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Tasting super spicy chili",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x030",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Building an IKEA table",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x031",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Balancing on a tightrope",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x032",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Climbing a tall ladder",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x033",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Jumping into freezing water",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x034",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pretending to sleep quickly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x035",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Searching for lost keys",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x036",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Playing ping-pong solo",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x037",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Eating messy watermelon",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x038",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Dodging dodgeballs dramatically",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x039",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spinning pizza dough",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x040",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Riding a mechanical bull",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x041",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming baking cookies",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x042",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming catching fish",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x043",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming riding bikes",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x044",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming painting walls",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x045",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming washing windows",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x046",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming watering plants",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x047",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming skiing downhill",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x048",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming flying kites",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x049",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming jumping rope",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x050",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming bowling strikes",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x051",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming surfing waves",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x052",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming making pizza",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x053",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out catching fish",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x054",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out riding bikes",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x055",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out painting walls",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x056",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out washing windows",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x057",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out watering plants",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x058",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out skiing downhill",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x059",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out flying kites",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x060",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out jumping rope",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x061",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out bowling strikes",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x062",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out surfing waves",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x063",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out making pizza",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x064",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out baking cookies",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x065",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating riding bikes",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x066",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating painting walls",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x067",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating washing windows",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x068",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating watering plants",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x069",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating skiing downhill",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x070",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating flying kites",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x071",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating jumping rope",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x072",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating bowling strikes",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x073",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating surfing waves",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x074",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating making pizza",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x075",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating baking cookies",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x076",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating catching fish",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x077",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing painting walls",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x078",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing washing windows",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x079",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing watering plants",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x080",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing skiing downhill",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x081",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing flying kites",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x082",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing jumping rope",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x083",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing bowling strikes",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x084",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing surfing waves",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x085",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing making pizza",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x086",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing baking cookies",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x087",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing catching fish",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x088",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing riding bikes",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x089",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off washing windows",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x090",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off watering plants",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x091",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off skiing downhill",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x092",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off flying kites",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x093",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off jumping rope",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x094",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off bowling strikes",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x095",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off surfing waves",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x096",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off making pizza",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x097",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off baking cookies",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x098",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off catching fish",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x099",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off riding bikes",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-veg-prompt-x100",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off painting walls",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x001",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Practicing pickup lines in mirror",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x002",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "First kiss butterflies",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x003",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spotting your crush across room",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x004",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sending a risky text",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x005",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Accidental old photo like",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x006",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sharing one small umbrella",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x007",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Waiting on three typing dots",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x008",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Slow dancing in socks",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x009",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Stealing your date’s hoodie",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x010",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Trying to wink slyly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x011",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Forgetting name on first date",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x012",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Bumping noses mid-kiss",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x013",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hiding a blush fast",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x014",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Pretending not to stare",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x015",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Ordering fancy wine cluelessly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x016",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Tucking hair behind ear",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x017",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Holding hands awkwardly first time",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x018",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dropping phone when crush texts",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x019",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sweating during a first meeting",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x020",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Checking reflection in car window",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x021",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sharing dessert with one fork",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x022",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Trying to look effortlessly cool",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x023",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spilling coffee on date shirt",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x024",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Nervous elevator eye contact",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x025",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Whispering secret across table",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x026",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choosing date outfit frantically",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x027",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dancing way too close",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x028",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Faking liking spicy food for date",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x029",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Singing wrong lyrics passionately",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x030",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatic airport hug reunion",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x031",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Snatching your phone screen away",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x032",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Practicing a smooth wave",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x033",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Fixing hair in spoon reflection",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x034",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Giving terrible wingman advice",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x035",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Making puppy eyes shamelessly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x036",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Laughing nervously at bad joke",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x037",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Tripping while walking away coolly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x038",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sneaking a glance in mirror",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x039",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Getting caught staring hard",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x040",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Writing and deleting ten texts",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x041",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out texting a crush",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x042",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out winking smoothly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x043",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out sharing earphones",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x044",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out giving flowers",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x045",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out slow dancing",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x046",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out checking mirrors",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x047",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out picking outfits",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x048",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out holding hands",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x049",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out stealing fries",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x050",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out sending voice notes",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x051",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out blushing hard",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x052",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out smiling slyly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x053",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming winking smoothly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x054",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming sharing earphones",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x055",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming giving flowers",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x056",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming slow dancing",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x057",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming checking mirrors",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x058",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming picking outfits",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x059",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming holding hands",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x060",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming stealing fries",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x061",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming sending voice notes",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x062",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming blushing hard",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x063",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming smiling slyly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x064",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming texting a crush",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x065",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying sharing earphones",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x066",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying giving flowers",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x067",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying slow dancing",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x068",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying checking mirrors",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x069",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying picking outfits",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x070",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying holding hands",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x071",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying stealing fries",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x072",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying sending voice notes",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x073",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying blushing hard",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x074",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying smiling slyly",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x075",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying texting a crush",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x076",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying winking smoothly",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x077",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting giving flowers",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x078",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting slow dancing",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x079",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting checking mirrors",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x080",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting picking outfits",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x081",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting holding hands",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x082",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting stealing fries",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x083",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting sending voice notes",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x084",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting blushing hard",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x085",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting smiling slyly",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x086",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting texting a crush",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x087",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting winking smoothly",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x088",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting sharing earphones",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x089",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing slow dancing",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x090",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing checking mirrors",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x091",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing picking outfits",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x092",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing holding hands",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x093",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing stealing fries",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x094",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing sending voice notes",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x095",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing blushing hard",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x096",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing smiling slyly",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x097",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing texting a crush",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x098",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing winking smoothly",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x099",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing sharing earphones",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-easy-nonveg-prompt-x100",
+    "game": "heads-up",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing giving flowers",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x001",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Singing opera in traffic",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x002",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Defusing a ticking alarm clock",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x003",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing magic tricks badly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x004",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Hiding dirty dishes from guests",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x005",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pretending Wi-Fi froze on Zoom",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x006",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Escaping awkward street small talk",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x007",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Walking into a glass door",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x008",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Assembling tent in wind",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x009",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Delivering dramatic Oscar speech",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x010",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Negotiating with a stubborn toddler",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x011",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Directing an orchestra wildly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x012",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Running late with hot coffee",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x013",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting like an undercover spy",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x014",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Surviving a spicy noodle challenge",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x015",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Trying yoga for first time",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x016",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sculpting clay dramatically",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x017",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Conducting an urgent news broadcast",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x018",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Surviving haunted house maze",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x019",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Training for a marathon day one",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x020",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Auditioning for an action movie",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x021",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Fixing a leaking kitchen pipe",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x022",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Painting a masterpiece blindfolded",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x023",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Cooking on a chaotic game show",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x024",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Escaping quicksand slowly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x025",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming trapped inside invisible box",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x026",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Riding a unicycle nervously",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x027",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Archery in heavy wind",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x028",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Landing a tiny plane safely",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x029",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Walking on the Moon slowly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x030",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Swimming away from friendly shark",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x031",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Playing drums on pots",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x032",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Modeling avant-garde fashion",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x033",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Delivering pizza in a hurricane",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x034",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Competing in speed chess",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x035",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Chasing a runaway grocery cart",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x036",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Waking up after oversleeping badly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x037",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Herding twenty chaotic ducks",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x038",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Mining for shiny gold nuggets",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x039",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Solving a giant Rubik’s cube",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x040",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Snorkeling over coral reefs",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x041",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming hosting a talk show",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x042",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming fixing a flat tire",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x043",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming dodging lasers",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x044",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming herding sheep",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x045",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming winning a trophy",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x046",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming surviving spicy food",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x047",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming juggling eggs",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x048",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming parallel parking",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x049",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming sneaking snacks",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x050",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming faking Wi-Fi lag",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x051",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming running late",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x052",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming hiding mess",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x053",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out fixing a flat tire",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x054",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out dodging lasers",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x055",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out herding sheep",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x056",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out winning a trophy",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x057",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out surviving spicy food",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x058",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out juggling eggs",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x059",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out parallel parking",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x060",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out sneaking snacks",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x061",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out faking Wi-Fi lag",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x062",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out running late",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x063",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out hiding mess",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x064",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out hosting a talk show",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x065",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating dodging lasers",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x066",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating herding sheep",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x067",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating winning a trophy",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x068",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating surviving spicy food",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x069",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating juggling eggs",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x070",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating parallel parking",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x071",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating sneaking snacks",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x072",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating faking Wi-Fi lag",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x073",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating running late",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x074",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating hiding mess",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x075",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating hosting a talk show",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x076",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating fixing a flat tire",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x077",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing herding sheep",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x078",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing winning a trophy",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x079",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing surviving spicy food",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x080",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing juggling eggs",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x081",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing parallel parking",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x082",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing sneaking snacks",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x083",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing faking Wi-Fi lag",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x084",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing running late",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x085",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing hiding mess",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x086",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing hosting a talk show",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x087",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing fixing a flat tire",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x088",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing dodging lasers",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x089",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off winning a trophy",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x090",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off surviving spicy food",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x091",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off juggling eggs",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x092",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off parallel parking",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x093",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off sneaking snacks",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x094",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off faking Wi-Fi lag",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x095",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off running late",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x096",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off hiding mess",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x097",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off hosting a talk show",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x098",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off fixing a flat tire",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x099",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off dodging lasers",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-veg-prompt-x100",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off herding sheep",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x001",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sneaking out past sleeping roommates",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x002",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Bumping into ex with new date",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x003",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Calling date by wrong name",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x004",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Escaping terrible blind date smoothly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x005",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Getting caught snooping on phone",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x006",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sneaky hallway kiss at wedding",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x007",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Pulling partner close by collar",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x008",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reading spicy text at family dinner",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x009",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Covering a hickey with scarf",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x010",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playing cool after getting ghosted",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x011",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sending spicy photo to wrong chat",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x012",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing someone across crowded bar",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x013",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Fake emergency call date rescue",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x014",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sharing headphones under one scarf",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x015",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Stuck in slow broken elevator",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x016",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Tangled sheets morning-after sprint",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x017",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Flirting way out of parking ticket",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x018",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hiding ex’s hoodie in closet",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x019",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spontaneous midnight beach run",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x020",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Practicing seductive DJ voice",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x021",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dancing tango on slippery tiles",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x022",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reading love letter dramatically",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x023",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Getting caught checking someone out",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x024",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Trying to impress date’s parents",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x025",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Kissing in pouring rain dramatically",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x026",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Making dinner together flirty",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x027",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Giving devastatingly dramatic wink",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x028",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Whispering bold dare at dinner",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x029",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sliding into DMs nervously",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x030",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Waiting by door holding roses",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x031",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dropping wine glass mid-flirt",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x032",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Testing partner’s poker face",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x033",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Arguing over who texts first",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x034",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Holding breath during close dance",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x035",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Stealing midnight fries in pajamas",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x036",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playing spin the bottle nervously",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x037",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Packing fast for secret weekend",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x038",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hiding phone screen from bestie",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x039",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Blushing hard at bold compliment",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x040",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Acting totally unbothered (failing)",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x041",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out escaping bad dates",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x042",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out hiding hickeys",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x043",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out bumping into exes",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x044",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out flirting smoothly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x045",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out sneaking out quietly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x046",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out getting caught staring",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x047",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out making dinner flirty",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x048",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out testing poker faces",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x049",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out writing bold notes",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x050",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out dancing close",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x051",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out catching feelings",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x052",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out sending wrong texts",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x053",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming hiding hickeys",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x054",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming bumping into exes",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x055",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming flirting smoothly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x056",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming sneaking out quietly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x057",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming getting caught staring",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x058",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming making dinner flirty",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x059",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming testing poker faces",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x060",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming writing bold notes",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x061",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming dancing close",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x062",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming catching feelings",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x063",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming sending wrong texts",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x064",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming escaping bad dates",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x065",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying bumping into exes",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x066",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying flirting smoothly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x067",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying sneaking out quietly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x068",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying getting caught staring",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x069",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying making dinner flirty",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x070",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying testing poker faces",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x071",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying writing bold notes",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x072",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying dancing close",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x073",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying catching feelings",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x074",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying sending wrong texts",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x075",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying escaping bad dates",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x076",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying hiding hickeys",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x077",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting flirting smoothly",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x078",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting sneaking out quietly",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x079",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting getting caught staring",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x080",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting making dinner flirty",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x081",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting testing poker faces",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x082",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting writing bold notes",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x083",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting dancing close",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x084",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting catching feelings",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x085",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting sending wrong texts",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x086",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting escaping bad dates",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x087",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting hiding hickeys",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x088",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting bumping into exes",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x089",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing sneaking out quietly",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x090",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing getting caught staring",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x091",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing making dinner flirty",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x092",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing testing poker faces",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x093",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing writing bold notes",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x094",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing dancing close",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x095",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing catching feelings",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x096",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing sending wrong texts",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x097",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing escaping bad dates",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x098",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing hiding hickeys",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x099",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing bumping into exes",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-medium-nonveg-prompt-x100",
+    "game": "heads-up",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing flirting smoothly",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x001",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Schrödinger’s cat experiment",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x002",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Photosynthesis under clouds",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x003",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Tectonic plate collision",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x004",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Gravitational slingshot orbit",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x005",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Archaeologist brushing ancient pottery",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x006",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Submarine sonar ping",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x007",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Glassblowing molten vase",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x008",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Beekeeper harvesting golden honey",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x009",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Watchmaker repairing tiny gears",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x010",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Meteorologist tracking hurricane eye",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x011",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Neurosurgeon threading microscope",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x012",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Origami crane folding fast",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x013",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Symphony conductor cueing timpani",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x014",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Morse code telegraph tapping",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x015",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Glacier calving into ocean",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x016",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Chameleon catching distant fly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x017",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Blacksmith hammering glowing horseshoe",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x018",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Lighthouse keeper during storm",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x019",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Cartographer mapping unknown coast",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x020",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Botanist discovering rare orchid",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x021",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Trapeze artist mid-air catch",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x022",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Falconer launching golden eagle",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x023",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pottery wheel centering clay",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x024",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Deep-sea diver spotting bioluminescence",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x025",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Volcanologist sampling glowing lava",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x026",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sommelier swirling vintage glass",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x027",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Puppeteer juggling marionette strings",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x028",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Astronomer aligning telescope mirror",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x029",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Synchronized swimming underwater flip",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x030",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sourdough baker scoring hot loaf",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x031",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Fencing duel sudden parry",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x032",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Tightrope cyclist across canyon",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x033",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Ice sculptor carving swan",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x034",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Luthier tuning handmade violin",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x035",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Subterranean cave explorer squeezing",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x036",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Firefighter rescuing trapped kitten",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x037",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Mime climbing invisible skyscraper",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x038",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Calligrapher brushing bold kanji",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x039",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Rodeo lasso spinning wide",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x040",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Steeplechase hurdle splash",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x041",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming sculpting marble",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x042",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming conducting symphonies",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x043",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming defusing bombs",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x044",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming taming lions",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x045",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming climbing Everest",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x046",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming navigating storms",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x047",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming performing surgery",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x048",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming decoding ciphers",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x049",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming forging swords",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x050",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming mapping stars",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x051",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming fencing finals",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x052",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Miming landing rockets",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x053",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out conducting symphonies",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x054",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out defusing bombs",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x055",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out taming lions",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x056",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out climbing Everest",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x057",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out navigating storms",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x058",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out performing surgery",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x059",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out decoding ciphers",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x060",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out forging swords",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x061",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out mapping stars",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x062",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out fencing finals",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x063",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out landing rockets",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x064",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Acting out sculpting marble",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x065",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating defusing bombs",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x066",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating taming lions",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x067",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating climbing Everest",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x068",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating navigating storms",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x069",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating performing surgery",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x070",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating decoding ciphers",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x071",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating forging swords",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x072",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating mapping stars",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x073",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating fencing finals",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x074",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating landing rockets",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x075",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating sculpting marble",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x076",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Demonstrating conducting symphonies",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x077",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing taming lions",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x078",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing climbing Everest",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x079",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing navigating storms",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x080",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing performing surgery",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x081",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing decoding ciphers",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x082",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing forging swords",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x083",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing mapping stars",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x084",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing fencing finals",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x085",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing landing rockets",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x086",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing sculpting marble",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x087",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing conducting symphonies",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x088",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Performing defusing bombs",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x089",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off climbing Everest",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x090",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off navigating storms",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x091",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off performing surgery",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x092",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off decoding ciphers",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x093",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off forging swords",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x094",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off mapping stars",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x095",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off fencing finals",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x096",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off landing rockets",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x097",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off sculpting marble",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x098",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off conducting symphonies",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x099",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off defusing bombs",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-veg-prompt-x100",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Showing off taming lions",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x001",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Unspoken sexual tension at dinner",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x002",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Enemies-to-lovers dramatic realization",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x003",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Silent heartbreak goodbye hug",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x004",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Forbidden crush across office glass",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x005",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Caught red-handed at 5 a.m.",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x006",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Walking away protecting your peace",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x007",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confessing hidden feelings after years",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x008",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Trust broken over one text",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x009",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Slow-burn tension finally snapping",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x010",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Jealousy hidden behind polite smile",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x011",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Missing someone you chose to leave",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x012",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Blindfold trust game with crush",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x013",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Two-year longing ending in kiss",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x014",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Pretending casual when deeply attached",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x015",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Airport farewell before moving away",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x016",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rebuilding fragile trust slowly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x017",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Whispering final truth before leaving",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x018",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Candlelit confession during power outage",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x019",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Resisting temptation in empty room",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x020",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Realizing they only loved attention",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x021",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choosing self-respect over intense spark",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x022",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Catching feelings for best friend’s ex",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x023",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reading old love letters years later",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x024",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Surviving awkward double-date with ex",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x025",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Unbuttoning tension with one honest look",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x026",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Holding tears during polite congrats",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x027",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dancing one last time at wedding",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x028",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Testing loyalty with silence",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x029",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Seeing right through smooth manipulation",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x030",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Falling asleep safely in trusted arms",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x031",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Fighting urge to text at 3 a.m.",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x032",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Returning house keys quietly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x033",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Saying “I miss you” with zero ego",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x034",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Realizing peace feels better than chaos",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x035",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Protecting fragile heart gently",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x036",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Accepting closure nobody ever gave",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x037",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Letting go with warm gratitude",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x038",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Opening up completely without armor",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x039",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choosing steady love over fireworks",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x040",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Knowing immediately this one stays",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x041",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out resisting temptation",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x042",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out confessing deep love",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x043",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out returning house keys",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x044",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out holding back tears",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x045",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out rebuilding broken trust",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x046",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out choosing self-respect",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x047",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out ending toxic bonds",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x048",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out saying final goodbyes",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x049",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out lowering emotional armor",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x050",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out risking rejection",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x051",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out healing quietly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x052",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out choosing peace",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x053",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming confessing deep love",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x054",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming returning house keys",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x055",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming holding back tears",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x056",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming rebuilding broken trust",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x057",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming choosing self-respect",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x058",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming ending toxic bonds",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x059",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming saying final goodbyes",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x060",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming lowering emotional armor",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x061",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming risking rejection",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x062",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming healing quietly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x063",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming choosing peace",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x064",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming resisting temptation",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x065",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying returning house keys",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x066",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying holding back tears",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x067",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying rebuilding broken trust",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x068",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying choosing self-respect",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x069",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying ending toxic bonds",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x070",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying saying final goodbyes",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x071",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying lowering emotional armor",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x072",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying risking rejection",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x073",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying healing quietly",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x074",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying choosing peace",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x075",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying resisting temptation",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x076",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying confessing deep love",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x077",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting holding back tears",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x078",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting rebuilding broken trust",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x079",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting choosing self-respect",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x080",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting ending toxic bonds",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x081",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting saying final goodbyes",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x082",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting lowering emotional armor",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x083",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting risking rejection",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x084",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting healing quietly",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x085",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting choosing peace",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x086",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting resisting temptation",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x087",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting confessing deep love",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x088",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting returning house keys",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x089",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing rebuilding broken trust",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x090",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing choosing self-respect",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x091",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing ending toxic bonds",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x092",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing saying final goodbyes",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x093",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing lowering emotional armor",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x094",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing risking rejection",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x095",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing healing quietly",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x096",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing choosing peace",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x097",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing resisting temptation",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x098",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing confessing deep love",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x099",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing returning house keys",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-hard-nonveg-prompt-x100",
+    "game": "heads-up",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing holding back tears",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x001",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatic perfume commercial with mop",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x002",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Moaning name of broccoli passionately",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x003",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sneaking back holding heels 5 a.m.",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x004",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Seducing a stapler on camera",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x005",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hotel rooftop skinny-dip escape",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x006",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Elevator door closing mid-kiss",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x007",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Silk blindfold strawberry taste test",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x008",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Whispering grocery list seductively",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x009",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Caught pinned against kitchen counter",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x010",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "5-second intense eye-contact duel",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x011",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reading terms of service sexily",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x012",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spontaneous hotel key drop on table",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x013",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Slow tango with empty chair",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x014",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Checking collar mark in mirror",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x015",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Running out of boring wedding early",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x016",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sending bold “lock door” text",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x017",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dancing way too close kitchen floor",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x018",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Losing train of thought from neck kiss",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x019",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Ice-cube trick gone hilariously cold",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x020",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Caught sneaking out bedroom window",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x021",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Roleplaying strangers at hotel bar",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x022",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatic soap-opera kiss interruption",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x023",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Tasting whipped cream off finger",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x024",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Steamy mirror message in bathroom",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x025",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sweatshirt stolen next morning triumph",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x026",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Power-outage candlelit tension",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x027",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Practicing five wicked smirks live",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x028",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playing strip trivia down to socks",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x029",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Whispering wild riddle in quiet room",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x030",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Midnight drive turning straight romantic",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x031",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing relentlessly for one hour",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x032",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Breathless 4 a.m. hallway goodbye",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x033",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Unbuttoning collar slowly on cue",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x034",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sharing tiny one-person hammock",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x035",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Getting caught by hotel housekeeping",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x036",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Biting lower lip shamelessly",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x037",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sudden rainstorm kiss under streetlight",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x038",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sizzling slow-motion hair flip tease",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x039",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Ordering fries like a film noir femme/beau",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x040",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Holding imaginary handcuffs dramatically",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x041",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out seducing a toaster",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x042",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out sneaking back at dawn",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x043",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out blindfold tasting",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x044",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out hotel rooftop swimming",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x045",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out kitchen counter flirting",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x046",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out whispering bold dares",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x047",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out slow chair dancing",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x048",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out mirror note writing",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x049",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out elevator kissing",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x050",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out rainstorm embracing",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x051",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out collar tugging",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x052",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playfully acting out midnight escaping",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x053",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming sneaking back at dawn",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x054",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming blindfold tasting",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x055",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming hotel rooftop swimming",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x056",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming kitchen counter flirting",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x057",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming whispering bold dares",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x058",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming slow chair dancing",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x059",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming mirror note writing",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x060",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming elevator kissing",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x061",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming rainstorm embracing",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x062",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming collar tugging",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x063",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming midnight escaping",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x064",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dramatically miming seducing a toaster",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x065",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying blindfold tasting",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x066",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying hotel rooftop swimming",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x067",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying kitchen counter flirting",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x068",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying whispering bold dares",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x069",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying slow chair dancing",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x070",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying mirror note writing",
+    "is_reserve": 0
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x071",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying elevator kissing",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x072",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying rainstorm embracing",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x073",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying collar tugging",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x074",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying midnight escaping",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x075",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying seducing a toaster",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x076",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Portraying sneaking back at dawn",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x077",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting hotel rooftop swimming",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x078",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting kitchen counter flirting",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x079",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting whispering bold dares",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x080",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting slow chair dancing",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x081",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting mirror note writing",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x082",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting elevator kissing",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x083",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting rainstorm embracing",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x084",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting collar tugging",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x085",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting midnight escaping",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x086",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting seducing a toaster",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x087",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting sneaking back at dawn",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x088",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reenacting blindfold tasting",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x089",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing kitchen counter flirting",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x090",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing whispering bold dares",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x091",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing slow chair dancing",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x092",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing mirror note writing",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x093",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing elevator kissing",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x094",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing rainstorm embracing",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x095",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing collar tugging",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x096",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing midnight escaping",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x097",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing seducing a toaster",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x098",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing sneaking back at dawn",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x099",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing blindfold tasting",
+    "is_reserve": 1
+  },
+  {
+    "id": "heads-up-wild-nonveg-prompt-x100",
+    "game": "heads-up",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing hotel rooftop swimming",
+    "is_reserve": 1
+  }
+]

@@ -219,22 +219,23 @@ describe('questionBank Sec 16 + Sec 19 engine', () => {
     });
   });
 
-  it('draws all 418 imported cards from @ngl/content without repeating and returns null when exhausted', () => {
+  it('draws all 100 imported+reserve cards from @ngl/content without repeating and returns null when exhausted', () => {
     const players: QuestionPlayer[] = [
       { id: 'p1', nonvegOk: true },
       { id: 'p2', nonvegOk: true },
     ];
     const seen = new Set<string>();
-    const rng = createSeededRng('full-418-drain');
+    const rng = createSeededRng('full-drain');
 
     const todCards = ALL_QUESTION_CARDS.filter(
       (c) => c.game === 'truth-or-dare' && c.level === 'easy' && c.kind === 'truth'
     );
-    expect(todCards).toHaveLength(40);
+    expect(todCards).toHaveLength(100);
 
-    for (let i = 0; i < 40; i++) {
+    let bank = ALL_QUESTION_CARDS.slice();
+    for (let i = 0; i < todCards.length; i++) {
       const res = drawQuestionCard(
-        ALL_QUESTION_CARDS,
+        bank,
         { game: 'truth-or-dare', level: 'easy', mode: 'nonveg', kind: 'truth' },
         players,
         seen,
@@ -243,10 +244,13 @@ describe('questionBank Sec 16 + Sec 19 engine', () => {
       expect(res.card).not.toBeNull();
       expect(seen.has(res.card!.id)).toBe(false);
       seen.add(res.card!.id);
+      if (res.releasedReserveCardId) {
+        bank = releaseReserveCard(bank, res.releasedReserveCardId);
+      }
     }
 
     const exhausted = drawQuestionCard(
-      ALL_QUESTION_CARDS,
+      bank,
       { game: 'truth-or-dare', level: 'easy', mode: 'nonveg', kind: 'truth' },
       players,
       seen,

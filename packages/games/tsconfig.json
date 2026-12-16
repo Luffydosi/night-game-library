@@ -1,6 +1,7 @@
 {
   "extends": "../../tsconfig.base.json",
   "compilerOptions": {
+    "jsx": "react-jsx",
     "paths": {
       "@ngl/engines": ["../engines/src/index.ts"],
       "@ngl/engines/*": ["../engines/src/*"],
@@ -8,5 +9,5 @@
       "@ngl/content/*": ["../content/src/*"]
     }
   },
-  "include": ["src/**/*.ts"]
+  "include": ["src/**/*.ts", "src/**/*.tsx"]
 }

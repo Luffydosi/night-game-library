@@ -1,0 +1,6302 @@
+[
+  {
+    "id": "yes-or-no-easy-veg-prompt-x001",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever eaten cold pizza straight from the box for breakfast?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x002",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever sung dramatically into a hairbrush or spoon while alone?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x003",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever searched for your phone using your phone flashlight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x004",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever pretended to recognize a song everyone else was humming?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x005",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever re-read an old hilarious chat thread just to laugh again?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x006",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever adopted a weird fake accent while talking to a pet?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x007",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever laughed at a completely serious moment because it got quiet?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x008",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever kept a random neat-looking cardboard box for months?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x009",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever celebrated inside when someone canceled evening plans?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x010",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever taken ten minutes to compose a three-word reply?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x011",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever hidden snacks so nobody else in the house found them?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x012",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever walked past an acquaintance pretending to check maps?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x013",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever tried catching falling keys with a kick and failed miserably?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x014",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever watched the end credits hoping for a secret bonus scene?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x015",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever forgotten what day of the week it was on a weekend?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x016",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever cheered for the underdog villain in a cartoon?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x017",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever ordered fries “for the table” and eaten 80 percent yourself?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x018",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever dropped a chip on the floor and rescued it fast?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x019",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever watched three movie trailers and gone straight to sleep?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x020",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever kept a childhood stuffed toy or lucky trinket somewhere safe?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x021",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever laughed at your own joke before finishing the punchline?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x022",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever practiced your Oscar speech in the shower once?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x023",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever turned down music so you could read a street sign better?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x024",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever named an appliance or car something completely ridiculous?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x025",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever kept twenty browser tabs open for over a month?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x026",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever eaten cold pizza straight from the box for breakfast?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x027",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever sung dramatically into a hairbrush or spoon while alone?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x028",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever searched for your phone using your phone flashlight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x029",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever pretended to recognize a song everyone else was humming?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x030",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever re-read an old hilarious chat thread just to laugh again?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x031",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever adopted a weird fake accent while talking to a pet?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x032",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever laughed at a completely serious moment because it got quiet?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x033",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever kept a random neat-looking cardboard box for months?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x034",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever celebrated inside when someone canceled evening plans?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x035",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever taken ten minutes to compose a three-word reply?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x036",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever hidden snacks so nobody else in the house found them?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x037",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever walked past an acquaintance pretending to check maps?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x038",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever tried catching falling keys with a kick and failed miserably?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x039",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever watched the end credits hoping for a secret bonus scene?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x040",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever forgotten what day of the week it was on a weekend?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x041",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever cheered for the underdog villain in a cartoon?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x042",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever ordered fries “for the table” and eaten 80 percent yourself?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x043",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever dropped a chip on the floor and rescued it fast?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x044",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever watched three movie trailers and gone straight to sleep?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x045",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever kept a childhood stuffed toy or lucky trinket somewhere safe?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x046",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever laughed at your own joke before finishing the punchline?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x047",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever practiced your Oscar speech in the shower once?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x048",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever turned down music so you could read a street sign better?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x049",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever named an appliance or car something completely ridiculous?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x050",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever kept twenty browser tabs open for over a month?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x051",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever eaten cold pizza straight from the box for breakfast?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x052",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever sung dramatically into a hairbrush or spoon while alone?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x053",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever searched for your phone using your phone flashlight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x054",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever pretended to recognize a song everyone else was humming?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x055",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever re-read an old hilarious chat thread just to laugh again?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x056",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever adopted a weird fake accent while talking to a pet?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x057",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever laughed at a completely serious moment because it got quiet?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x058",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever kept a random neat-looking cardboard box for months?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x059",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever celebrated inside when someone canceled evening plans?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x060",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever taken ten minutes to compose a three-word reply?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x061",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever hidden snacks so nobody else in the house found them?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x062",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever walked past an acquaintance pretending to check maps?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x063",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever tried catching falling keys with a kick and failed miserably?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x064",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever watched the end credits hoping for a secret bonus scene?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x065",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever forgotten what day of the week it was on a weekend?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x066",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever cheered for the underdog villain in a cartoon?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x067",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever ordered fries “for the table” and eaten 80 percent yourself?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x068",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever dropped a chip on the floor and rescued it fast?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x069",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever watched three movie trailers and gone straight to sleep?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x070",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever kept a childhood stuffed toy or lucky trinket somewhere safe?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x071",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever laughed at your own joke before finishing the punchline?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x072",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever practiced your Oscar speech in the shower once?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x073",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever turned down music so you could read a street sign better?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x074",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever named an appliance or car something completely ridiculous?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x075",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever kept twenty browser tabs open for over a month?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x076",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently eaten cold pizza straight from the box for breakfast?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x077",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently sung dramatically into a hairbrush or spoon while alone?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x078",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently searched for your phone using your phone flashlight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x079",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently pretended to recognize a song everyone else was humming?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x080",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently re-read an old hilarious chat thread just to laugh again?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x081",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently adopted a weird fake accent while talking to a pet?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x082",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently laughed at a completely serious moment because it got quiet?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x083",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently kept a random neat-looking cardboard box for months?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x084",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently celebrated inside when someone canceled evening plans?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x085",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently taken ten minutes to compose a three-word reply?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x086",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently hidden snacks so nobody else in the house found them?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x087",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently walked past an acquaintance pretending to check maps?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x088",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently tried catching falling keys with a kick and failed miserably?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x089",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently watched the end credits hoping for a secret bonus scene?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x090",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently forgotten what day of the week it was on a weekend?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x091",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently cheered for the underdog villain in a cartoon?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x092",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently ordered fries “for the table” and eaten 80 percent yourself?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x093",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently dropped a chip on the floor and rescued it fast?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x094",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently watched three movie trailers and gone straight to sleep?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x095",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently kept a childhood stuffed toy or lucky trinket somewhere safe?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x096",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently laughed at your own joke before finishing the punchline?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x097",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently practiced your Oscar speech in the shower once?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x098",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently turned down music so you could read a street sign better?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x099",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently named an appliance or car something completely ridiculous?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-veg-prompt-x100",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you recently kept twenty browser tabs open for over a month?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x001",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever blushed hard when someone teased you about a crush?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x002",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever dressed up extra just hoping one specific person looked twice?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x003",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever re-read a flirty text ten times grinning at your ceiling?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x004",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever invented a whole tiny errand just to bump into someone cute?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x005",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever liked an ancient photo while scrolling a crush’s feed?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x006",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever gotten butterflies from a simple “text me when home” message?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x007",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever kept a playlist inspired by one crush nobody knew about?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x008",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever stumbled over your words trying to sound effortlessly smooth?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x009",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever smiled at a compliment for an entire week afterward?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x010",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever pretended not to see a crush while checking your reflection fast?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x011",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever shared one pair of earphones just to sit closer?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x012",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever fallen a tiny bit for someone just because of their laugh?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x013",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever deleted and retyped a risky hello message eight times?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x014",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever waited an exact timer before replying so you looked busy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x015",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever noticed someone’s perfume or cologne all evening long?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x016",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever imagined a slow-dance movie scene with someone you just met?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x017",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever picked the seat next to a crush like it was pure coincidence?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x018",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever saved a cute outfit exclusively for a hoped-for second date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x019",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever laughed way too hard at a crush’s terribly unfunny joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x020",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever felt an electric spark from a two-second accidental hand brush?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x021",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever hidden your phone screen angle around friends because of who texted?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x022",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever asked a friend to scout someone’s profile before saying hi?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x023",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever worn uncomfortable shoes solely to look stunning on a date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x024",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever stayed awake till 3 a.m. texting someone you saw that afternoon?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x025",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever kept a tiny ticket stub or receipt from a magical first date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x026",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever felt shy holding eye contact with someone you really liked?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x027",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever hoped sudden rain forced you to share one tiny umbrella?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x028",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever turned red immediately when caught staring across a table?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x029",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever agreed with someone’s awful pizza topping take out of attraction?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x030",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever checked who viewed your story five times in one hour?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x031",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever wished someone asked you out right then instead of waving bye?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x032",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever saved a flattering selfie waiting for a “what are you up to?” text?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x033",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever spent an hour picking an outfit for a “super casual” hangout?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x034",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever felt genuinely happy all Monday just to see one person?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x035",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever blushed hard when someone teased you about a crush?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x036",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever dressed up extra just hoping one specific person looked twice?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x037",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever re-read a flirty text ten times grinning at your ceiling?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x038",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever invented a whole tiny errand just to bump into someone cute?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x039",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever liked an ancient photo while scrolling a crush’s feed?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x040",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever gotten butterflies from a simple “text me when home” message?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x041",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever kept a playlist inspired by one crush nobody knew about?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x042",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever stumbled over your words trying to sound effortlessly smooth?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x043",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever smiled at a compliment for an entire week afterward?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x044",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever pretended not to see a crush while checking your reflection fast?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x045",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever shared one pair of earphones just to sit closer?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x046",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever fallen a tiny bit for someone just because of their laugh?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x047",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever deleted and retyped a risky hello message eight times?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x048",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever waited an exact timer before replying so you looked busy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x049",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever noticed someone’s perfume or cologne all evening long?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x050",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever imagined a slow-dance movie scene with someone you just met?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x051",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever picked the seat next to a crush like it was pure coincidence?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x052",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever saved a cute outfit exclusively for a hoped-for second date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x053",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever laughed way too hard at a crush’s terribly unfunny joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x054",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever felt an electric spark from a two-second accidental hand brush?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x055",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever hidden your phone screen angle around friends because of who texted?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x056",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever asked a friend to scout someone’s profile before saying hi?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x057",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever worn uncomfortable shoes solely to look stunning on a date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x058",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever stayed awake till 3 a.m. texting someone you saw that afternoon?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x059",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever kept a tiny ticket stub or receipt from a magical first date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x060",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever felt shy holding eye contact with someone you really liked?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x061",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever hoped sudden rain forced you to share one tiny umbrella?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x062",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever turned red immediately when caught staring across a table?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x063",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever agreed with someone’s awful pizza topping take out of attraction?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x064",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever checked who viewed your story five times in one hour?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x065",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever wished someone asked you out right then instead of waving bye?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x066",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever saved a flattering selfie waiting for a “what are you up to?” text?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x067",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever spent an hour picking an outfit for a “super casual” hangout?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x068",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever felt genuinely happy all Monday just to see one person?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x069",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever blushed hard when someone teased you about a crush?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x070",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever dressed up extra just hoping one specific person looked twice?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x071",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever re-read a flirty text ten times grinning at your ceiling?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x072",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever invented a whole tiny errand just to bump into someone cute?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x073",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever liked an ancient photo while scrolling a crush’s feed?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x074",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever gotten butterflies from a simple “text me when home” message?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x075",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever kept a playlist inspired by one crush nobody knew about?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x076",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever stumbled over your words trying to sound effortlessly smooth?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x077",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever smiled at a compliment for an entire week afterward?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x078",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever pretended not to see a crush while checking your reflection fast?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x079",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever shared one pair of earphones just to sit closer?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x080",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever fallen a tiny bit for someone just because of their laugh?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x081",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever deleted and retyped a risky hello message eight times?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x082",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever waited an exact timer before replying so you looked busy?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x083",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever noticed someone’s perfume or cologne all evening long?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x084",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever imagined a slow-dance movie scene with someone you just met?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x085",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever picked the seat next to a crush like it was pure coincidence?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x086",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever saved a cute outfit exclusively for a hoped-for second date?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x087",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever laughed way too hard at a crush’s terribly unfunny joke?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x088",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever felt an electric spark from a two-second accidental hand brush?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x089",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever hidden your phone screen angle around friends because of who texted?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x090",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever asked a friend to scout someone’s profile before saying hi?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x091",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever worn uncomfortable shoes solely to look stunning on a date?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x092",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever stayed awake till 3 a.m. texting someone you saw that afternoon?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x093",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever kept a tiny ticket stub or receipt from a magical first date?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x094",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever felt shy holding eye contact with someone you really liked?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x095",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever hoped sudden rain forced you to share one tiny umbrella?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x096",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever turned red immediately when caught staring across a table?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x097",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever agreed with someone’s awful pizza topping take out of attraction?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x098",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever checked who viewed your story five times in one hour?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x099",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever wished someone asked you out right then instead of waving bye?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-easy-nonveg-prompt-x100",
+    "game": "yes-or-no",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever saved a flattering selfie waiting for a “what are you up to?” text?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x001",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever left a friend on read for days and blamed “a crazy week”?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x002",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever faked a phone call to dodge an awkward sidewalk conversation?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x003",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever snooped inside a sibling’s or roommate’s room out of curiosity?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x004",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever taken credit in a group project after doing minimal work?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x005",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever told a white lie to get out of a dull weekend invitation?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x006",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever broken something minor at someone’s place and silently fixed it?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x007",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever cheated playfully in a family board game without confessing?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x008",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever returned clothes right after wearing them carefully once?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x009",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever lied about having read a famous book everyone was discussing?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x010",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever eaten a roommate’s labeled snack pretending you forgot?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x011",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever muted someone’s social stories while acting sweet in person?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x012",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever screen-shotted drama solely for the best-friend briefing chat?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x013",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever blamed terrible traffic when you hadn’t started showering yet?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x014",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever claimed “bad connection” to escape a dull call early?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x015",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever spent savings meant for emergencies on an impulsive trip or treat?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x016",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever laughed when a friend tripped before checking if they were hurt?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x017",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever hid dirty pans inside the oven right before guests walked in?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x018",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever lied about how much an impulse purchase actually cost?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x019",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever used someone else’s streaming password long after losing touch?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x020",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever promised to start waking up at 6 a.m. and quit on day two?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x021",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever ordered takeout twice in one day from the same restaurant?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x022",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever given confident wrong directions and walked away briskly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x023",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever lied about an allergy or diet just to avoid an unappealing dish?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x024",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever joined a club or event strictly for free food and snacks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x025",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever stayed grumpy at a friend for five minutes over a dream they had?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x026",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever kept a burner or second account just to browse quietly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x027",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever forgotten a very close friend’s birthday until noon?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x028",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever skipped a workout while wearing gym clothes eating snacks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x029",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever used an older excuse word-for-word because it never fails?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x030",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever taken a souvenir mug or glassware casually from a café/hotel?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x031",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever pretended to know wine or coffee notes just to sound fancy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x032",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever rehearsed a fake argument in the shower and felt victorious?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x033",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever said “let’s hang soon” knowing neither of you would schedule it?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x034",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever googled minor symptoms at 2 a.m. and assumed total doom?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x035",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever left a friend on read for days and blamed “a crazy week”?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x036",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever faked a phone call to dodge an awkward sidewalk conversation?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x037",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever snooped inside a sibling’s or roommate’s room out of curiosity?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x038",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever taken credit in a group project after doing minimal work?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x039",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever told a white lie to get out of a dull weekend invitation?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x040",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever broken something minor at someone’s place and silently fixed it?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x041",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever cheated playfully in a family board game without confessing?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x042",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever returned clothes right after wearing them carefully once?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x043",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever lied about having read a famous book everyone was discussing?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x044",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever eaten a roommate’s labeled snack pretending you forgot?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x045",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever muted someone’s social stories while acting sweet in person?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x046",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever screen-shotted drama solely for the best-friend briefing chat?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x047",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever blamed terrible traffic when you hadn’t started showering yet?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x048",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever claimed “bad connection” to escape a dull call early?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x049",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever spent savings meant for emergencies on an impulsive trip or treat?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x050",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever laughed when a friend tripped before checking if they were hurt?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x051",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever hid dirty pans inside the oven right before guests walked in?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x052",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever lied about how much an impulse purchase actually cost?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x053",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever used someone else’s streaming password long after losing touch?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x054",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever promised to start waking up at 6 a.m. and quit on day two?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x055",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever ordered takeout twice in one day from the same restaurant?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x056",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever given confident wrong directions and walked away briskly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x057",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever lied about an allergy or diet just to avoid an unappealing dish?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x058",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever joined a club or event strictly for free food and snacks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x059",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever stayed grumpy at a friend for five minutes over a dream they had?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x060",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever kept a burner or second account just to browse quietly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x061",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever forgotten a very close friend’s birthday until noon?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x062",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever skipped a workout while wearing gym clothes eating snacks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x063",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever used an older excuse word-for-word because it never fails?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x064",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever taken a souvenir mug or glassware casually from a café/hotel?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x065",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever pretended to know wine or coffee notes just to sound fancy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x066",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever rehearsed a fake argument in the shower and felt victorious?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x067",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever said “let’s hang soon” knowing neither of you would schedule it?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x068",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever googled minor symptoms at 2 a.m. and assumed total doom?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x069",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly left a friend on read for days and blamed “a crazy week”?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x070",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly faked a phone call to dodge an awkward sidewalk conversation?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x071",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly snooped inside a sibling’s or roommate’s room out of curiosity?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x072",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly taken credit in a group project after doing minimal work?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x073",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly told a white lie to get out of a dull weekend invitation?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x074",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly broken something minor at someone’s place and silently fixed it?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x075",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly cheated playfully in a family board game without confessing?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x076",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly returned clothes right after wearing them carefully once?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x077",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly lied about having read a famous book everyone was discussing?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x078",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly eaten a roommate’s labeled snack pretending you forgot?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x079",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly muted someone’s social stories while acting sweet in person?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x080",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly screen-shotted drama solely for the best-friend briefing chat?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x081",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly blamed terrible traffic when you hadn’t started showering yet?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x082",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly claimed “bad connection” to escape a dull call early?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x083",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly spent savings meant for emergencies on an impulsive trip or treat?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x084",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly laughed when a friend tripped before checking if they were hurt?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x085",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly hid dirty pans inside the oven right before guests walked in?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x086",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly lied about how much an impulse purchase actually cost?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x087",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly used someone else’s streaming password long after losing touch?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x088",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly promised to start waking up at 6 a.m. and quit on day two?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x089",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly ordered takeout twice in one day from the same restaurant?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x090",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly given confident wrong directions and walked away briskly?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x091",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly lied about an allergy or diet just to avoid an unappealing dish?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x092",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly joined a club or event strictly for free food and snacks?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x093",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly stayed grumpy at a friend for five minutes over a dream they had?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x094",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly kept a burner or second account just to browse quietly?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x095",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly forgotten a very close friend’s birthday until noon?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x096",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly skipped a workout while wearing gym clothes eating snacks?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x097",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly used an older excuse word-for-word because it never fails?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x098",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly taken a souvenir mug or glassware casually from a café/hotel?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x099",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly pretended to know wine or coffee notes just to sound fancy?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-veg-prompt-x100",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly rehearsed a fake argument in the shower and felt victorious?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x001",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever kissed someone on the very first hangout?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x002",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever gone back to an ex after swearing you were 100 percent over them?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x003",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever ghosted someone and bumped into them awkwardly the same month?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x004",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever caught real feelings in what was meant to be purely casual?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x005",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever kissed two different people within the same weekend?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x006",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever dated someone purely because friends hyped you up to try?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x007",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever sent a risky message and immediately tossed your phone face-down?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x008",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever ignored obvious red flags solely because chemistry was unreal?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x009",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever hooked up or kissed a friend and agreed never to speak of it?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x010",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever left a terrible date early using a planned friend rescue call?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x011",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever fantasized about someone sitting across a boring meeting table?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x012",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever lied to a new partner about your past dating numbers?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x013",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever made out in the backseat of a parked car like a teenager?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x014",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever used a dating app while sitting at a wedding or family gathering?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x015",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever gotten caught sneaking someone out past roommates quietly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x016",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever kept an ex’s spicy photo or old chat way too long?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x017",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever told a date “I’m terrible at commitment” right before falling hard?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x018",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever accepted a free drink or ride knowing zero spark existed?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x019",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever ended a multi-month bond over text instead of face-to-face?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x020",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever flirted outrageously just to see if someone would fold first?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x021",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever checked an ex’s new partner’s profile out of pure curiosity?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x022",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever gotten a neck mark and spent all morning hiding it with collars?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x023",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever kissed someone whose name slipped your mind ten minutes later?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x024",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever laughed mid-kiss because both your noses bumped awkwardly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x025",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever played a slow moody song on purpose when alone with a crush?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x026",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever felt jealous seeing an ex happy faster than you expected?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x027",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever blocked someone cleanly and unblocked them later out of curiosity?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x028",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever stayed over unexpectedly and worn hilariously oversized borrowed tees?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x029",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever tested a date’s dealbreakers slyly on hangout number one?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x030",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever realized mid-date you clicked way better with their friend?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x031",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever kept an ex’s number unsaved yet still knew it by heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x032",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever shared one subtle touch under the table nobody else caught?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x033",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever dropped a bold hint at midnight and watched tension skyrocket?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x034",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever lied about being busy purely to appear harder to read?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x035",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever kissed someone on the very first hangout?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x036",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever gone back to an ex after swearing you were 100 percent over them?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x037",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever ghosted someone and bumped into them awkwardly the same month?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x038",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever caught real feelings in what was meant to be purely casual?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x039",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever kissed two different people within the same weekend?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x040",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever dated someone purely because friends hyped you up to try?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x041",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever sent a risky message and immediately tossed your phone face-down?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x042",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever ignored obvious red flags solely because chemistry was unreal?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x043",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever hooked up or kissed a friend and agreed never to speak of it?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x044",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever left a terrible date early using a planned friend rescue call?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x045",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever fantasized about someone sitting across a boring meeting table?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x046",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever lied to a new partner about your past dating numbers?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x047",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever made out in the backseat of a parked car like a teenager?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x048",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever used a dating app while sitting at a wedding or family gathering?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x049",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever gotten caught sneaking someone out past roommates quietly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x050",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever kept an ex’s spicy photo or old chat way too long?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x051",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever told a date “I’m terrible at commitment” right before falling hard?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x052",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever accepted a free drink or ride knowing zero spark existed?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x053",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever ended a multi-month bond over text instead of face-to-face?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x054",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever flirted outrageously just to see if someone would fold first?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x055",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever checked an ex’s new partner’s profile out of pure curiosity?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x056",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever gotten a neck mark and spent all morning hiding it with collars?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x057",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever kissed someone whose name slipped your mind ten minutes later?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x058",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever laughed mid-kiss because both your noses bumped awkwardly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x059",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever played a slow moody song on purpose when alone with a crush?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x060",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever felt jealous seeing an ex happy faster than you expected?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x061",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever blocked someone cleanly and unblocked them later out of curiosity?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x062",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever stayed over unexpectedly and worn hilariously oversized borrowed tees?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x063",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever tested a date’s dealbreakers slyly on hangout number one?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x064",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever realized mid-date you clicked way better with their friend?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x065",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever kept an ex’s number unsaved yet still knew it by heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x066",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever shared one subtle touch under the table nobody else caught?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x067",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever dropped a bold hint at midnight and watched tension skyrocket?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x068",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever lied about being busy purely to appear harder to read?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x069",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly kissed someone on the very first hangout?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x070",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly gone back to an ex after swearing you were 100 percent over them?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x071",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly ghosted someone and bumped into them awkwardly the same month?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x072",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly caught real feelings in what was meant to be purely casual?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x073",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly kissed two different people within the same weekend?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x074",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly dated someone purely because friends hyped you up to try?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x075",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly sent a risky message and immediately tossed your phone face-down?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x076",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly ignored obvious red flags solely because chemistry was unreal?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x077",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly hooked up or kissed a friend and agreed never to speak of it?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x078",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly left a terrible date early using a planned friend rescue call?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x079",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly fantasized about someone sitting across a boring meeting table?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x080",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly lied to a new partner about your past dating numbers?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x081",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly made out in the backseat of a parked car like a teenager?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x082",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly used a dating app while sitting at a wedding or family gathering?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x083",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly gotten caught sneaking someone out past roommates quietly?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x084",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly kept an ex’s spicy photo or old chat way too long?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x085",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly told a date “I’m terrible at commitment” right before falling hard?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x086",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly accepted a free drink or ride knowing zero spark existed?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x087",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly ended a multi-month bond over text instead of face-to-face?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x088",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly flirted outrageously just to see if someone would fold first?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x089",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly checked an ex’s new partner’s profile out of pure curiosity?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x090",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly gotten a neck mark and spent all morning hiding it with collars?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x091",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly kissed someone whose name slipped your mind ten minutes later?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x092",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly laughed mid-kiss because both your noses bumped awkwardly?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x093",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly played a slow moody song on purpose when alone with a crush?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x094",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly felt jealous seeing an ex happy faster than you expected?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x095",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly blocked someone cleanly and unblocked them later out of curiosity?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x096",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly stayed over unexpectedly and worn hilariously oversized borrowed tees?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x097",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly tested a date’s dealbreakers slyly on hangout number one?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x098",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly realized mid-date you clicked way better with their friend?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x099",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly kept an ex’s number unsaved yet still knew it by heart?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-medium-nonveg-prompt-x100",
+    "game": "yes-or-no",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly shared one subtle touch under the table nobody else caught?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x001",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever said “I’m completely fine” minutes before breaking down privately?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x002",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever walked away from a friendship without offering one final fight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x003",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever felt quiet envy toward a close friend before genuinely celebrating them?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x004",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever apologized first solely to restore peace when you were right?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x005",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever hidden a major personal failure from family for over a year?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x006",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever stayed in a dead-end job or routine out of pure fear of starting over?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x007",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever doubted whether anyone truly knew the unfiltered version of you?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x008",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever pushed someone kind away because vulnerability felt terrifying?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x009",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever held onto resentment over a careless remark for years?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x010",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever cried quietly inside a bathroom stall and returned smiling warmly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x011",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever made a major life detour just to prove doubters wrong?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x012",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever taken someone’s quiet loyalty for granted until distance hit?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x013",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever felt deeply lonely inside a loud room full of people?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x014",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever kept a painful family truth hidden to keep holiday peace?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x015",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever given up on an early dream just because someone mocked it once?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x016",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever pretended to hold an opinion solely to blend into a new crowd?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x017",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever forgiven someone silently without ever hearing an apology?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x018",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever burned out completely from putting everyone else ahead of your limits?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x019",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever canceled plans at the last second because anxiety whispered “stay home”?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x020",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever recognized that you were the stubborn one in an old fallout?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x021",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever cried out of sheer relief when an exhausting chapter ended?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x022",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever kept an honest unsent message in drafts for over a year?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x023",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever changed who you were around certain peers until losing yourself?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x024",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever missed a massive life chance waiting until you felt 100 percent ready?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x025",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever protected someone’s hard secret even when it made you look guilty?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x026",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever grieved a friendship ending harder than any romantic breakup?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x027",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever trusted your quiet gut over everyone’s loud advice and won?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x028",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever felt sudden imposter syndrome right after achieving a huge goal?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x029",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever let stubborn pride stop you from calling someone you dearly missed?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x030",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever felt true peacefulness sitting totally alone with zero noise?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x031",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever learned to accept closure you never received from anyone else?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x032",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever wished you could tell your younger self to breathe and worry less?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x033",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever stood completely alone on a matter of principle when it mattered?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x034",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you ever realized being liked by everyone isn’t worth shrinking yourself?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x035",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever said “I’m completely fine” minutes before breaking down privately?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x036",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever walked away from a friendship without offering one final fight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x037",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever felt quiet envy toward a close friend before genuinely celebrating them?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x038",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever apologized first solely to restore peace when you were right?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x039",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever hidden a major personal failure from family for over a year?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x040",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever stayed in a dead-end job or routine out of pure fear of starting over?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x041",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever doubted whether anyone truly knew the unfiltered version of you?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x042",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever pushed someone kind away because vulnerability felt terrifying?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x043",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever held onto resentment over a careless remark for years?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x044",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever cried quietly inside a bathroom stall and returned smiling warmly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x045",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever made a major life detour just to prove doubters wrong?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x046",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever taken someone’s quiet loyalty for granted until distance hit?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x047",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever felt deeply lonely inside a loud room full of people?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x048",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever kept a painful family truth hidden to keep holiday peace?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x049",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever given up on an early dream just because someone mocked it once?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x050",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever pretended to hold an opinion solely to blend into a new crowd?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x051",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever forgiven someone silently without ever hearing an apology?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x052",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever burned out completely from putting everyone else ahead of your limits?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x053",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever canceled plans at the last second because anxiety whispered “stay home”?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x054",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever recognized that you were the stubborn one in an old fallout?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x055",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever cried out of sheer relief when an exhausting chapter ended?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x056",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever kept an honest unsent message in drafts for over a year?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x057",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever changed who you were around certain peers until losing yourself?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x058",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever missed a massive life chance waiting until you felt 100 percent ready?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x059",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever protected someone’s hard secret even when it made you look guilty?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x060",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever grieved a friendship ending harder than any romantic breakup?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x061",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever trusted your quiet gut over everyone’s loud advice and won?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x062",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever felt sudden imposter syndrome right after achieving a huge goal?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x063",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever let stubborn pride stop you from calling someone you dearly missed?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x064",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever felt true peacefulness sitting totally alone with zero noise?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x065",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever learned to accept closure you never received from anyone else?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x066",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever wished you could tell your younger self to breathe and worry less?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x067",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever stood completely alone on a matter of principle when it mattered?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x068",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you secretly ever realized being liked by everyone isn’t worth shrinking yourself?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x069",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly said “I’m completely fine” minutes before breaking down privately?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x070",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly walked away from a friendship without offering one final fight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x071",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly felt quiet envy toward a close friend before genuinely celebrating them?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x072",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly apologized first solely to restore peace when you were right?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x073",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly hidden a major personal failure from family for over a year?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x074",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly stayed in a dead-end job or routine out of pure fear of starting over?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x075",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly doubted whether anyone truly knew the unfiltered version of you?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x076",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly pushed someone kind away because vulnerability felt terrifying?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x077",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly held onto resentment over a careless remark for years?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x078",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly cried quietly inside a bathroom stall and returned smiling warmly?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x079",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly made a major life detour just to prove doubters wrong?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x080",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly taken someone’s quiet loyalty for granted until distance hit?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x081",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly felt deeply lonely inside a loud room full of people?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x082",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly kept a painful family truth hidden to keep holiday peace?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x083",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly given up on an early dream just because someone mocked it once?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x084",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly pretended to hold an opinion solely to blend into a new crowd?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x085",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly forgiven someone silently without ever hearing an apology?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x086",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly burned out completely from putting everyone else ahead of your limits?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x087",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly canceled plans at the last second because anxiety whispered “stay home”?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x088",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly recognized that you were the stubborn one in an old fallout?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x089",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly cried out of sheer relief when an exhausting chapter ended?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x090",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly kept an honest unsent message in drafts for over a year?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x091",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly changed who you were around certain peers until losing yourself?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x092",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly missed a massive life chance waiting until you felt 100 percent ready?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x093",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly protected someone’s hard secret even when it made you look guilty?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x094",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly grieved a friendship ending harder than any romantic breakup?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x095",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly trusted your quiet gut over everyone’s loud advice and won?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x096",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly felt sudden imposter syndrome right after achieving a huge goal?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x097",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly let stubborn pride stop you from calling someone you dearly missed?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x098",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly felt true peacefulness sitting totally alone with zero noise?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x099",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly learned to accept closure you never received from anyone else?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-veg-prompt-x100",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have you honestly wished you could tell your younger self to breathe and worry less?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x001",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever told someone “I love you” before being 100 percent sure you meant it?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x002",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever stayed months past an expiration date just because goodbye hurt?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x003",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever compared every new kiss against one unforgettable past partner?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x004",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever felt intensely lonely lying right next to someone in bed?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x005",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever kept quiet about a boundary crossed to avoid sounding needy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x006",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever kissed someone knowing full well it would complicate a friend circle?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x007",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever checked an ex’s profile months later wondering “what if”?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x008",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever ended something healthy purely out of fear of getting hurt later?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x009",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever settled for crumbs of late-night attention when starving for warmth?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x010",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever been the one who broke someone’s heart out of pure immaturity?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x011",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever hidden your real romantic needs behind sarcasm and jokes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x012",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever forgiven betrayal once and learned trust never fully resets?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x013",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever stayed friends with an ex while secretly wanting them back?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x014",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever felt instant grief the second a goodbye hug lingered too long?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x015",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever chosen explosive chemistry over steady emotional kindness?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x016",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever written a raw midnight confession note you never dared send?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x017",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever realized too late someone was genuinely trying to love you gently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x018",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever used physical closeness to mask growing emotional distance?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x019",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever felt relief the exact morning a stressful relationship finally ended?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x020",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever pretended you wanted casual when you were completely all-in?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x021",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever discovered a partner was hiding another connection behind your back?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x022",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever loved someone strictly unavailable and called scraps enough?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x023",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever crossed a line with a close friend and altered the bond forever?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x024",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever walked away from someone you still deeply loved for your sanity?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x025",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever feared letting anyone see you completely unguarded without armor?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x026",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever let one harsh heartbreak make you unfair to someone genuinely sweet?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x027",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever confessed deep hidden desire to a partner and felt instantly closer?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x028",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever known within week one a bond wouldn’t last yet stayed anyway?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x029",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever grieved a whole imagined future with someone still walking around?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x030",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever promised yourself never to beg for basic affection again?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x031",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever realized peace in love isn’t boring—it’s what safety feels like?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x032",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever wondered if someone you hurt years ago ever truly forgave you?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x033",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever refused to settle for “almost right” even when lonely on holidays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x034",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever felt completely free after letting go without needing revenge?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x035",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever told someone “I love you” before being 100 percent sure you meant it?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x036",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever stayed months past an expiration date just because goodbye hurt?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x037",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever compared every new kiss against one unforgettable past partner?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x038",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever felt intensely lonely lying right next to someone in bed?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x039",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever kept quiet about a boundary crossed to avoid sounding needy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x040",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever kissed someone knowing full well it would complicate a friend circle?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x041",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever checked an ex’s profile months later wondering “what if”?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x042",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever ended something healthy purely out of fear of getting hurt later?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x043",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever settled for crumbs of late-night attention when starving for warmth?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x044",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever been the one who broke someone’s heart out of pure immaturity?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x045",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever hidden your real romantic needs behind sarcasm and jokes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x046",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever forgiven betrayal once and learned trust never fully resets?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x047",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever stayed friends with an ex while secretly wanting them back?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x048",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever felt instant grief the second a goodbye hug lingered too long?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x049",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever chosen explosive chemistry over steady emotional kindness?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x050",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever written a raw midnight confession note you never dared send?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x051",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever realized too late someone was genuinely trying to love you gently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x052",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever used physical closeness to mask growing emotional distance?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x053",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever felt relief the exact morning a stressful relationship finally ended?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x054",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever pretended you wanted casual when you were completely all-in?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x055",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever discovered a partner was hiding another connection behind your back?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x056",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever loved someone strictly unavailable and called scraps enough?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x057",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever crossed a line with a close friend and altered the bond forever?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x058",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever walked away from someone you still deeply loved for your sanity?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x059",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever feared letting anyone see you completely unguarded without armor?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x060",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever let one harsh heartbreak make you unfair to someone genuinely sweet?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x061",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever confessed deep hidden desire to a partner and felt instantly closer?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x062",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever known within week one a bond wouldn’t last yet stayed anyway?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x063",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever grieved a whole imagined future with someone still walking around?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x064",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever promised yourself never to beg for basic affection again?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x065",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever realized peace in love isn’t boring—it’s what safety feels like?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x066",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever wondered if someone you hurt years ago ever truly forgave you?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x067",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever refused to settle for “almost right” even when lonely on holidays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x068",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you genuinely ever felt completely free after letting go without needing revenge?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x069",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly told someone “I love you” before being 100 percent sure you meant it?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x070",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly stayed months past an expiration date just because goodbye hurt?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x071",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly compared every new kiss against one unforgettable past partner?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x072",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly felt intensely lonely lying right next to someone in bed?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x073",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly kept quiet about a boundary crossed to avoid sounding needy?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x074",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly kissed someone knowing full well it would complicate a friend circle?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x075",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly checked an ex’s profile months later wondering “what if”?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x076",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly ended something healthy purely out of fear of getting hurt later?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x077",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly settled for crumbs of late-night attention when starving for warmth?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x078",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly been the one who broke someone’s heart out of pure immaturity?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x079",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly hidden your real romantic needs behind sarcasm and jokes?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x080",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly forgiven betrayal once and learned trust never fully resets?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x081",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly stayed friends with an ex while secretly wanting them back?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x082",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly felt instant grief the second a goodbye hug lingered too long?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x083",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly chosen explosive chemistry over steady emotional kindness?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x084",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly written a raw midnight confession note you never dared send?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x085",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly realized too late someone was genuinely trying to love you gently?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x086",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly used physical closeness to mask growing emotional distance?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x087",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly felt relief the exact morning a stressful relationship finally ended?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x088",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly pretended you wanted casual when you were completely all-in?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x089",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly discovered a partner was hiding another connection behind your back?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x090",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly loved someone strictly unavailable and called scraps enough?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x091",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly crossed a line with a close friend and altered the bond forever?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x092",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly walked away from someone you still deeply loved for your sanity?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x093",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly feared letting anyone see you completely unguarded without armor?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x094",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly let one harsh heartbreak make you unfair to someone genuinely sweet?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x095",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly confessed deep hidden desire to a partner and felt instantly closer?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x096",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly known within week one a bond wouldn’t last yet stayed anyway?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x097",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly grieved a whole imagined future with someone still walking around?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x098",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly promised yourself never to beg for basic affection again?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x099",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly realized peace in love isn’t boring—it’s what safety feels like?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-hard-nonveg-prompt-x100",
+    "game": "yes-or-no",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you honestly wondered if someone you hurt years ago ever truly forgave you?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x001",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever kissed someone within fifteen minutes of meeting at a party?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x002",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever snuck away with someone mid-event for twenty secret minutes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x003",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever had a spicy dream about a friend and woken up wildly confused?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x004",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever made out in a spot way too risky to avoid getting caught?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x005",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever sent an audacious late-night “don’t sleep yet” text on impulse?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x006",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever gone skinny-dipping after midnight under an open sky?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x007",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever been caught red-handed flirting or making out by roommates?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x008",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever played a truth-or-dare round that escalated way beyond harmless?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x009",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever whispered something outrageously bold in a quiet public elevator?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x010",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever spent an entire weekend locked inside a suite ignoring every call?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x011",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever taken a spontaneous overnight getaway strictly for sparks and privacy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x012",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever initiated a breathless kiss mid-argument purely to stop talking?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x013",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever dressed daringly under a plain coat just to stun one person?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x014",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever kept one wild, unforgettable story locked strictly from friends?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x015",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever had someone pull you close by the waist and erase every thought?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x016",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever shared one bed “strictly to sleep” and barely slept two hours?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x017",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever felt dizzy from one impossibly intense hallway kiss?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x018",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever traded sneaky touches under a crowded dinner table all evening?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x019",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever broken a strict “no coworkers or friends” rule within forty-eight hours?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x020",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever received a bold suggestive text while sitting at family dinner?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x021",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever left a hidden mark where only a collar or scarf covers it?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x022",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever made out through an entire movie in a near-empty back row?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x023",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever played “who breaks eye contact first” knowing it ends in a kiss?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x024",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever sneaked back home at 5 a.m. carrying your shoes quietly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x025",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever had a holiday fling that felt straight out of a spicy romance?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x026",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever turned off every light except candles on a stormy evening?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x027",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever had someone trace slow words down your spine in the dark?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x028",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever accepted a spontaneous midnight “come over” invite in two minutes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x029",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever woken up tangled in sheets with yesterday’s clothes across the chair?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x030",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever answered a bold “what are you wearing?” honestly without dodging?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x031",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever shared a slow dance that turned wildly charged within one song?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x032",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever lost track of time kissing until the sun started peeking through blinds?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x033",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever kept a cheeky polaroid or note tucked somewhere secret?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x034",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever met someone whose gaze alone felt like an open dare?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x035",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever said “yes” to a bold clothed dare just to watch someone’s reaction?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x036",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever checked the clock at 4 a.m. wondering how four hours flew past?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x037",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever had someone whisper “stay tonight” and canceled tomorrow’s morning plans?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x038",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever enjoyed slow-burn verbal teasing for an hour before one kiss?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x039",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever had a wildly unforgettable rain-soaked kiss on an empty street?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x040",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever worn someone else’s oversized dress shirt around all next morning?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x041",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever tested how long someone could keep a straight face while you flirted?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x042",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever had an ex try winning you back purely through sheer tension?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x043",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever kept a secret hotel key or boarding pass as a spicy memory?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x044",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever gotten playfully pinned against a bookcase or kitchen counter?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x045",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever turned a dull rainy Sunday indoors wildly memorable?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x046",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever let someone blindfold your eyes during a playful dessert tasting?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x047",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever told a partner a completely unfiltered fantasy and watched their smirk?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x048",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever broken your own curfew strictly for twenty private minutes together?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x049",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever caught someone biting their lip watching you walk across a room?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x050",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever felt totally breathless laughing right in the middle of kissing?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x051",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever kissed someone within fifteen minutes of meeting at a party?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x052",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever snuck away with someone mid-event for twenty secret minutes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x053",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever had a spicy dream about a friend and woken up wildly confused?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x054",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever made out in a spot way too risky to avoid getting caught?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x055",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever sent an audacious late-night “don’t sleep yet” text on impulse?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x056",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever gone skinny-dipping after midnight under an open sky?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x057",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever been caught red-handed flirting or making out by roommates?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x058",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever played a truth-or-dare round that escalated way beyond harmless?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x059",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever whispered something outrageously bold in a quiet public elevator?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x060",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever spent an entire weekend locked inside a suite ignoring every call?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x061",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever taken a spontaneous overnight getaway strictly for sparks and privacy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x062",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever initiated a breathless kiss mid-argument purely to stop talking?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x063",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever dressed daringly under a plain coat just to stun one person?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x064",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever kept one wild, unforgettable story locked strictly from friends?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x065",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever had someone pull you close by the waist and erase every thought?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x066",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever shared one bed “strictly to sleep” and barely slept two hours?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x067",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever felt dizzy from one impossibly intense hallway kiss?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x068",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever traded sneaky touches under a crowded dinner table all evening?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x069",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever broken a strict “no coworkers or friends” rule within forty-eight hours?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x070",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever received a bold suggestive text while sitting at family dinner?",
+    "is_reserve": 0
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x071",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever left a hidden mark where only a collar or scarf covers it?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x072",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever made out through an entire movie in a near-empty back row?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x073",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever played “who breaks eye contact first” knowing it ends in a kiss?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x074",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever sneaked back home at 5 a.m. carrying your shoes quietly?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x075",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever had a holiday fling that felt straight out of a spicy romance?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x076",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever turned off every light except candles on a stormy evening?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x077",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever had someone trace slow words down your spine in the dark?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x078",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever accepted a spontaneous midnight “come over” invite in two minutes?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x079",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever woken up tangled in sheets with yesterday’s clothes across the chair?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x080",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever answered a bold “what are you wearing?” honestly without dodging?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x081",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever shared a slow dance that turned wildly charged within one song?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x082",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever lost track of time kissing until the sun started peeking through blinds?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x083",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever kept a cheeky polaroid or note tucked somewhere secret?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x084",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever met someone whose gaze alone felt like an open dare?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x085",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever said “yes” to a bold clothed dare just to watch someone’s reaction?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x086",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever checked the clock at 4 a.m. wondering how four hours flew past?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x087",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever had someone whisper “stay tonight” and canceled tomorrow’s morning plans?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x088",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever enjoyed slow-burn verbal teasing for an hour before one kiss?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x089",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever had a wildly unforgettable rain-soaked kiss on an empty street?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x090",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever worn someone else’s oversized dress shirt around all next morning?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x091",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever tested how long someone could keep a straight face while you flirted?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x092",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever had an ex try winning you back purely through sheer tension?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x093",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever kept a secret hotel key or boarding pass as a spicy memory?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x094",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever gotten playfully pinned against a bookcase or kitchen counter?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x095",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever turned a dull rainy Sunday indoors wildly memorable?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x096",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever let someone blindfold your eyes during a playful dessert tasting?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x097",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever told a partner a completely unfiltered fantasy and watched their smirk?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x098",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever broken your own curfew strictly for twenty private minutes together?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x099",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever caught someone biting their lip watching you walk across a room?",
+    "is_reserve": 1
+  },
+  {
+    "id": "yes-or-no-wild-nonveg-prompt-x100",
+    "game": "yes-or-no",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you secretly ever felt totally breathless laughing right in the middle of kissing?",
+    "is_reserve": 1
+  }
+]

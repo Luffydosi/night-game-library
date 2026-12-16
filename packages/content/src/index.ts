@@ -1,144 +1,121 @@
+import cards20QuestionsRaw from '../cards/20-questions.json' with { type: 'json' };
+import cardsAgainstHumanityRaw from '../cards/cards-against-humanity.json' with { type: 'json' };
+import complimentRouletteRaw from '../cards/compliment-roulette.json' with { type: 'json' };
+import fibbageRaw from '../cards/fibbage.json' with { type: 'json' };
+import headsUpRaw from '../cards/heads-up.json' with { type: 'json' };
+import hotSeatRaw from '../cards/hot-seat.json' with { type: 'json' };
+import hotTakesRaw from '../cards/hot-takes.json' with { type: 'json' };
+import howWellDoYouKnowMeRaw from '../cards/how-well-do-you-know-me.json' with { type: 'json' };
+import memoryLaneRaw from '../cards/memory-lane.json' with { type: 'json' };
+import mostLikelyToRaw from '../cards/most-likely-to.json' with { type: 'json' };
 import neverHaveIEverRaw from '../cards/never-have-i-ever.json' with { type: 'json' };
+import paranoiaRaw from '../cards/paranoia.json' with { type: 'json' };
+import thisOrThatRaw from '../cards/this-or-that.json' with { type: 'json' };
 import truthOrDareRaw from '../cards/truth-or-dare.json' with { type: 'json' };
+import twoTruthsOneLieRaw from '../cards/two-truths-one-lie.json' with { type: 'json' };
 import wouldYouRatherRaw from '../cards/would-you-rather.json' with { type: 'json' };
+import yesOrNoRaw from '../cards/yes-or-no.json' with { type: 'json' };
+import cahWhiteRaw from '../packs/cards-against-humanity-white.json' with { type: 'json' };
+import lifeboatPackRaw from '../packs/lifeboat-story.json' with { type: 'json' };
+import kingsCupPackRaw from '../packs/kings-cup.json' with { type: 'json' };
 
-export type CardLevel = 'easy' | 'medium' | 'hard' | 'wild';
-export type CardMode = 'veg' | 'nonveg';
-export type CardKind = 'truth' | 'dare' | 'prompt';
+import {
+  normalizeCardPack,
+  type NormalizedQuestionCard,
+  type QuestionCardInput,
+} from './utils';
 
-export interface QuestionCardInput {
-  readonly id: string;
-  readonly game: string;
-  readonly level: CardLevel;
-  readonly mode: CardMode;
-  readonly kind: CardKind;
-  readonly text: string;
-  readonly is_reserve?: 0 | 1;
-}
-
-export interface NormalizedQuestionCard {
-  readonly id: string;
-  readonly game: string;
-  readonly level: CardLevel;
-  readonly mode: CardMode;
-  readonly kind: CardKind;
-  readonly text: string;
-  readonly normText: string;
-  readonly isReserve: boolean;
-}
-
-const VALID_LEVELS: ReadonlySet<string> = new Set(['easy', 'medium', 'hard', 'wild']);
-const VALID_MODES: ReadonlySet<string> = new Set(['veg', 'nonveg']);
-const VALID_KINDS: ReadonlySet<string> = new Set(['truth', 'dare', 'prompt']);
-
-/**
- * Clean display text by trimming ends and collapsing internal whitespace.
- */
-export function cleanCardText(text: string): string {
-  return text.trim().replace(/\s+/g, ' ');
-}
-
-/**
- * Canonical deduplication normalization: trim, collapse whitespace, lowercase.
- */
-export function normalizeCardText(text: string): string {
-  return cleanCardText(text).toLowerCase();
-}
-
-/**
- * Compute the deduplication key matching D1's UNIQUE(game, level, mode, kind, norm_text).
- */
-export function cardDeduplicationKey(card: {
-  game: string;
-  level: CardLevel;
-  mode: CardMode;
-  kind: CardKind;
-  text: string;
-}): string {
-  return `${card.game}|${card.level}|${card.mode}|${card.kind}|${normalizeCardText(card.text)}`;
-}
-
-/**
- * Validate and normalize a raw card entry (e.g., from cards.json or user import).
- */
-export function normalizeCard(raw: QuestionCardInput): NormalizedQuestionCard {
-  const id = raw.id.trim();
-  const game = raw.game.trim();
-  const text = cleanCardText(raw.text);
-
-  if (!id) throw new Error('Card id must not be empty');
-  if (!game) throw new Error(`Card "${id}" game must not be empty`);
-  if (!text) throw new Error(`Card "${id}" text must not be empty`);
-  if (!VALID_LEVELS.has(raw.level)) {
-    throw new Error(`Card "${id}" has invalid level "${String(raw.level)}"`);
-  }
-  if (!VALID_MODES.has(raw.mode)) {
-    throw new Error(`Card "${id}" has invalid mode "${String(raw.mode)}"`);
-  }
-  if (!VALID_KINDS.has(raw.kind)) {
-    throw new Error(`Card "${id}" has invalid kind "${String(raw.kind)}"`);
-  }
-  if (raw.level === 'wild' && raw.mode !== 'nonveg') {
-    throw new Error(`Wild card "${id}" must use mode "nonveg"`);
-  }
-
-  return {
-    id,
-    game,
-    level: raw.level,
-    mode: raw.mode,
-    kind: raw.kind,
-    text,
-    normText: normalizeCardText(text),
-    isReserve: raw.is_reserve === 1,
-  };
-}
-
-/**
- * Normalize and deduplicate a list of cards, throwing if duplicate IDs or keys are found.
- */
-export function normalizeCardPack(rawCards: readonly QuestionCardInput[]): NormalizedQuestionCard[] {
-  const seenIds = new Set<string>();
-  const seenKeys = new Set<string>();
-  const result: NormalizedQuestionCard[] = [];
-
-  for (const raw of rawCards) {
-    const card = normalizeCard(raw);
-    if (seenIds.has(card.id)) {
-      throw new Error(`Duplicate card id: ${card.id}`);
-    }
-    const key = `${card.game}|${card.level}|${card.mode}|${card.kind}|${card.normText}`;
-    if (seenKeys.has(key)) {
-      throw new Error(`Duplicate card content key: ${key} (id: ${card.id})`);
-    }
-    seenIds.add(card.id);
-    seenKeys.add(key);
-    result.push(card);
-  }
-
-  return result;
-}
+export * from './utils';
 
 export const TRUTH_OR_DARE_CARDS: readonly NormalizedQuestionCard[] = normalizeCardPack(
   truthOrDareRaw as QuestionCardInput[]
 );
-
 export const NEVER_HAVE_I_EVER_CARDS: readonly NormalizedQuestionCard[] = normalizeCardPack(
   neverHaveIEverRaw as QuestionCardInput[]
 );
-
 export const WOULD_YOU_RATHER_CARDS: readonly NormalizedQuestionCard[] = normalizeCardPack(
   wouldYouRatherRaw as QuestionCardInput[]
+);
+export const MOST_LIKELY_TO_CARDS: readonly NormalizedQuestionCard[] = normalizeCardPack(
+  mostLikelyToRaw as QuestionCardInput[]
+);
+export const HOW_WELL_DO_YOU_KNOW_ME_CARDS: readonly NormalizedQuestionCard[] = normalizeCardPack(
+  howWellDoYouKnowMeRaw as QuestionCardInput[]
+);
+export const TWO_TRUTHS_ONE_LIE_CARDS: readonly NormalizedQuestionCard[] = normalizeCardPack(
+  twoTruthsOneLieRaw as QuestionCardInput[]
+);
+export const HOT_SEAT_CARDS: readonly NormalizedQuestionCard[] = normalizeCardPack(
+  hotSeatRaw as QuestionCardInput[]
+);
+export const FIBBAGE_CARDS: readonly NormalizedQuestionCard[] = normalizeCardPack(
+  fibbageRaw as QuestionCardInput[]
+);
+export const YES_OR_NO_CARDS: readonly NormalizedQuestionCard[] = normalizeCardPack(
+  yesOrNoRaw as QuestionCardInput[]
+);
+export const THIS_OR_THAT_CARDS: readonly NormalizedQuestionCard[] = normalizeCardPack(
+  thisOrThatRaw as QuestionCardInput[]
+);
+export const PARANOIA_CARDS: readonly NormalizedQuestionCard[] = normalizeCardPack(
+  paranoiaRaw as QuestionCardInput[]
+);
+export const CARDS_AGAINST_HUMANITY_BLACK_CARDS: readonly NormalizedQuestionCard[] =
+  normalizeCardPack(cardsAgainstHumanityRaw as QuestionCardInput[]);
+export const HEADS_UP_CARDS: readonly NormalizedQuestionCard[] = normalizeCardPack(
+  headsUpRaw as QuestionCardInput[]
+);
+export const HOT_TAKES_CARDS: readonly NormalizedQuestionCard[] = normalizeCardPack(
+  hotTakesRaw as QuestionCardInput[]
+);
+export const TWENTY_QUESTIONS_CARDS: readonly NormalizedQuestionCard[] = normalizeCardPack(
+  cards20QuestionsRaw as QuestionCardInput[]
+);
+export const COMPLIMENT_ROULETTE_CARDS: readonly NormalizedQuestionCard[] = normalizeCardPack(
+  complimentRouletteRaw as QuestionCardInput[]
+);
+export const MEMORY_LANE_CARDS: readonly NormalizedQuestionCard[] = normalizeCardPack(
+  memoryLaneRaw as QuestionCardInput[]
 );
 
 export const QUESTION_CARD_PACKS: Readonly<Record<string, readonly NormalizedQuestionCard[]>> = {
   'truth-or-dare': TRUTH_OR_DARE_CARDS,
   'never-have-i-ever': NEVER_HAVE_I_EVER_CARDS,
   'would-you-rather': WOULD_YOU_RATHER_CARDS,
+  'most-likely-to': MOST_LIKELY_TO_CARDS,
+  'how-well-do-you-know-me': HOW_WELL_DO_YOU_KNOW_ME_CARDS,
+  'two-truths-one-lie': TWO_TRUTHS_ONE_LIE_CARDS,
+  'hot-seat': HOT_SEAT_CARDS,
+  fibbage: FIBBAGE_CARDS,
+  'yes-or-no': YES_OR_NO_CARDS,
+  'this-or-that': THIS_OR_THAT_CARDS,
+  paranoia: PARANOIA_CARDS,
+  'cards-against-humanity': CARDS_AGAINST_HUMANITY_BLACK_CARDS,
+  'heads-up': HEADS_UP_CARDS,
+  'hot-takes': HOT_TAKES_CARDS,
+  '20-questions': TWENTY_QUESTIONS_CARDS,
+  'compliment-roulette': COMPLIMENT_ROULETTE_CARDS,
+  'memory-lane': MEMORY_LANE_CARDS,
 };
 
-export const ALL_QUESTION_CARDS: readonly NormalizedQuestionCard[] = [
-  ...TRUTH_OR_DARE_CARDS,
-  ...NEVER_HAVE_I_EVER_CARDS,
-  ...WOULD_YOU_RATHER_CARDS,
-];
+export const ALL_QUESTION_CARDS: readonly NormalizedQuestionCard[] = Object.values(
+  QUESTION_CARD_PACKS
+).flat();
+
+export const CAH_WHITE_CARDS_PACK = cahWhiteRaw as {
+  readonly veg: readonly string[];
+  readonly nonveg: readonly string[];
+};
+
+export const LIFEBOAT_STORY_PACK = lifeboatPackRaw as {
+  readonly disasters: readonly string[];
+  readonly items: {
+    readonly easy: readonly string[];
+    readonly medium: readonly string[];
+    readonly hard: readonly string[];
+  };
+};
+
+export const KINGS_CUP_RULES_PACK = kingsCupPackRaw as {
+  readonly rules: Readonly<Record<string, { readonly title: string; readonly desc: string }>>;
+};

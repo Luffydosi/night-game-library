@@ -99,6 +99,13 @@ importers:
       '@ngl/engines':
         specifier: workspace:*
         version: link:../engines
+    devDependencies:
+      '@types/react':
+        specifier: ^19.3.4
+        version: 19.3.4
+      react:
+        specifier: ^19.3.1
+        version: 19.3.1
 
 packages:
 

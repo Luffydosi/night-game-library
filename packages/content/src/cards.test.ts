@@ -1,6 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import {
   ALL_QUESTION_CARDS,
+  CAH_WHITE_CARDS_PACK,
+  KINGS_CUP_RULES_PACK,
+  LIFEBOAT_STORY_PACK,
   NEVER_HAVE_I_EVER_CARDS,
   QUESTION_CARD_PACKS,
   TRUTH_OR_DARE_CARDS,
@@ -17,41 +20,47 @@ import {
 } from './index';
 
 describe('@ngl/content question card packs', () => {
-  it('imports all 418 cards with expected per-game totals', () => {
-    expect(TRUTH_OR_DARE_CARDS).toHaveLength(322);
-    expect(NEVER_HAVE_I_EVER_CARDS).toHaveLength(48);
-    expect(WOULD_YOU_RATHER_CARDS).toHaveLength(48);
-    expect(ALL_QUESTION_CARDS).toHaveLength(418);
+  it('imports all 17 question-card games totaling 11,900 cards cleanly', () => {
+    expect(Object.keys(QUESTION_CARD_PACKS)).toHaveLength(17);
+    expect(TRUTH_OR_DARE_CARDS).toHaveLength(700);
+    expect(NEVER_HAVE_I_EVER_CARDS).toHaveLength(700);
+    expect(WOULD_YOU_RATHER_CARDS).toHaveLength(700);
+    expect(ALL_QUESTION_CARDS).toHaveLength(11_900);
 
     const packTotal = Object.values(QUESTION_CARD_PACKS).reduce(
       (sum, pack) => sum + pack.length,
       0
     );
-    expect(packTotal).toBe(418);
+    expect(packTotal).toBe(11_900);
   });
 
-  it('matches the expected level/mode/kind bucket counts from cards.json', () => {
-    const countBucket = (
-      cards: typeof ALL_QUESTION_CARDS,
-      level: CardLevel,
-      mode: CardMode,
-      kind: CardKind
-    ) =>
-      cards.filter((c) => c.level === level && c.mode === mode && c.kind === kind).length;
+  it('meets >= 100 cards per (game, level, mode) bucket with active + reserve split', () => {
+    const buckets: Array<[CardLevel, CardMode]> = [
+      ['easy', 'veg'],
+      ['easy', 'nonveg'],
+      ['medium', 'veg'],
+      ['medium', 'nonveg'],
+      ['hard', 'veg'],
+      ['hard', 'nonveg'],
+      ['wild', 'nonveg'],
+    ];
 
-    for (const level of ['easy', 'medium', 'hard'] as const) {
-      for (const mode of ['veg', 'nonveg'] as const) {
-        expect(countBucket(TRUTH_OR_DARE_CARDS, level, mode, 'truth')).toBe(20);
-        expect(countBucket(TRUTH_OR_DARE_CARDS, level, mode, 'dare')).toBe(26);
-        expect(countBucket(NEVER_HAVE_I_EVER_CARDS, level, mode, 'prompt')).toBe(8);
-        expect(countBucket(WOULD_YOU_RATHER_CARDS, level, mode, 'prompt')).toBe(8);
+    for (const [game, cards] of Object.entries(QUESTION_CARD_PACKS)) {
+      for (const [level, mode] of buckets) {
+        const bucket = cards.filter((c) => c.level === level && c.mode === mode);
+        expect(bucket.length, `${game}|${level}|${mode} count`).toBeGreaterThanOrEqual(100);
+        const activeCount = bucket.filter((c) => !c.isReserve).length;
+        const reserveCount = bucket.filter((c) => c.isReserve).length;
+        expect(activeCount).toBeGreaterThanOrEqual(70);
+        expect(reserveCount).toBeGreaterThanOrEqual(30);
+
+        if (game === 'truth-or-dare') {
+          expect(bucket.filter((c) => c.kind === 'truth')).toHaveLength(50);
+          expect(bucket.filter((c) => c.kind === 'dare')).toHaveLength(50);
+        }
       }
+      expect(cards.filter((c) => c.level === 'wild' && c.mode === 'veg')).toHaveLength(0);
     }
-
-    expect(countBucket(TRUTH_OR_DARE_CARDS, 'wild', 'nonveg', 'truth')).toBe(20);
-    expect(countBucket(TRUTH_OR_DARE_CARDS, 'wild', 'nonveg', 'dare')).toBe(26);
-    expect(countBucket(TRUTH_OR_DARE_CARDS, 'wild', 'veg', 'truth')).toBe(0);
-    expect(countBucket(TRUTH_OR_DARE_CARDS, 'wild', 'veg', 'dare')).toBe(0);
   });
 
   it('contains zero duplicate IDs and zero duplicate normalized content keys', () => {
@@ -68,16 +77,23 @@ describe('@ngl/content question card packs', () => {
 
       expect(card.text.length).toBeGreaterThan(0);
       expect(card.normText).toBe(normalizeCardText(card.text));
-      expect(card.isReserve).toBe(false);
     }
   });
 
-  it('enforces wild === nonveg invariant across all imported cards', () => {
+  it('enforces wild === nonveg invariant across all imported cards and validates structured packs', () => {
     const wildCards = ALL_QUESTION_CARDS.filter((c) => c.level === 'wild');
-    expect(wildCards.length).toBe(46);
+    expect(wildCards.length).toBe(17 * 100);
     for (const card of wildCards) {
       expect(card.mode).toBe('nonveg');
     }
+
+    expect(CAH_WHITE_CARDS_PACK.veg.length).toBeGreaterThanOrEqual(100);
+    expect(CAH_WHITE_CARDS_PACK.nonveg.length).toBeGreaterThanOrEqual(100);
+    expect(LIFEBOAT_STORY_PACK.disasters.length).toBeGreaterThanOrEqual(10);
+    expect(LIFEBOAT_STORY_PACK.items.easy.length).toBeGreaterThanOrEqual(12);
+    expect(LIFEBOAT_STORY_PACK.items.medium.length).toBeGreaterThanOrEqual(12);
+    expect(LIFEBOAT_STORY_PACK.items.hard.length).toBeGreaterThanOrEqual(12);
+    expect(Object.keys(KINGS_CUP_RULES_PACK.rules)).toHaveLength(13);
   });
 });
 

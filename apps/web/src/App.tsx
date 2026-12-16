@@ -280,6 +280,9 @@ export function App() {
             movePending={room.movePending}
             lobby={room.lobby}
             onSendMove={(move) => client.sendMove(move)}
+            onLiveInput={(frame) => client.sendLiveInput(frame)}
+            onProposeSkip={() => client.proposeSkip()}
+            onProposeUndo={() => client.proposeUndo()}
           />
         </GameShell>
       ) : subView === 'cards' ? (

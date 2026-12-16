@@ -630,9 +630,9 @@ export class RoomWsClient {
     return sent;
   }
 
-  sendLiveInput(frame: LiveInputFrame): void {
-    if (!this.state.canAct) return;
-    this.send({ type: 'live_input', frame });
+  sendLiveInput(frame: LiveInputFrame): boolean {
+    if (!this.state.canAct) return false;
+    return this.send({ type: 'live_input', frame });
   }
 
   sendChat(kind: 'text' | 'reaction', body: string): void {

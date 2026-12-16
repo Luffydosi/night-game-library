@@ -1,17 +1,9 @@
 import { useState } from 'react';
-import type { CustomGameSettingsDto, LobbyPublicState } from '@ngl/engines';
+import type { CustomGameSettingsDto } from '@ngl/engines';
+import type { GameViewProps } from '@ngl/games/views';
 import { SvgBoard } from '../components/SvgBoard';
 
-export interface GameViewProps {
-  readonly game: string;
-  readonly matchId: string;
-  readonly userId: string;
-  readonly view: unknown;
-  readonly canAct: boolean;
-  readonly movePending: boolean;
-  readonly lobby: LobbyPublicState | null;
-  readonly onSendMove: (move: unknown) => boolean;
-}
+export type { GameViewProps };
 
 interface CustomCardItem {
   readonly id: string;

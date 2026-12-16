@@ -43,6 +43,12 @@ const CHAT_HISTORY_LIMIT = 200;
 const LIVE_RING_BUFFER_LIMIT = 300;
 const LIVE_TICK_INTERVAL_MS = 50; // 20 Hz
 
+const LIVE_PHYSICS_SLUGS = new Set<string>([
+  'air-hockey',
+  'tank-trouble',
+  'puzzle-bobble',
+]);
+
 const QUESTION_CARD_GAME_SLUGS = new Set<string>([
   'truth-or-dare',
   'spin-the-bottle',
@@ -52,9 +58,11 @@ const QUESTION_CARD_GAME_SLUGS = new Set<string>([
   'two-truths-one-lie',
   'would-you-rather',
   'hot-seat',
+  'fibbage',
   'yes-or-no',
   'this-or-that',
   'paranoia',
+  'cards-against-humanity',
   'hot-takes',
   'heads-up',
   '20-questions',
@@ -1492,7 +1500,8 @@ export class RoomDO extends DurableObject<Env> {
         const initialState = resolved.game.setup(matchPlayers, rawSettings, rng);
         const matchId = crypto.randomUUID();
         const now = Date.now();
-        const isLive = resolved.metadata.engine === 'live';
+        const isLive =
+          resolved.metadata.engine === 'live' || LIVE_PHYSICS_SLUGS.has(gameSlug);
 
         const turnDuration =
           !isLive && typeof resolved.game.onTimeout === 'function'
@@ -2203,12 +2212,24 @@ export class RoomDO extends DurableObject<Env> {
           nextDeadline
         );
 
+        const matchPlayers = Array.isArray(
+          (nextState as { players?: unknown }).players
+        )
+          ? (nextState as { players: string[] }).players
+          : this.getActiveLobbyPlayers().map((p) => p.user_id);
+
+        if (QUESTION_CARD_GAME_SLUGS.has(activeMatch.game)) {
+          const drawn = this.extractDrawnCards(currentState, nextState, settings);
+          await this.persistDrawnCardsToD1(
+            activeMatch.game,
+            activeMatch.match_id,
+            matchPlayers,
+            '__server__',
+            drawn
+          );
+        }
+
         if (result !== null) {
-          const matchPlayers = Array.isArray(
-            (nextState as { players?: unknown }).players
-          )
-            ? (nextState as { players: string[] }).players
-            : this.getActiveLobbyPlayers().map((p) => p.user_id);
           await this.finalizeMatch(
             activeMatch.match_id,
             activeMatch.game,

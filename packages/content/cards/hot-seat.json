@@ -1,0 +1,6302 @@
+[
+  {
+    "id": "hot-seat-easy-veg-prompt-x001",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Best and worst daily habit?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x002",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Go-to midnight comfort snack?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x003",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "One movie you can quote line for line?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x004",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Weirdest irrational fear?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x005",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Dream superpower for mundane errands?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x006",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Favorite childhood cartoon?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x007",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "App you check first every morning?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x008",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pizza topping hill you will die on?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x009",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Longest road trip playlist staple?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x010",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Skill you wish you learned at age ten?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x011",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Most replayed song of this year?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x012",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Coffee, tea, or chaos water?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x013",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Best gift you ever received?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x014",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Most useless random trivia fact you know?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x015",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Dream destination if flights were free today?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x016",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Worst haircut era of your life?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x017",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Morning alarm count—one or seven?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x018",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Favorite season and exact reason why?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x019",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Dish you cook brilliantly every single time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x020",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Board game that brings out your dark side?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x021",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top weekend treat: solo vs with friends?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x022",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top weekend treat: sweet vs spicy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x023",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top weekend treat: classic vs modern?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x024",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top weekend treat: planned vs spontaneous?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x025",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top weekend treat: indoors vs outdoors?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x026",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top weekend treat: early vs midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x027",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top weekend treat: cozy vs thrilling?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x028",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top weekend treat: quiet vs loud?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x029",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top late-night snack: sweet vs spicy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x030",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top late-night snack: classic vs modern?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x031",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top late-night snack: planned vs spontaneous?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x032",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top late-night snack: indoors vs outdoors?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x033",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top late-night snack: early vs midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x034",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top late-night snack: cozy vs thrilling?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x035",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top late-night snack: quiet vs loud?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x036",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top late-night snack: solo vs with friends?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x037",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top comfort film: classic vs modern?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x038",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top comfort film: planned vs spontaneous?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x039",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top comfort film: indoors vs outdoors?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x040",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top comfort film: early vs midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x041",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top comfort film: cozy vs thrilling?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x042",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top comfort film: quiet vs loud?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x043",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top comfort film: solo vs with friends?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x044",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top comfort film: sweet vs spicy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x045",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top childhood game: planned vs spontaneous?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x046",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top childhood game: indoors vs outdoors?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x047",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top childhood game: early vs midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x048",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top childhood game: cozy vs thrilling?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x049",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top childhood game: quiet vs loud?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x050",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top childhood game: solo vs with friends?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x051",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top childhood game: sweet vs spicy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x052",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top childhood game: classic vs modern?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x053",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top travel ritual: indoors vs outdoors?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x054",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top travel ritual: early vs midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x055",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top travel ritual: cozy vs thrilling?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x056",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top travel ritual: quiet vs loud?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x057",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top travel ritual: solo vs with friends?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x058",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top travel ritual: sweet vs spicy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x059",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top travel ritual: classic vs modern?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x060",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top travel ritual: planned vs spontaneous?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x061",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top road-trip song: early vs midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x062",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top road-trip song: cozy vs thrilling?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x063",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top road-trip song: quiet vs loud?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x064",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top road-trip song: solo vs with friends?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x065",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top road-trip song: sweet vs spicy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x066",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top road-trip song: classic vs modern?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x067",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top road-trip song: planned vs spontaneous?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x068",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top road-trip song: indoors vs outdoors?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x069",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top morning drink: cozy vs thrilling?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x070",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top morning drink: quiet vs loud?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x071",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top morning drink: solo vs with friends?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x072",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top morning drink: sweet vs spicy?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x073",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top morning drink: classic vs modern?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x074",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top morning drink: planned vs spontaneous?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x075",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top morning drink: indoors vs outdoors?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x076",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top morning drink: early vs midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x077",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top rainy-day hobby: quiet vs loud?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x078",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top rainy-day hobby: solo vs with friends?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x079",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top rainy-day hobby: sweet vs spicy?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x080",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top rainy-day hobby: classic vs modern?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x081",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top rainy-day hobby: planned vs spontaneous?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x082",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top rainy-day hobby: indoors vs outdoors?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x083",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top rainy-day hobby: early vs midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x084",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top rainy-day hobby: cozy vs thrilling?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x085",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top pizza crust: solo vs with friends?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x086",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top pizza crust: sweet vs spicy?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x087",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top pizza crust: classic vs modern?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x088",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top pizza crust: planned vs spontaneous?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x089",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top pizza crust: indoors vs outdoors?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x090",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top pizza crust: early vs midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x091",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top pizza crust: cozy vs thrilling?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x092",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top pizza crust: quiet vs loud?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x093",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top karaoke jam: sweet vs spicy?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x094",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top karaoke jam: classic vs modern?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x095",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top karaoke jam: planned vs spontaneous?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x096",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top karaoke jam: indoors vs outdoors?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x097",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top karaoke jam: early vs midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x098",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top karaoke jam: cozy vs thrilling?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x099",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top karaoke jam: quiet vs loud?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-veg-prompt-x100",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pick your top karaoke jam: solo vs with friends?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x001",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Biggest green flag on date one?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x002",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Biggest instant turn-off?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x003",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Ideal cozy first date in five words?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x004",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "First celebrity crush growing up?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x005",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Cheesiest pickup line that ever got a smile?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x006",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Best compliment someone gave your smile or vibe?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x007",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Slow burn or instant sparks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x008",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Flirt over text or flirt in person?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x009",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Go-to date night song?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x010",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Cute habit that instantly wins you over?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x011",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Worst awkward first-date mishap?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x012",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Height, voice, smile, or humor—pick number one?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x013",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rainy movie couch or rooftop city walk?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x014",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Favorite romantic movie cliché?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x015",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Most noticeable outfit color on a date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x016",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever made the very first move?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x017",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sweet morning text or spontaneous midnight call?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x018",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "One thing you always notice first in someone?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x019",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Funniest reason you turned down a second date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x020",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "If a crush texted “free tonight?” right now, your instant reaction?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x021",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on flirting — date one?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x022",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on flirting — crowded parties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x023",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on flirting — coffee mornings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x024",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on flirting — midnight calls?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x025",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on flirting — elevator rides?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x026",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on flirting — rainy walks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x027",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on flirting — friend hangouts?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x028",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on flirting — car drives?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x029",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on first impressions — crowded parties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x030",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on first impressions — coffee mornings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x031",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on first impressions — midnight calls?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x032",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on first impressions — elevator rides?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x033",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on first impressions — rainy walks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x034",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on first impressions — friend hangouts?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x035",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on first impressions — car drives?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x036",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on first impressions — date one?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x037",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on texting back fast — coffee mornings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x038",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on texting back fast — midnight calls?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x039",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on texting back fast — elevator rides?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x040",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on texting back fast — rainy walks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x041",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on texting back fast — friend hangouts?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x042",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on texting back fast — car drives?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x043",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on texting back fast — date one?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x044",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on texting back fast — crowded parties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x045",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on playful teasing — midnight calls?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x046",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on playful teasing — elevator rides?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x047",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on playful teasing — rainy walks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x048",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on playful teasing — friend hangouts?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x049",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on playful teasing — car drives?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x050",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on playful teasing — date one?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x051",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on playful teasing — crowded parties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x052",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on playful teasing — coffee mornings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x053",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on unexpected compliments — elevator rides?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x054",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on unexpected compliments — rainy walks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x055",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on unexpected compliments — friend hangouts?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x056",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on unexpected compliments — car drives?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x057",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on unexpected compliments — date one?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x058",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on unexpected compliments — crowded parties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x059",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on unexpected compliments — coffee mornings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x060",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on unexpected compliments — midnight calls?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x061",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on eye contact — rainy walks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x062",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on eye contact — friend hangouts?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x063",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on eye contact — car drives?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x064",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on eye contact — date one?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x065",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on eye contact — crowded parties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x066",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on eye contact — coffee mornings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x067",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on eye contact — midnight calls?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x068",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on eye contact — elevator rides?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x069",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on shared hoodies — friend hangouts?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x070",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on shared hoodies — car drives?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x071",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on shared hoodies — date one?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x072",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on shared hoodies — crowded parties?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x073",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on shared hoodies — coffee mornings?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x074",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on shared hoodies — midnight calls?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x075",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on shared hoodies — elevator rides?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x076",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on shared hoodies — rainy walks?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x077",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on date playlists — car drives?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x078",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on date playlists — date one?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x079",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on date playlists — crowded parties?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x080",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on date playlists — coffee mornings?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x081",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on date playlists — midnight calls?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x082",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on date playlists — elevator rides?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x083",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on date playlists — rainy walks?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x084",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on date playlists — friend hangouts?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x085",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on holding hands — date one?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x086",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on holding hands — crowded parties?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x087",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on holding hands — coffee mornings?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x088",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on holding hands — midnight calls?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x089",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on holding hands — elevator rides?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x090",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on holding hands — rainy walks?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x091",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on holding hands — friend hangouts?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x092",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on holding hands — car drives?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x093",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on cheesy romance — crowded parties?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x094",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on cheesy romance — coffee mornings?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x095",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on cheesy romance — midnight calls?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x096",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on cheesy romance — elevator rides?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x097",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on cheesy romance — rainy walks?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x098",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on cheesy romance — friend hangouts?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x099",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on cheesy romance — car drives?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-easy-nonveg-prompt-x100",
+    "game": "hot-seat",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest rapid pick on cheesy romance — date one?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x001",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Worst impulse purchase you actually kept?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x002",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pettiest thing that silently irritates you?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x003",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Hardest honest apology you ever gave?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x004",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Biggest white lie you told this month?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x005",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which friend here knows your weirdest side?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x006",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Goal you gave up on and felt relieved afterward?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x007",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Moment you talked out of trouble smoothly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x008",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Skill everyone thinks you’re great at that you fake?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x009",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Strangest compliment a stranger ever gave you?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x010",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Habit you definitely inherited from your parents?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x011",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Time you cried laughing uncontrollably?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x012",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "One rule you bend when nobody checks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x013",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Text in your drafts you are glad stayed unsent?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x014",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Worst travel disaster you survived smiling?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x015",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Secret talent nobody here has seen yet?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x016",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Favorite memory from the past twelve months?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x017",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Thing people totally misread about your first impression?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x018",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Most spontaneous decision you made on a whim?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x019",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Dream job if money vanished completely?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x020",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Best piece of advice you keep ignoring yourself?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x021",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle splitting bills while traveling with friends?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x022",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle splitting bills while busy Mondays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x023",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle splitting bills while family dinners?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x024",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle splitting bills while last-minute plans?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x025",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle splitting bills while game night?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x026",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle splitting bills while deadlines?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x027",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle splitting bills while cleaning day?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x028",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle splitting bills while long flights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x029",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle skipping alarms while busy Mondays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x030",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle skipping alarms while family dinners?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x031",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle skipping alarms while last-minute plans?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x032",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle skipping alarms while game night?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x033",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle skipping alarms while deadlines?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x034",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle skipping alarms while cleaning day?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x035",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle skipping alarms while long flights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x036",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle skipping alarms while traveling with friends?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x037",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle white lies while family dinners?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x038",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle white lies while last-minute plans?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x039",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle white lies while game night?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x040",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle white lies while deadlines?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x041",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle white lies while cleaning day?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x042",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle white lies while long flights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x043",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle white lies while traveling with friends?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x044",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle white lies while busy Mondays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x045",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle group drama while last-minute plans?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x046",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle group drama while game night?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x047",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle group drama while deadlines?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x048",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle group drama while cleaning day?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x049",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle group drama while long flights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x050",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle group drama while traveling with friends?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x051",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle group drama while busy Mondays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x052",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle group drama while family dinners?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x053",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle late arrivals while game night?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x054",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle late arrivals while deadlines?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x055",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle late arrivals while cleaning day?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x056",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle late arrivals while long flights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x057",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle late arrivals while traveling with friends?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x058",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle late arrivals while busy Mondays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x059",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle late arrivals while family dinners?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x060",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle late arrivals while last-minute plans?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x061",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle impulse buys while deadlines?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x062",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle impulse buys while cleaning day?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x063",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle impulse buys while long flights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x064",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle impulse buys while traveling with friends?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x065",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle impulse buys while busy Mondays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x066",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle impulse buys while family dinners?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x067",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle impulse buys while last-minute plans?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x068",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle impulse buys while game night?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x069",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle lost keys while cleaning day?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x070",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle lost keys while long flights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x071",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle lost keys while traveling with friends?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x072",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle lost keys while busy Mondays?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x073",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle lost keys while family dinners?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x074",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle lost keys while last-minute plans?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x075",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle lost keys while game night?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x076",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle lost keys while deadlines?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x077",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle weird hobbies while long flights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x078",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle weird hobbies while traveling with friends?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x079",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle weird hobbies while busy Mondays?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x080",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle weird hobbies while family dinners?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x081",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle weird hobbies while last-minute plans?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x082",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle weird hobbies while game night?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x083",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle weird hobbies while deadlines?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x084",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle weird hobbies while cleaning day?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x085",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle secret snacks while traveling with friends?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x086",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle secret snacks while busy Mondays?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x087",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle secret snacks while family dinners?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x088",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle secret snacks while last-minute plans?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x089",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle secret snacks while game night?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x090",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle secret snacks while deadlines?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x091",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle secret snacks while cleaning day?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x092",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle secret snacks while long flights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x093",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle bad directions while busy Mondays?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x094",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle bad directions while family dinners?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x095",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle bad directions while last-minute plans?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x096",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle bad directions while game night?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x097",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle bad directions while deadlines?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x098",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle bad directions while cleaning day?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x099",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle bad directions while long flights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-veg-prompt-x100",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be honest—when did you last handle bad directions while traveling with friends?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x001",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Smoothest move someone ever pulled on you?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x002",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hardest romantic dealbreaker learned the hard way?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x003",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Fastest you ever fell for someone?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x004",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Biggest mixed signal you accidentally sent?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x005",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Ever caught feelings for “just a friend”?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x006",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Best kiss setting—rain, rooftop, or quiet room?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x007",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Worst dating red flag you ignored way too long?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x008",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever gone back to an ex?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x009",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Most dramatic romantic gesture you’ve done or received?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x010",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Longest you stalked a crush’s playlist or stories?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x011",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What kills attraction faster than anything else?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x012",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Ever faked liking something solely to impress a date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x013",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever been caught sneaking out or in?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x014",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Favorite type of compliment to receive?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x015",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Most unforgettable unintentional first-date memory?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x016",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever ended things over text and regretted it?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x017",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "One trait in a partner you refuse to compromise on?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x018",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Biggest dating green flag people rarely talk about?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x019",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Ever had a crush on two people at once?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x020",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Who in your life gives brutally honest dating reality checks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x021",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to mixed signals during a boring party?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x022",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to mixed signals during hangout three?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x023",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to mixed signals during 2 a.m. texting?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x024",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to mixed signals during mutual friend groups?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x025",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to mixed signals during weekend trips?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x026",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to mixed signals during first kisses?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x027",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to mixed signals during rainy nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x028",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to mixed signals during awkward silences?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x029",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to exes texting back during hangout three?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x030",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to exes texting back during 2 a.m. texting?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x031",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to exes texting back during mutual friend groups?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x032",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to exes texting back during weekend trips?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x033",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to exes texting back during first kisses?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x034",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to exes texting back during rainy nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x035",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to exes texting back during awkward silences?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x036",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to exes texting back during a boring party?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x037",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to bold first moves during 2 a.m. texting?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x038",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to bold first moves during mutual friend groups?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x039",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to bold first moves during weekend trips?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x040",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to bold first moves during first kisses?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x041",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to bold first moves during rainy nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x042",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to bold first moves during awkward silences?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x043",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to bold first moves during a boring party?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x044",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to bold first moves during hangout three?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x045",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to late-night DMs during mutual friend groups?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x046",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to late-night DMs during weekend trips?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x047",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to late-night DMs during first kisses?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x048",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to late-night DMs during rainy nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x049",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to late-night DMs during awkward silences?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x050",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to late-night DMs during a boring party?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x051",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to late-night DMs during hangout three?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x052",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to late-night DMs during 2 a.m. texting?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x053",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to unexpected sparks during weekend trips?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x054",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to unexpected sparks during first kisses?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x055",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to unexpected sparks during rainy nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x056",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to unexpected sparks during awkward silences?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x057",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to unexpected sparks during a boring party?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x058",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to unexpected sparks during hangout three?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x059",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to unexpected sparks during 2 a.m. texting?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x060",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to unexpected sparks during mutual friend groups?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x061",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to date dealbreakers during first kisses?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x062",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to date dealbreakers during rainy nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x063",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to date dealbreakers during awkward silences?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x064",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to date dealbreakers during a boring party?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x065",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to date dealbreakers during hangout three?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x066",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to date dealbreakers during 2 a.m. texting?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x067",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to date dealbreakers during mutual friend groups?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x068",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to date dealbreakers during weekend trips?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x069",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to slow-burn crushes during rainy nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x070",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to slow-burn crushes during awkward silences?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x071",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to slow-burn crushes during a boring party?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x072",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to slow-burn crushes during hangout three?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x073",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to slow-burn crushes during 2 a.m. texting?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x074",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to slow-burn crushes during mutual friend groups?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x075",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to slow-burn crushes during weekend trips?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x076",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to slow-burn crushes during first kisses?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x077",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to jealousy twinges during awkward silences?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x078",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to jealousy twinges during a boring party?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x079",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to jealousy twinges during hangout three?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x080",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to jealousy twinges during 2 a.m. texting?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x081",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to jealousy twinges during mutual friend groups?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x082",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to jealousy twinges during weekend trips?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x083",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to jealousy twinges during first kisses?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x084",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to jealousy twinges during rainy nights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x085",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to sneaky glances during a boring party?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x086",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to sneaky glances during hangout three?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x087",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to sneaky glances during 2 a.m. texting?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x088",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to sneaky glances during mutual friend groups?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x089",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to sneaky glances during weekend trips?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x090",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to sneaky glances during first kisses?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x091",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to sneaky glances during rainy nights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x092",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to sneaky glances during awkward silences?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x093",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to rebound dates during hangout three?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x094",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to rebound dates during 2 a.m. texting?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x095",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to rebound dates during mutual friend groups?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x096",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to rebound dates during weekend trips?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x097",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to rebound dates during first kisses?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x098",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to rebound dates during rainy nights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x099",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to rebound dates during awkward silences?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-medium-nonveg-prompt-x100",
+    "game": "hot-seat",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess fast: how do you react to rebound dates during a boring party?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x001",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Biggest fear you rarely say aloud?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x002",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Hardest lesson trust ever taught you?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x003",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sacrifice someone made for you noticed years later?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x004",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Thing you forgave without ever getting an apology?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x005",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Part of yourself hardest to accept?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x006",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Belief held five years ago completely flipped now?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x007",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Conversation you’ve avoided out of conflict fear?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x008",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Moment you chose peace over proving you were right?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x009",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Dream you still want to chase in five years?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x010",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Version of past you that deserves a huge hug?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x011",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "When did you feel most truly understood here?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x012",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Habit protecting you short-term yet costing long-term?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x013",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Risk that terrified you yet changed everything positively?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x014",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Kindness from a stranger you never forgot?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x015",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Expectation from family feeling heaviest right now?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x016",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "One promise to yourself non-negotiable this year?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x017",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Biggest mistake that accidentally redirected you well?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x018",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Moment pride cost you something precious?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x019",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Value you refuse to trade for convenience?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x020",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What keeps you anchored during chaotic storms?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x021",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about forgiving quietly vs comfort?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x022",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about forgiving quietly vs ambition?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x023",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about forgiving quietly vs conflict?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x024",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about forgiving quietly vs family duty?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x025",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about forgiving quietly vs burnout?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x026",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about forgiving quietly vs change?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x027",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about forgiving quietly vs alone time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x028",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about forgiving quietly vs success?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x029",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about setting firm boundaries vs ambition?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x030",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about setting firm boundaries vs conflict?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x031",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about setting firm boundaries vs family duty?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x032",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about setting firm boundaries vs burnout?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x033",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about setting firm boundaries vs change?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x034",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about setting firm boundaries vs alone time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x035",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about setting firm boundaries vs success?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x036",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about setting firm boundaries vs comfort?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x037",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about starting over vs conflict?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x038",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about starting over vs family duty?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x039",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about starting over vs burnout?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x040",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about starting over vs change?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x041",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about starting over vs alone time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x042",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about starting over vs success?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x043",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about starting over vs comfort?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x044",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about starting over vs ambition?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x045",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about fear of failure vs family duty?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x046",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about fear of failure vs burnout?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x047",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about fear of failure vs change?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x048",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about fear of failure vs alone time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x049",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about fear of failure vs success?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x050",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about fear of failure vs comfort?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x051",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about fear of failure vs ambition?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x052",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about fear of failure vs conflict?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x053",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about outgrowing peers vs burnout?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x054",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about outgrowing peers vs change?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x055",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about outgrowing peers vs alone time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x056",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about outgrowing peers vs success?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x057",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about outgrowing peers vs comfort?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x058",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about outgrowing peers vs ambition?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x059",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about outgrowing peers vs conflict?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x060",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about outgrowing peers vs family duty?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x061",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about pride vs change?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x062",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about pride vs alone time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x063",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about pride vs success?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x064",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about pride vs comfort?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x065",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about pride vs ambition?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x066",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about pride vs conflict?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x067",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about pride vs family duty?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x068",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about pride vs burnout?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x069",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about self-doubt vs alone time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x070",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about self-doubt vs success?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x071",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about self-doubt vs comfort?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x072",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about self-doubt vs ambition?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x073",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about self-doubt vs conflict?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x074",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about self-doubt vs family duty?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x075",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about self-doubt vs burnout?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x076",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about self-doubt vs change?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x077",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about asking for help vs success?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x078",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about asking for help vs comfort?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x079",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about asking for help vs ambition?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x080",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about asking for help vs conflict?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x081",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about asking for help vs family duty?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x082",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about asking for help vs burnout?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x083",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about asking for help vs change?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x084",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about asking for help vs alone time?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x085",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about honest grief vs comfort?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x086",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about honest grief vs ambition?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x087",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about honest grief vs conflict?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x088",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about honest grief vs family duty?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x089",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about honest grief vs burnout?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x090",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about honest grief vs change?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x091",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about honest grief vs alone time?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x092",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about honest grief vs success?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x093",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about quiet loyalty vs ambition?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x094",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about quiet loyalty vs conflict?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x095",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about quiet loyalty vs family duty?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x096",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about quiet loyalty vs burnout?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x097",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about quiet loyalty vs change?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x098",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about quiet loyalty vs alone time?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x099",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about quiet loyalty vs success?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-veg-prompt-x100",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "In 15 seconds: what taught you most about quiet loyalty vs comfort?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x001",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Intimate emotional need once too shy to ask for?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x002",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sharpest heartbreak lesson you carry?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x003",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Romantic pattern you finally see clearly now?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x004",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hardest goodbye said to someone you still cared for?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x005",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Ever realized you hurt someone’s heart without noticing?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x006",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Romantic memory every new spark gets compared against?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x007",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Difference between anxiety and real butterflies for you?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x008",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Boundary in love protecting your peace best right now?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x009",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Boldest romantic leap you ever risked?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x010",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Moment you realized you deserved infinitely better?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x011",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What turns physical spark into deep unforgettable intimacy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x012",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Ever pretended casual when actually completely invested?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x013",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Lesson about love you’d hand your younger self?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x014",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What makes you feel truly safe to be completely unguarded?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x015",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Truth about dating you learned only through pain?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x016",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Kind of partner bringing out your softest fearless side?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x017",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Biggest sacrifice you’d happily make for the right match?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x018",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "When do you know for certain you’ve moved on cleanly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x019",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "One romantic wish you still quietly guard?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x020",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What does lifelong loyalty mean in plain actions?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x021",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did heartbreak change your view of new romance?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x022",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did heartbreak change your view of long-term bonds?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x023",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did heartbreak change your view of deep intimacy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x024",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did heartbreak change your view of hard goodbyes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x025",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did heartbreak change your view of mutual respect?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x026",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did heartbreak change your view of fear of loss?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x027",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did heartbreak change your view of passion?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x028",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did heartbreak change your view of self-worth?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x029",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did vulnerability change your view of long-term bonds?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x030",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did vulnerability change your view of deep intimacy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x031",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did vulnerability change your view of hard goodbyes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x032",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did vulnerability change your view of mutual respect?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x033",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did vulnerability change your view of fear of loss?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x034",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did vulnerability change your view of passion?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x035",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did vulnerability change your view of self-worth?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x036",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did vulnerability change your view of new romance?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x037",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did unspoken needs change your view of deep intimacy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x038",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did unspoken needs change your view of hard goodbyes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x039",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did unspoken needs change your view of mutual respect?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x040",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did unspoken needs change your view of fear of loss?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x041",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did unspoken needs change your view of passion?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x042",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did unspoken needs change your view of self-worth?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x043",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did unspoken needs change your view of new romance?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x044",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did unspoken needs change your view of long-term bonds?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x045",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did trust rebuilding change your view of hard goodbyes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x046",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did trust rebuilding change your view of mutual respect?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x047",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did trust rebuilding change your view of fear of loss?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x048",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did trust rebuilding change your view of passion?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x049",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did trust rebuilding change your view of self-worth?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x050",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did trust rebuilding change your view of new romance?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x051",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did trust rebuilding change your view of long-term bonds?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x052",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did trust rebuilding change your view of deep intimacy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x053",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did timing conflicts change your view of mutual respect?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x054",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did timing conflicts change your view of fear of loss?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x055",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did timing conflicts change your view of passion?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x056",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did timing conflicts change your view of self-worth?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x057",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did timing conflicts change your view of new romance?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x058",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did timing conflicts change your view of long-term bonds?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x059",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did timing conflicts change your view of deep intimacy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x060",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did timing conflicts change your view of hard goodbyes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x061",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did emotional safety change your view of fear of loss?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x062",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did emotional safety change your view of passion?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x063",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did emotional safety change your view of self-worth?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x064",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did emotional safety change your view of new romance?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x065",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did emotional safety change your view of long-term bonds?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x066",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did emotional safety change your view of deep intimacy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x067",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did emotional safety change your view of hard goodbyes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x068",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did emotional safety change your view of mutual respect?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x069",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did past baggage change your view of passion?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x070",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did past baggage change your view of self-worth?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x071",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did past baggage change your view of new romance?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x072",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did past baggage change your view of long-term bonds?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x073",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did past baggage change your view of deep intimacy?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x074",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did past baggage change your view of hard goodbyes?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x075",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did past baggage change your view of mutual respect?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x076",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did past baggage change your view of fear of loss?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x077",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did walking away cleanly change your view of self-worth?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x078",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did walking away cleanly change your view of new romance?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x079",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did walking away cleanly change your view of long-term bonds?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x080",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did walking away cleanly change your view of deep intimacy?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x081",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did walking away cleanly change your view of hard goodbyes?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x082",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did walking away cleanly change your view of mutual respect?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x083",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did walking away cleanly change your view of fear of loss?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x084",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did walking away cleanly change your view of passion?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x085",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did fierce honesty change your view of new romance?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x086",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did fierce honesty change your view of long-term bonds?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x087",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did fierce honesty change your view of deep intimacy?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x088",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did fierce honesty change your view of hard goodbyes?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x089",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did fierce honesty change your view of mutual respect?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x090",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did fierce honesty change your view of fear of loss?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x091",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did fierce honesty change your view of passion?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x092",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did fierce honesty change your view of self-worth?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x093",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did loneliness change your view of long-term bonds?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x094",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did loneliness change your view of deep intimacy?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x095",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did loneliness change your view of hard goodbyes?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x096",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did loneliness change your view of mutual respect?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x097",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did loneliness change your view of fear of loss?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x098",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did loneliness change your view of passion?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x099",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did loneliness change your view of self-worth?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-hard-nonveg-prompt-x100",
+    "game": "hot-seat",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rapid honesty: how did loneliness change your view of new romance?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x001",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Boldest playful risk taken on a date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x002",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wildest clothed dare you’d accept tonight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x003",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Best unexpected kiss location you’ve experienced?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x004",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Cheekiest compliment that left you completely speechless?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x005",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Voice, gaze, or touch—what melts focus fastest?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x006",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Most impulsive late-night detour ever taken?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x007",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have you ever sneaked off mid-party for twenty minutes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x008",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spiciest harmless secret story nobody here knows?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x009",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Instant magnetic pull or slow deliberate tension?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x010",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Most dramatic “movie-scene” kiss memory?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x011",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What innocent daily action becomes dangerously hot from the right person?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x012",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Ever broken a strict “no friends/coworkers” rule?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x013",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playful nickname from a partner that worked every time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x014",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wildest spot you’ve shared a sneaky kiss?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x015",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Best midnight “come over” memory in five words?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x016",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Ever stayed up till sunrise doing anything except sleeping?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x017",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What kind of whisper sends instant shivers?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x018",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Boldest harmless fantasy you’d actually try with the right partner?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x019",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Favorite song when lights dim to zero?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x020",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "In one sentence: your most unforgettable “no regrets” night?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x021",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: slow neck kisses or closed doors after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x022",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: slow neck kisses or dark rooms after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x023",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: slow neck kisses or quiet parties after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x024",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: slow neck kisses or after-hours drives after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x025",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: slow neck kisses or truth games after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x026",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: slow neck kisses or weekend trips after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x027",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: slow neck kisses or slow dances after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x028",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: slow neck kisses or stormy nights after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x029",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: whispered dares or dark rooms after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x030",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: whispered dares or quiet parties after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x031",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: whispered dares or after-hours drives after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x032",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: whispered dares or truth games after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x033",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: whispered dares or weekend trips after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x034",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: whispered dares or slow dances after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x035",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: whispered dares or stormy nights after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x036",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: whispered dares or closed doors after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x037",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: midnight swims or quiet parties after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x038",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: midnight swims or after-hours drives after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x039",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: midnight swims or truth games after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x040",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: midnight swims or weekend trips after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x041",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: midnight swims or slow dances after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x042",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: midnight swims or stormy nights after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x043",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: midnight swims or closed doors after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x044",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: midnight swims or dark rooms after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x045",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: candlelight tension or after-hours drives after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x046",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: candlelight tension or truth games after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x047",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: candlelight tension or weekend trips after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x048",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: candlelight tension or slow dances after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x049",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: candlelight tension or stormy nights after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x050",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: candlelight tension or closed doors after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x051",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: candlelight tension or dark rooms after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x052",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: candlelight tension or quiet parties after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x053",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: unexpected pulls or truth games after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x054",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: unexpected pulls or weekend trips after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x055",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: unexpected pulls or slow dances after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x056",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: unexpected pulls or stormy nights after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x057",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: unexpected pulls or closed doors after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x058",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: unexpected pulls or dark rooms after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x059",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: unexpected pulls or quiet parties after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x060",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: unexpected pulls or after-hours drives after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x061",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: bold eye contact or weekend trips after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x062",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: bold eye contact or slow dances after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x063",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: bold eye contact or stormy nights after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x064",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: bold eye contact or closed doors after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x065",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: bold eye contact or dark rooms after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x066",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: bold eye contact or quiet parties after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x067",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: bold eye contact or after-hours drives after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x068",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: bold eye contact or truth games after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x069",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: hotel escapes or slow dances after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x070",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: hotel escapes or stormy nights after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x071",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: hotel escapes or closed doors after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x072",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: hotel escapes or dark rooms after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x073",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: hotel escapes or quiet parties after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x074",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: hotel escapes or after-hours drives after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x075",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: hotel escapes or truth games after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x076",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: hotel escapes or weekend trips after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x077",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: 5 a.m. mornings or stormy nights after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x078",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: 5 a.m. mornings or closed doors after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x079",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: 5 a.m. mornings or dark rooms after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x080",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: 5 a.m. mornings or quiet parties after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x081",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: 5 a.m. mornings or after-hours drives after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x082",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: 5 a.m. mornings or truth games after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x083",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: 5 a.m. mornings or weekend trips after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x084",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: 5 a.m. mornings or slow dances after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x085",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: secret notes or closed doors after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x086",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: secret notes or dark rooms after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x087",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: secret notes or quiet parties after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x088",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: secret notes or after-hours drives after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x089",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: secret notes or truth games after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x090",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: secret notes or weekend trips after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x091",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: secret notes or slow dances after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x092",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: secret notes or stormy nights after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x093",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: rain kisses or dark rooms after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x094",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: rain kisses or quiet parties after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x095",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: rain kisses or after-hours drives after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x096",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: rain kisses or truth games after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x097",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: rain kisses or weekend trips after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x098",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: rain kisses or slow dances after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x099",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: rain kisses or stormy nights after midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "hot-seat-wild-nonveg-prompt-x100",
+    "game": "hot-seat",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "No dodging: rain kisses or closed doors after midnight?",
+    "is_reserve": 1
+  }
+]

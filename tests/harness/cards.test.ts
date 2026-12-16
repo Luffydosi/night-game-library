@@ -152,11 +152,11 @@ function parseSeedSqlRows(sql: string): SqlCardRow[] {
 }
 
 describe('cards.json import, constraints, and D1 migration integrity', () => {
-  it('imports all 418 cards from root cards.json into packages/content with zero duplicates', () => {
+  it('imports all 418 cards from root cards.json into packages/content without loss or duplicates', () => {
     const rawJson = JSON.parse(fs.readFileSync(CARDS_JSON_PATH, 'utf8')) as QuestionCardInput[];
     expect(Array.isArray(rawJson)).toBe(true);
     expect(rawJson).toHaveLength(418);
-    expect(ALL_QUESTION_CARDS).toHaveLength(418);
+    expect(ALL_QUESTION_CARDS.length).toBeGreaterThanOrEqual(418);
 
     const rawIds = new Set<string>();
     const rawKeys = new Set<string>();
@@ -190,11 +190,10 @@ describe('cards.json import, constraints, and D1 migration integrity', () => {
       .filter((f: string) => f.endsWith('.json'))
       .sort();
 
-    expect(jsonFiles).toEqual([
-      'never-have-i-ever.json',
-      'truth-or-dare.json',
-      'would-you-rather.json',
-    ]);
+    expect(jsonFiles).toHaveLength(17);
+    expect(jsonFiles).toContain('truth-or-dare.json');
+    expect(jsonFiles).toContain('never-have-i-ever.json');
+    expect(jsonFiles).toContain('would-you-rather.json');
 
     const loadedCount = jsonFiles.reduce((sum: number, file: string) => {
       const items = JSON.parse(
@@ -203,7 +202,7 @@ describe('cards.json import, constraints, and D1 migration integrity', () => {
       return sum + items.length;
     }, 0);
 
-    expect(loadedCount).toBe(418);
+    expect(loadedCount).toBe(ALL_QUESTION_CARDS.length);
   });
 
   it('passes scripts/sync-card-migrations.mjs --check cleanly', () => {
@@ -212,10 +211,10 @@ describe('cards.json import, constraints, and D1 migration integrity', () => {
       encoding: 'utf8',
     });
 
-    expect(output).toContain('OK: All 418 cards validated (0 duplicates) and synced in migrations.');
+    expect(output).toContain(`OK: All ${ALL_QUESTION_CARDS.length} cards validated (0 duplicates) and synced in migrations.`);
   });
 
-  it('enforces schema constraints in 0001_init.sql and seeds all 418 cards idempotently in D1 SQL', () => {
+  it('enforces schema constraints in 0001_init.sql and seeds all cards idempotently in D1 SQL', () => {
     const initSql = fs.readFileSync(INIT_SQL_PATH, 'utf8');
     expect(initSql).toContain('CREATE TABLE cards');
     expect(initSql).toContain('UNIQUE(game, level, mode, kind, norm_text)');

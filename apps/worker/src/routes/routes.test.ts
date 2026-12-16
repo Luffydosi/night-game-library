@@ -62,10 +62,19 @@ describe('D1 REST routes: cards, custom-games, capsules, memory-album, leaderboa
     await clearDynamicTables();
   });
 
-  it('manages question cards with seeded 418 bank, norm_text dedup, wild=nonveg, and <30 warnings', async () => {
+  it('manages question cards with expanded bank, norm_text dedup, wild=nonveg, and <30 warnings', async () => {
     const { c1 } = await setupTwoUsers();
 
-    // Seeded 418 cards should be queryable via /api/cards/status
+    // Insert 8-card test-custom-pack to verify <30 lowCardWarning threshold in /api/cards/status
+    for (let i = 1; i <= 8; i++) {
+      await env.DB.prepare(
+        "INSERT INTO cards (id, game, level, mode, kind, text, norm_text, author_id, is_reserve, created_at) VALUES (?, 'test-custom-pack', 'easy', 'veg', 'prompt', ?, ?, NULL, 0, 1765843200000)"
+      )
+        .bind(`tcp-${i}`, `Custom Prompt #${i}`, `custom prompt #${i}`)
+        .run();
+    }
+
+    // Seeded expanded cards + test-custom-pack queryable via /api/cards/status
     const statusRes = await SELF.fetch('https://example.com/api/cards/status', {
       headers: { Cookie: c1 },
     });
@@ -75,10 +84,16 @@ describe('D1 REST routes: cards, custom-games, capsules, memory-album, leaderboa
       lowCardWarnings: Array<{ game: string; level: string; mode: string; remaining: number }>;
     };
     expect(statusBody.buckets.length).toBeGreaterThan(0);
-    // never-have-i-ever easy veg has 8 seeded cards -> < 30 lowCardWarning
+    // Expanded never-have-i-ever easy veg has 100 seeded cards -> no lowCardWarning
+    expect(
+      statusBody.buckets.some(
+        (b) => b.game === 'never-have-i-ever' && b.level === 'easy' && b.mode === 'veg' && b.unseen === 100 && !b.lowWarning
+      )
+    ).toBe(true);
+    // test-custom-pack easy veg has 8 cards -> < 30 lowCardWarning
     expect(
       statusBody.lowCardWarnings.some(
-        (w) => w.game === 'never-have-i-ever' && w.level === 'easy' && w.mode === 'veg' && w.remaining === 8
+        (w) => w.game === 'test-custom-pack' && w.level === 'easy' && w.mode === 'veg' && w.remaining === 8
       )
     ).toBe(true);
 

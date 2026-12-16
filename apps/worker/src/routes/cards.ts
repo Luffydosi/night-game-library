@@ -4,7 +4,7 @@ import {
   type CardKind,
   type CardLevel,
   type CardMode,
-} from '@ngl/content';
+} from '@ngl/content/utils';
 import { LOW_CARD_WARNING_THRESHOLD, type CardDto } from '@ngl/engines';
 import type { AuthenticatedSession } from '../auth/session';
 import type { Env } from '../env';

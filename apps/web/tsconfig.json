@@ -9,8 +9,10 @@
       "@ngl/engines/*": ["../../packages/engines/src/*"],
       "@ngl/games": ["../../packages/games/src/index.ts"],
       "@ngl/games/registry": ["../../packages/games/src/registry.ts"],
+      "@ngl/games/views": ["../../packages/games/src/views.ts"],
       "@ngl/games/*": ["../../packages/games/src/*"],
       "@ngl/content": ["../../packages/content/src/index.ts"],
+      "@ngl/content/utils": ["../../packages/content/src/utils.ts"],
       "@ngl/content/*": ["../../packages/content/src/*"]
     }
   },

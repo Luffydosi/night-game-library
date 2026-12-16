@@ -5,7 +5,8 @@
     "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Lose your phone or your wallet?"
+    "text": "Lose your phone or your wallet?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-easy-veg-prompt-02",
@@ -13,7 +14,8 @@
     "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Always be early or always be late?"
+    "text": "Always be early or always be late?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-easy-veg-prompt-03",
@@ -21,7 +23,8 @@
     "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Only sweet food or only spicy food?"
+    "text": "Only sweet food or only spicy food?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-easy-veg-prompt-04",
@@ -29,7 +32,8 @@
     "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Fly slowly or run very fast?"
+    "text": "Fly slowly or run very fast?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-easy-veg-prompt-05",
@@ -37,7 +41,8 @@
     "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "No music or no videos for a year?"
+    "text": "No music or no videos for a year?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-easy-veg-prompt-06",
@@ -45,7 +50,8 @@
     "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Talk to animals or speak every language?"
+    "text": "Talk to animals or speak every language?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-easy-veg-prompt-07",
@@ -53,7 +59,8 @@
     "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Live by the sea or in the hills?"
+    "text": "Live by the sea or in the hills?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-easy-veg-prompt-08",
@@ -61,135 +68,836 @@
     "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Free travel or free food for life?"
+    "text": "Free travel or free food for life?",
+    "is_reserve": 0
   },
   {
-    "id": "would-you-rather-medium-veg-prompt-01",
+    "id": "would-you-rather-easy-veg-prompt-x001",
     "game": "would-you-rather",
-    "level": "medium",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Know how you die or when?"
+    "text": "Have unlimited free coffee or unlimited free desserts for life?",
+    "is_reserve": 0
   },
   {
-    "id": "would-you-rather-medium-veg-prompt-02",
+    "id": "would-you-rather-easy-veg-prompt-x002",
     "game": "would-you-rather",
-    "level": "medium",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Be respected or be liked?"
+    "text": "Always hit green traffic lights or always get the best parking spot?",
+    "is_reserve": 0
   },
   {
-    "id": "would-you-rather-medium-veg-prompt-03",
+    "id": "would-you-rather-easy-veg-prompt-x003",
     "game": "would-you-rather",
-    "level": "medium",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Read minds or be impossible to read?"
+    "text": "Speak fluently to dogs or speak fluently to cats?",
+    "is_reserve": 0
   },
   {
-    "id": "would-you-rather-medium-veg-prompt-04",
+    "id": "would-you-rather-easy-veg-prompt-x004",
     "game": "would-you-rather",
-    "level": "medium",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Restart at 15 or jump to 40?"
+    "text": "Live without music for a year or live without movies for a year?",
+    "is_reserve": 0
   },
   {
-    "id": "would-you-rather-medium-veg-prompt-05",
+    "id": "would-you-rather-easy-veg-prompt-x005",
     "game": "would-you-rather",
-    "level": "medium",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Great job far away or average job near friends?"
+    "text": "Have a rewind button for clumsy moments or a pause button for naps?",
+    "is_reserve": 0
   },
   {
-    "id": "would-you-rather-medium-veg-prompt-06",
+    "id": "would-you-rather-easy-veg-prompt-x006",
     "game": "would-you-rather",
-    "level": "medium",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Forget names or forget faces?"
+    "text": "Wake up refreshed after 4 hours or sleep 10 hours with vivid fun dreams?",
+    "is_reserve": 0
   },
   {
-    "id": "would-you-rather-medium-veg-prompt-07",
+    "id": "would-you-rather-easy-veg-prompt-x007",
     "game": "would-you-rather",
-    "level": "medium",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Always speak your thoughts or never speak first?"
+    "text": "Be famous for inventing a weird snack or a hilarious dance?",
+    "is_reserve": 0
   },
   {
-    "id": "would-you-rather-medium-veg-prompt-08",
+    "id": "would-you-rather-easy-veg-prompt-x008",
     "game": "would-you-rather",
-    "level": "medium",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Famous for something silly or unknown for something great?"
+    "text": "Only eat crunchy foods or only eat creamy foods forever?",
+    "is_reserve": 0
   },
   {
-    "id": "would-you-rather-hard-veg-prompt-01",
+    "id": "would-you-rather-easy-veg-prompt-x009",
     "game": "would-you-rather",
-    "level": "hard",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Keep one friend for life or have many for a few years?"
+    "text": "Never wait in line again or never lose your keys/phone again?",
+    "is_reserve": 0
   },
   {
-    "id": "would-you-rather-hard-veg-prompt-02",
+    "id": "would-you-rather-easy-veg-prompt-x010",
     "game": "would-you-rather",
-    "level": "hard",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Hear every hard truth or be happily unaware?"
+    "text": "Have instant teleportation only within your city or fly at walking speed?",
+    "is_reserve": 0
   },
   {
-    "id": "would-you-rather-hard-veg-prompt-03",
+    "id": "would-you-rather-easy-veg-prompt-x011",
     "game": "would-you-rather",
-    "level": "hard",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Erase your worst memory or relive your best one?"
+    "text": "Always smell like fresh rain or always smell like warm bakery bread?",
+    "is_reserve": 0
   },
   {
-    "id": "would-you-rather-hard-veg-prompt-04",
+    "id": "would-you-rather-easy-veg-prompt-x012",
     "game": "would-you-rather",
-    "level": "hard",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Be forgiven or be able to forgive?"
+    "text": "Own a tiny cozy cabin in the mountains or a bright apartment by the beach?",
+    "is_reserve": 0
   },
   {
-    "id": "would-you-rather-hard-veg-prompt-05",
+    "id": "would-you-rather-easy-veg-prompt-x013",
     "game": "would-you-rather",
-    "level": "hard",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Succeed alone or fail together?"
+    "text": "Have every photo you take look cinematic or always sing perfectly in tune?",
+    "is_reserve": 0
   },
   {
-    "id": "would-you-rather-hard-veg-prompt-06",
+    "id": "would-you-rather-easy-veg-prompt-x014",
     "game": "would-you-rather",
-    "level": "hard",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Know what friends think of you or never wonder again?"
+    "text": "Only wear cozy hoodies or only wear sharp formal suits everywhere?",
+    "is_reserve": 0
   },
   {
-    "id": "would-you-rather-hard-veg-prompt-07",
+    "id": "would-you-rather-easy-veg-prompt-x015",
     "game": "would-you-rather",
-    "level": "hard",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Change one past choice or see one future one?"
+    "text": "Never stub your toe again or never bite your tongue again?",
+    "is_reserve": 0
   },
   {
-    "id": "would-you-rather-hard-veg-prompt-08",
+    "id": "would-you-rather-easy-veg-prompt-x016",
     "game": "would-you-rather",
-    "level": "hard",
+    "level": "easy",
     "mode": "veg",
     "kind": "prompt",
-    "text": "Be needed or be free?"
+    "text": "Read twice as fast with full memory or type at 200 words per minute?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x017",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always pick the fastest grocery line or always get an empty middle seat on flights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x018",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have a personal chef for breakfast only or dinner only?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x019",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live in perpetual crisp autumn or perpetual breezy spring?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x020",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Know every trivia fact or solve every riddle in three seconds?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x021",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have unlimited battery life on every device or 10 Gbps Wi-Fi anywhere on Earth?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x022",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always win board games by 1 point or lose humorously every single time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x023",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be an unbeatable cook or an unbeatable baker?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x024",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Explore the deepest ocean floor safely or orbit Earth for a weekend?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x025",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never have to fold laundry again or never have to wash dishes again?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x026",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have a hilarious parrot sidekick or a super-loyal golden retriever?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x027",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keep your exact height or grow/shrink 3 inches by choice?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x028",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Only travel by sleeper train or only travel by scenic road trip?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x029",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always have crisp cold pillows or always have warm fluffy towels?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x030",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember every dream clearly or fall asleep in 60 seconds anytime?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x031",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Play any musical instrument instantly or paint breathtaking landscapes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x032",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have free museum entry everywhere or free concert tickets for life?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x033",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be able to talk to plants or predict tomorrow’s weather accurately?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x034",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Eat pizza every Friday or tacos every Tuesday without ever getting tired of it?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x035",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have no ads anywhere in life or skip all software updates forever?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x036",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always nail the perfect comeback in real time or never experience awkward silence?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x037",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live next door to all your best friends or own a private vacation house for the group?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x038",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have an endless closet of clean socks or never spill anything on white shirts?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x039",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be undefeated at Mario Kart or undefeated at Chess?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x040",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always find lost money in old jackets or always find the exact thing you misplaced?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x041",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spend a week off-grid in a treehouse or a week in a bustling neon metropolis?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x042",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have zero mosquitoes near you ever or zero traffic on every road trip?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x043",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Learn five new languages overnight or master three martial arts?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x044",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Eat only savory breakfasts or only sweet breakfasts for a year?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x045",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have your laugh be mildly contagious or your voice sound like velvet radio?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x046",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always guess the movie twist right or always forget spoilers so you can re-enjoy classics?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x047",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have a backyard hammock paradise or a dream home game room?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x048",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be the world’s funniest storyteller or the calmest problem-solver?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x049",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never burn food again or never overwater a plant again?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x050",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always catch sunsets on time or always wake up for clear sunrises?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x051",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Trade homes for a month with someone in Tokyo or someone in Lisbon?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x052",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have unlimited crisp notebooks or unlimited great headphones?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x053",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always score concert barricade spots or first-row movie seats with empty rows nearby?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x054",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be immune to brain freeze or immune to spicy food burn?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x055",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keep your favorite childhood toy forever or bring back one discontinued snack?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x056",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Win a tiny island with great Wi-Fi or a vintage camper van with unlimited fuel?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x057",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have your pet understand ten full sentences or hug you on command?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x058",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Only drink sparkling beverages or only drink still drinks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x059",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have an instant clean-room snap once a day or instant cooked dinner snap once a day?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x060",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always tell a killer joke or always give the best thoughtful gifts?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x061",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Explore a hidden secret room in your house or find a secret beach cove?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x062",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be a master of origami or a master of pottery?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x063",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always have spotless shoes or never get caught in sudden rain without a jacket?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x064",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live in a world where Mondays are 4 hours or Fridays start at noon?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x065",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have free bookstore credits forever or free cinema passes forever?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x066",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never drop food onto your shirt or never drop your phone screen-down?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x067",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Swim effortlessly like a dolphin or climb like a mountain goat?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x068",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always nail the group photo on take one or always pick the winning restaurant?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x069",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have a warm fireplace in winter or a private rooftop pool in summer?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x070",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Only play co-op games for a year or only play competitive party games?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x071",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Know what your friends will get you for your birthday or keep surprises total mystery?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x072",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always get extra fries at the bottom of the bag or always get the crispy edge slice?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x073",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have an extra hour in every morning or an extra hour in every evening?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x074",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Speak in rhymes for a fun hour or communicate only in charades for an hour?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x075",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Visit every national park or visit every historic capital city?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x076",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be the ultimate trivia teammate or the ultimate escape-room teammate?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x077",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never get tangled headphone cords/charging cables or never lose a sock in the wash?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x078",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have a mini personal library or a mini rooftop garden?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x079",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Eat homemade noodles forever or wood-fired pizza forever?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x080",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always wake up on the right side of the bed or always have amazing hair days?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x081",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be slightly luckier than average or slightly smarter than average?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x082",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always hit the perfect throw into the trash bin or always flip pancakes cleanly?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x083",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Take a spontaneous road trip tomorrow or plan a dream trip six months ahead?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x084",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Only watch animated films for a year or only watch documentaries?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x085",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have a secret handshake with everyone you love or a legendary group catchphrase?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x086",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never get hiccups again or never get a paper cut again?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x087",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have an endless supply of fresh mangoes or endless fresh strawberries?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x088",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be able to whistle brilliantly or juggle five balls effortlessly?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x089",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always find quiet seats on busy trains or always find shade on hot days?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x090",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have one extra day between Saturday and Sunday or one extra vacation week every quarter?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x091",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Play one unforgettable concert or write one beloved novel?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-x092",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always pick the ripest avocado or always brew the best cup of tea?",
+    "is_reserve": 1
   },
   {
     "id": "would-you-rather-easy-nonveg-prompt-01",
@@ -197,7 +905,8 @@
     "level": "easy",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "A love letter or a surprise visit?"
+    "text": "A love letter or a surprise visit?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-easy-nonveg-prompt-02",
@@ -205,7 +914,8 @@
     "level": "easy",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "Be chased or do the chasing?"
+    "text": "Be chased or do the chasing?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-easy-nonveg-prompt-03",
@@ -213,7 +923,8 @@
     "level": "easy",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "Great smile or great voice?"
+    "text": "Great smile or great voice?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-easy-nonveg-prompt-04",
@@ -221,7 +932,8 @@
     "level": "easy",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "First date at a cafe or a long drive?"
+    "text": "First date at a cafe or a long drive?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-easy-nonveg-prompt-05",
@@ -229,7 +941,8 @@
     "level": "easy",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "Cute texts or long calls?"
+    "text": "Cute texts or long calls?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-easy-nonveg-prompt-06",
@@ -237,7 +950,8 @@
     "level": "easy",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "Blush easily or never be able to flirt?"
+    "text": "Blush easily or never be able to flirt?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-easy-nonveg-prompt-07",
@@ -245,7 +959,8 @@
     "level": "easy",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "Date a chef or a comedian?"
+    "text": "Date a chef or a comedian?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-easy-nonveg-prompt-08",
@@ -253,7 +968,1736 @@
     "level": "easy",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "Love at first sight or slow friendship?"
+    "text": "Love at first sight or slow friendship?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x001",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get a handwritten love letter or a surprise midnight food-and-drive date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x002",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Go on a cozy rainy-day bookstore date or a rooftop stargazing date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x003",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have effortless banter from minute one or intense mysterious eye contact?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x004",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date someone who is wildly funny or someone who is effortlessly smooth?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x005",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hold hands everywhere you walk or steal quick kisses in elevators?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x006",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a slow-burn romance with a best friend or love at first sight on vacation?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x007",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get forehead kisses every morning or warm tight hugs every night?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x008",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Always smell irresistible to your crush or always nail the perfect flirty text?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x009",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Share one umbrella in warm rain or share one blanket by a bonfire?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x010",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Go out dressed up fancy on a Friday or stay in oversized hoodies cooking together?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x011",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Know the exact moment someone fell for you or keep them playfully guessing?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x012",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Receive a spontaneous bouquet or a carefully curated playlist made just for you?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x013",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be the smooth teaser in the relationship or the one who blushes immediately?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x014",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner who writes sweet morning notes or plans surprise weekend getaways?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x015",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Slow dance in the kitchen at midnight or watch sunrise from a car hood?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x016",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date an amazing cook or an amazing dancer?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x017",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have killer first-date chemistry or unshakeable comfort after three years?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x018",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get teased playfully all day or complimented softly all evening?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x019",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Kiss under fireworks or kiss inside a cozy coffee shop corner?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x020",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Know someone’s secret crush on you instantly or discover it through a mutual friend?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x021",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Send risky cute selfies or send breathless late-night voice notes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x022",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Always make the bold first move or always get pursued effortlessly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x023",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have matching inside jokes nobody else gets or matching aesthetic style?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x024",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date someone super expressive or someone quietly protective?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x025",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a three-hour first coffee date or an unplanned six-hour road trip date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x026",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get told “you looked incredible tonight” or “nobody makes me laugh like you”?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x027",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Steal your partner’s oversized hoodie forever or make them wear your scarf?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x028",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wake up to breakfast in bed or fall asleep talking till 3 a.m.?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x029",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date someone who leaves sweet notes in your bag or calls just to hear your voice?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x030",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a romantic spark on a train journey or at a friend’s wedding?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x031",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Always get the best flattering lighting on dates or never run out of clever things to say?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x032",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be unforgettable as someone’s first crush or as their forever favorite person?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x033",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Prefer playful neck/shoulder nudges or fingers interlocking quietly under the table?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x034",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have your partner sing terribly to make you laugh or write a cheesy poem?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x035",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Go on a museum date holding hands or a late-night arcade date competing hard?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x036",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Receive an unexpected “thinking of you” text at noon or “wish you were here” at midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x037",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date someone who loves big PDA hugs or private subtle touches?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x038",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have one unforgettable cinematic first kiss or a hilarious clumsy one you laugh about forever?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x039",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Go stargazing on a quiet hill or walk neon city streets past midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x040",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner who remembers your coffee order day one or remembers every tiny story?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x041",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wear something effortlessly magnetic or smell so good people turn around?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x042",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get a playful wink across a crowded party or a quiet whisper in your ear?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x043",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date a charming chaotic extrovert or a deeply intriguing quiet introvert?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x044",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Take candid polaroids together on trips or keep memories completely off camera?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x045",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have someone look at you like you’re the only person in the room or hype you up to everyone?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x046",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Share dessert off one fork or try street food hopping till midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x047",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Never misread a flirty hint again or always deliver smooth comebacks when teased?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x048",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Fall for someone over shared music taste or over midnight philosophical talks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x049",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have an epic summer fling movie memory or a calm, steady Sunday-morning love?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x050",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be terrible at hiding your blush or have an unreadable poker face while flirting?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x051",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get surprised at the airport with flowers or picked up after a brutal day with your favorite takeout?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x052",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have your partner brush hair out of your face or fix your collar slowly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x053",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date someone who matches your exact energy or balances it out completely?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x054",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spend a snowy weekend trapped in a warm cabin or a tropical weekend on a quiet island?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x055",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hear “stay five more minutes” or “I couldn’t stop thinking about last night”?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x056",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a harmless crush make every Monday exciting or stay blissfully unbothered?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x057",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date someone who sends funny reels all day or calls once every evening for an hour?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x058",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Always pick great date spots or always make even waiting in traffic feel fun together?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x059",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get a sweet kiss on the cheek mid-laugh or a long warm hug from behind while cooking?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x060",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Know right away if there’s a spark or enjoy discovering attraction slowly over months?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x061",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have your partner brag about you softly or roast you affectionately?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x062",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Take a spontaneous sunset ferry ride or a midnight drive with windows down?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x063",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Never have an awkward silence on a first date or handle awkwardness so smoothly it turns cute?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x064",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date someone who remembers small anniversaries or surprises you on completely random Tuesdays?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x065",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Prefer long late-night phone calls or cozy marathon movie nights on one couch?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x066",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Always smell like vanilla & cedarwood or fresh ocean breeze to someone special?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x067",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a secret nickname only your partner uses or share an open pet name?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x068",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Experience a thrilling romantic plot twist or zero drama smooth sailing?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x069",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get complimented on your laugh or complimented on your eyes?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x070",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have someone hold your face gently before kissing you or pull you in by your jacket?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x071",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spend Valentine’s traveling somewhere brand new or eating homemade pasta in pajamas?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x072",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be the calm anchor when your partner panics or the playful spark when they’re stressed?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x073",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Read your crush’s mind for 10 seconds once or guarantee they think you’re fascinating?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x074",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have an incredible slow dance at a wedding or a goofy karaoke duet?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x075",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Prefer sharp witty banter over text or warm expressive voice notes?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x076",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Fall asleep with their head on your chest or fall asleep curled against their shoulder?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x077",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get caught smiling over a message from them or tease them until they smile first?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x078",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner who takes amazing candid photos of you or writes thoughtful birthday cards?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x079",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Meet someone special in a bookstore or on a delayed flight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x080",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Keep your early dating phase completely private or celebrate it loudly with friends?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x081",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Always know the right romantic gesture or always listen better than anyone else?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x082",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Go on a picnic with music and sunset or an escape room date just the two of you?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x083",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have your partner defend you fiercely in public or comfort you quietly in private?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x084",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be irresistibly charming on voice or irresistibly charming in person?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x085",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Receive a single red rose out of nowhere or your favorite comfort snack when sick?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x086",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Never have a bad haircut before a big date or never spill anything on a date outfit?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x087",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get asked out with total confidence or with adorable nervous honesty?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x088",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Fall in love during crisp autumn evenings or warm summer nights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x089",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have someone’s heartbeat speed up when you step close or hear them whisper your name softly?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x090",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Trade playful dares on a Friday night date or tell deep secrets till sunrise?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x091",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have effortless trust from day one or watch trust build stronger every season?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-x092",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be someone’s favorite hello or their hardest goodbye?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-01",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Know how you die or when?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-02",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be respected or be liked?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-03",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Read minds or be impossible to read?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-04",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Restart at 15 or jump to 40?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-05",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Great job far away or average job near friends?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-06",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Forget names or forget faces?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-07",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always speak your thoughts or never speak first?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-08",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Famous for something silly or unknown for something great?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x001",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always have to say what you’re thinking or never speak again in group debates?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x002",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Give up your phone for a month or give up all sweet & salty snacks for a month?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x003",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Know how every movie ends before watching or never see any sequel ever?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x004",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have all your browser searches shown to your friends or shown to your boss?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x005",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be stuck in an elevator for 3 hours with your worst enemy or a crying toddler?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x006",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Lose all photos on your phone or lose every contact number and chat?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x007",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live without air conditioning/heating or live without hot showers for a year?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x008",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always be 20 minutes early everywhere or always be 15 minutes late?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x009",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have a terrible memory for faces or a terrible memory for names?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x010",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Work a dream job for modest pay or a dull job for triple pay?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x011",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never eat restaurant food again or never cook at home again?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x012",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Know what people say when you leave the room or remain blissfully unaware?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x013",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have every text you send read aloud by your phone or wear neon orange daily?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x014",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Go back to age 10 keeping your memories or jump ahead 10 years with $100k?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x015",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Only travel within your own country forever or visit 20 countries once and never return home?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x016",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be able to erase one awkward memory cleanly or double your proudest talent?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x017",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never take a sick day again or never get stuck in traffic again?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x018",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have your alarm sound like your own voice yelling or wake up to cold water mist?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x019",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keep every promise you ever made or undo every lie you ever told?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x020",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live in a huge house far from everyone or a small apartment right above your favorite café?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x021",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Eat slightly cold fries forever or slightly warm soda forever?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x022",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always know when someone is lying or always get away with harmless bluffs?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x023",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be famous on the internet for one silly clip or completely invisible online?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x024",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have zero notifications for a year or zero email spam forever?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x025",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Only watch films from before 2000 or only watch films released this decade?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x026",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Lose your sense of taste for a month or lose your phone for two weeks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x027",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Speak every language poorly or speak two languages like a poet?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x028",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always pick up the dinner tab for friends or always host cleanup at your place?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x029",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Get stuck on a desert island with your funniest friend or your most practical friend?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x030",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never be able to lie again or never be able to tell if others are lying?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x031",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have a personal assistant who hates small talk or an overly chatty best-friend boss?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x032",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spend a year without music streaming or a year without video streaming?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x033",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Forget your high school years completely or relive one finals week every year?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x034",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always have 10% battery anxiety or slow Wi-Fi when loading maps?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x035",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be feared in board games or beloved as the peacemaker?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x036",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Own a cafe that breaks even or write software quietly from a mountain desk?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x037",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never eat cheese again or never drink coffee/tea again?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x038",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have to apologize first every time or always forgive first without bringing it up?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x039",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live in a noisy vibrant city or a sleepy village with two shops?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x040",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have your friends pick your next haircut or pick your next week of outfits?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x041",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Only carry a tiny backpack when traveling or always check one giant suitcase?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x042",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be guaranteed mild good luck daily or one colossal jackpot miracle once?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x043",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always have to sing instead of speaking in stores or hop instead of walking upstairs?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x044",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Read everyone’s facial expressions effortlessly or hide your own perfectly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x045",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Give up weekends for a 4-day workweek with 12-hour shifts or keep regular 5-day hours?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x046",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have your childhood diary published privately to this group or read your cringiest middle-school emails?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x047",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never procrastinate again or sleep like a rock every single night?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x048",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Lose every argument you’re actually right about or win arguments you started as a joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x049",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Eat only spicy food for six months or zero spices/salt for six months?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x050",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Travel back 200 years for a day or jump forward 200 years for an hour?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x051",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have zero social media forever or only use flip phones forever?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x052",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always be the driver on road trips or always handle splitting group bills?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x053",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Start every morning with an ice-cold shower or end every night with a 3-km walk?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x054",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never eat chocolate again or never eat ice cream again?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x055",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have your mom/dad see your group chat or your coworkers see your meme folder?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x056",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Work completely solo forever or always work in a noisy team?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x057",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always step in a wet spot wearing fresh socks or always get popcorn kernels stuck?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x058",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember every embarrassing moment vividly or forget half your best vacations?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x059",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Give a 10-minute impromptu speech to 500 strangers or sing solo at karaoke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x060",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have all your food slightly over-salted or slightly under-seasoned?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x061",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live without mirrors for a year or live without clocks for a month?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x062",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spend $500 only on experiences or $500 only on upgrading your room?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x063",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always take cold showers in summer or lukewarm showers in winter?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x064",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Go skydiving tomorrow or spend a night solo in a creaky mountain cabin?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x065",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never get to replay your favorite video game or never rewatch your favorite film?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x066",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be known as fiercely honest or endlessly diplomatic?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x067",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always have an unread 999+ inbox or accidentally reply-all once a year?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x068",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Lose your voice for two weeks or sprain your dominant thumb for two weeks?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x069",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Eat at the same incredible restaurant weekly or try wild mystery food daily?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x070",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spend a month with zero caffeine or a month with zero sugar?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x071",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have your best friend pick your next job city or pick your vacation destination?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x072",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always get seated next to talkative strangers on flights or cry-prone babies?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x073",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Clean up someone else’s messy kitchen or assemble flat-pack furniture solo?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x074",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never eat pizza crust again or only eat the crust?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x075",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be famous in one small niche or unknown outside your close circle?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x076",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have every sneeze sound like a horn or every laugh sound like a cartoon villain?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x077",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Lose your sense of smell for three months or give up fries for a year?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x078",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spend a whole day without sitting down or a whole day without lying down?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x079",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always say “yes” to last-minute plans for a month or plan everything two weeks ahead?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x080",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be the shortest in every room or the tallest in every room?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x081",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Give up hot beverages forever or give up iced beverages forever?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x082",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have to answer every unknown phone call or reply to every email within 5 minutes?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x083",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have friends forget your birthday once or accidentally double-book your own party?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x084",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live on a houseboat or live in a converted loft?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x085",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never buy new clothes for two years or only shop thrift stores forever?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x086",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have to tell the whole truth for 24 hours or stay completely silent for 48 hours?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x087",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Trade jobs with a firefighter for a week or with a kindergarten teacher for a week?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x088",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be terrible at cooking for guests or terrible at wrapping gifts?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x089",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always carry cash only or only pay by card in places where tap breaks half the time?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x090",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Forget the ending of your favorite show so you can rewatch it or spoil three friends’ shows?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x091",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never eat street food again or never eat fine dining again?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-x092",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spend a month camping in the wild or a month locked inside a cozy bookstore?",
+    "is_reserve": 1
   },
   {
     "id": "would-you-rather-medium-nonveg-prompt-01",
@@ -261,7 +2705,8 @@
     "level": "medium",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "An amazing kisser who is boring, or a funny one who is terrible?"
+    "text": "An amazing kisser who is boring, or a funny one who is terrible?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-medium-nonveg-prompt-02",
@@ -269,7 +2714,8 @@
     "level": "medium",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "A slow romance or instant chemistry?"
+    "text": "A slow romance or instant chemistry?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-medium-nonveg-prompt-03",
@@ -277,7 +2723,8 @@
     "level": "medium",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "Your search history or your chats shown to a date?"
+    "text": "Your search history or your chats shown to a date?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-medium-nonveg-prompt-04",
@@ -285,7 +2732,8 @@
     "level": "medium",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "A jealous partner or an indifferent one?"
+    "text": "A jealous partner or an indifferent one?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-medium-nonveg-prompt-05",
@@ -293,7 +2741,8 @@
     "level": "medium",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "Kiss in the rain or on a rooftop?"
+    "text": "Kiss in the rain or on a rooftop?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-medium-nonveg-prompt-06",
@@ -301,7 +2750,8 @@
     "level": "medium",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "Date an ex again or a friend of an ex?"
+    "text": "Date an ex again or a friend of an ex?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-medium-nonveg-prompt-07",
@@ -309,7 +2759,8 @@
     "level": "medium",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "Always make the first move or never?"
+    "text": "Always make the first move or never?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-medium-nonveg-prompt-08",
@@ -317,7 +2768,1736 @@
     "level": "medium",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "Public affection or strictly private?"
+    "text": "Public affection or strictly private?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x001",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be caught reading a crush’s old messages or caught taking mirror selfies for them?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x002",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date someone your best friend dislikes or date your best friend’s annoying rival?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x003",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Receive a brutal honest breakup text or get slowly faded/ghosted over a month?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x004",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be amazing at flirting over text and awkward in person, or stiff over text and electric in person?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x005",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Accidentally call a new date by your ex’s name or call them “bestie” after kissing?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x006",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Know every single ex’s honest opinion of you or know how many crushes never spoke up?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x007",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have incredible tension with someone you can’t stand or zero drama with someone slightly dull?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x008",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Give up kissing for six months or give up flirting completely for a year?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x009",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get caught sneaking someone out past midnight or get caught sneaking in at 7 a.m.?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x010",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Go on a blind date picked by your friends or a blind date picked by your parents?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x011",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have your screen-lock show your spiciest chat preview or have your ex join tonight’s group call?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x012",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess feelings first and risk rejection or stay silent and watch them date someone else?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x013",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Stay friends with every ex or never speak to any ex ever again?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x014",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Kiss someone who is a terrible kisser but hilarious or a breathtaking kisser who is super boring?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x015",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner who is secretly jealous or a partner who never notices when people hit on you?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x016",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Go on five bad first dates to find “the one” or stay single happily for two more years?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x017",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Accidentally send a spicy selfie to your sibling or to your boss?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x018",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have your friends read your flirty DM history aloud or read your secret notes-app crush list?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x019",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date someone who leaves you on read for 6 hours or someone who double-texts every 10 minutes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x020",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have great chemistry that burns out in two months or slow affection that takes six months to spark?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x021",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get caught making out by a neighbor or by your younger sibling?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x022",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be someone’s secret fling for a summer or their public “just friends” companion forever?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x023",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Tell a partner the brutal truth about a bad habit or swallow annoyance quietly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x024",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date someone wildly spontaneous who forgets plans or super organized who schedules romance?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x025",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Know if your crush thinks you’re out of their league or thinks you’re just friendly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x026",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a romantic partner who refuses to hold hands in public or overshares couples photos daily?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x027",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Forget someone’s name mid-date or spill red wine down their white shirt?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x028",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Kiss your best friend on a dare or kiss a charming stranger at midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x029",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wait two years for long-distance love to close the gap or date locally starting tomorrow?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x030",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have your partner hate your favorite hobby or hate your favorite friend?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x031",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Read your partner’s diary once cleanly or hand them your unlocked phone for an hour?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x032",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get dumped cleanly over coffee or dumped via a weirdly poetic voice memo?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x033",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have someone obsess over your flaws lovingly or ignore your flaws completely?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x034",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date someone who laughs during serious romantic moments or gets dead serious during fun ones?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x035",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Experience unrequited love once deeply or date three wrong people lightly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x036",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have every text you send to crushes auto-reviewed by this group or send everything impulsively?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x037",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Go to a wedding as your ex’s plus-one or run into three exes at the same party?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x038",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be the heartbreaker who walks away first or the resilient one who heals slower?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x039",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date someone who sleeps with 5 alarms or someone who steals 90% of the blanket?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x040",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have incredible chemistry that drives you both slightly crazy or calm harmony with fewer fireworks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x041",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get told “I’m not ready for anything serious” or get told “you remind me of my ex”?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x042",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wear an awful outfit to meet your crush’s friends or get food poisoning right before a weekend getaway?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x043",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Never use dating apps again or only meet dates through mutual friends’ awkward setups?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x044",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have your crush think you’re intimidating or think you’re totally oblivious?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x045",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Kiss under terrible breath-after-garlic conditions or slip and fall right after a smooth line?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x046",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date someone who refuses to block their toxic ex or someone who checks your location constantly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x047",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Give someone a second chance after a white lie or cut ties cleanly at flag one?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x048",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner who is awful at gifts or awful at planning trips?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x049",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spend a romantic night trapped by snow with a crush you barely know or a chaotic party with friends?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x050",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Know how many people secretly crushed on you in college or know who regrets losing you?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x051",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be wildly desired for a season or deeply cherished quietly by one person?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x052",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hear “we have amazing chemistry” or “you feel like home”?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x053",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Accidentally like a 2019 photo of your date’s ex or accidentally follow your own ex’s new partner?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x054",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date someone who flirts with waiters effortlessly or someone painfully shy at parties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x055",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wait till marriage/serious commitment to share big secrets or tell everything week three?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x056",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have your flirting style described as “chaotic puppy” or “icy mystery”?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x057",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Go on a date with zero phones allowed for 4 hours or play 20 questions over dinner?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x058",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be hopelessly obvious whenever you like someone or impossible to read even when in love?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x059",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Stay up fighting passionately and making up by dawn or never argue and bottle things quietly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x060",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date someone ten times messier than you or ten times stricter about tidiness?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x061",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get caught rehearsing a kiss-and-makeup speech or caught staring across a room?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x062",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner who overshares about past exes or acts like they hatched yesterday?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x063",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Trade a great romantic weekend for peace of mind or chase the thrill regardless?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x064",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Fall for someone your parents adore right away or someone who wins them over slowly?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x065",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have an ex write a hit song clearly about you or a secret admirer leave anonymous notes?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x066",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date someone who talks in their sleep or talks non-stop during movies?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x067",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Prefer unpredictable romantic surprises or predictable cozy traditions?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x068",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Keep your wildest dating story locked away or tell it once in exchange for everyone else’s?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x069",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Find out your current crush likes someone here or find out your ex moved to your building?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x070",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner who flirts back just to make you tease harder or gets shy instantly?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x071",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Break a dry spell with someone chaotic or wait happily for someone genuine?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x072",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be pursued by two people at once or chase one elusive person who keeps you guessing?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x073",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner who hates PDA completely or can’t keep their hands off you around friends?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x074",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Admit you cried over someone terrible or admit you missed someone you dumped?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x075",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Go home early together from every party or stay till closing dancing together?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x076",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have someone love your cooking even when burnt or always steal fries off your plate?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x077",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Share one tiny studio apartment with a new partner or live separately five years?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x078",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have your partner be best friends with their ex or completely cut off from everyone from their past?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x079",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Take a lie detector test on your crush history or hand over your search history for a week?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x080",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date someone who forgets birthdays or someone who remembers every tiny argument?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x081",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choose pure attraction with messy communication or gentle kindness with slower spark?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x082",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get kissed unexpectedly mid-sentence or grabbed warmly by the hand when anxious?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x083",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have friends set up your Tinder/Hinge profile or pick your Friday night outfit?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x084",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hear “you’re hard to read” or “you wear your heart right on your face”?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x085",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date a brilliant hopeless romantic or a fiercely grounded pragmatist?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x086",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Never feel jealousy again or never feel heartbreak again?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x087",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have an unforgettable rainy night in Paris or an unforgettable desert night under stars?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x088",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Keep a minor secret from your partner forever or confess something minor that hurts for a week?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x089",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner who snores loudly or talks back to scary movies?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x090",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Fall asleep mid-cuddle watching films or stay awake whispering till 4 a.m.?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x091",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "End a situationship cleanly today or see where one more month goes?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-x092",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Always trust your gut on attraction or always listen to your best friend’s warning?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-01",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keep one friend for life or have many for a few years?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-02",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Hear every hard truth or be happily unaware?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-03",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Erase your worst memory or relive your best one?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-04",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be forgiven or be able to forgive?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-05",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Succeed alone or fail together?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-06",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Know what friends think of you or never wonder again?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-07",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Change one past choice or see one future one?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-08",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be needed or be free?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x001",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always know the exact truth even when it hurts, or keep comforting illusions?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x002",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Relive your hardest year to save someone else from it, or erase it and lose what it taught you?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x003",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be deeply respected by strangers or fiercely loved by five close friends?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x004",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Know the exact date everything changes in your life or live completely surprised?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x005",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Forgive someone who never felt sorry or carry righteous anger cleanly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x006",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Chase a wild dream with 20% odds or guarantee a peaceful, comfortable life?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x007",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Lose all memories of one amazing trip or keep the memories and lose every photo?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x008",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Tell a painful truth that breaks a friendship now or hide it forever to protect them?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x009",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Outgrow your hometown completely or stay rooted while everyone leaves?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x010",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have your worst mistake publicly forgiven or quietly erased with no lesson learned?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x011",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be the friend everyone calls at 3 a.m. in crisis or the friend who throws the celebrations?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x012",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Start a brand new career at 35 with zero safety net or stay safe and wonder “what if”?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x013",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Lose half your current savings to fix a friend’s life-or-death problem or keep distance?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x014",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Know every secret your parents kept to shield you or leave the past untouched?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x015",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live a short thrilling chapter of huge impact or a long quiet century of peace?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x016",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never feel regret again or never feel envy again?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x017",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Hear the brutally honest version of what people think of you or never hear criticism again?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x018",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Give up your biggest personal goal to fulfill a loved one’s dream or guard yours first?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x019",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember every promise broken against you or every promise you broke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x020",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Move permanently across the ocean for opportunity or stay close to aging loved ones?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x021",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have total clarity on your purpose tomorrow or total financial freedom in ten years?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x022",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Rebuild trust after betrayal or walk away instantly every single time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x023",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Speak out loudly and stand alone or keep quiet and keep the room comfortable?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x024",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Watch a close friend hurt themselves making a choice or risk losing them by intervening?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x025",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never be misunderstood again or never accidentally hurt someone’s feelings again?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x026",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keep your pride intact in an argument or protect the relationship even if wronged?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x027",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Forget the happiest summer of your life or relive it knowing how it ends?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x028",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Take responsibility for a disaster that wasn’t your fault to save a team or clear your name alone?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x029",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live without ever feeling nostalgia or without ever feeling anxiety about tomorrow?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x030",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always protect your peace ruthlessly or stay endlessly open to getting hurt?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x031",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Lose every material possession in a fire and rebuild, or lose your digital archive of life?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x032",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Wait ten years for a huge delayed reward or take half right now with no waiting?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x033",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be known as brilliant yet cold or warm yet underestimated?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x034",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Tell someone you’re struggling and risk feeling weak or carry it alone cleanly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x035",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sacrifice comfort for freedom or sacrifice freedom for security?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x036",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never fail publicly or never fear failing privately?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x037",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Undo one major regret cleanly or keep every scar that made you wiser?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x038",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have one friend who is brutally honest always or five who always cushion the blow?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x039",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Start life over with 100% wisdom or keep life as-is with 100% fearlessness?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x040",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Make peace with never getting an apology you deserved or confront them years later?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x041",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live completely true to yourself and lose half your circle or blend in effortlessly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x042",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Know whether your effort will pay off or enjoy the journey uncertain?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x043",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be remembered warmly by ten people for fifty years or famously by millions for ten?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x044",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Heal your biggest insecurity overnight or help your sibling/best friend heal theirs?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x045",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Give up sleep need completely or give up hunger/fatigue completely?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x046",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never hold a grudge again or never people-please again?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x047",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Accept help when drowning or struggle twice as long to say “I did it solo”?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x048",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Stay loyal to an old friendship that hurts or gently let go without drama?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x049",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Experience pure joy that lasts a month or steady quiet contentment for decades?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x050",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Speak your mind to authority and risk loss or play the long game silently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x051",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have endless courage for one week or endless patience for ten years?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x052",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Leave behind an unforgettable piece of art or build an unbreakable community?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x053",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never lose someone prematurely or never feel the fear of losing them?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x054",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Know every single way you’ve helped people silently or every way you hurt someone?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x055",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choose a hard honest goodbye over a slow dishonest fade every time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x056",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live without music forever or live without books forever?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x057",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Protect a friend’s dangerous secret or tell their family to keep them safe?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x058",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be completely content with little or endlessly hungry for more?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x059",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have zero fear of change or zero fear of stillness?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x060",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spend your last year traveling solo or staying home surrounded by loved ones?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x061",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Trade five years of your life to cure a loved one’s pain or carry their pain half-and-half?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x062",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live a life of thrilling highs and painful lows or a steady gentle plateau?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x063",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Confront a toxic family tradition head-on or quietly build your own outside it?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x064",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Know the exact truth behind every mystery in history or understand every human emotion perfectly?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x065",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never feel loneliness in a crowd or never feel overwhelmed in silence?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x066",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keep an unfair secret to save someone’s career or expose it for fairness?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x067",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be immune to burnout or immune to heartbreak?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x068",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Give up every luxury forever in exchange for guaranteed health for everyone you love?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x069",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Face your deepest fear once for five minutes and conquer it forever or keep dodging it?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x070",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be deeply understood by one partner or casually adored by thousands?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x071",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Let go of control completely for a month or plan every hour for a year?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x072",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Trust again after being burned twice or guard your gate permanently?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x073",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Say “I was wrong” publicly or quietly fix things without praise?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x074",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Save a stranger’s treasured heirloom or save a massive sum of cash in a fire?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x075",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have absolute self-discipline or effortless natural charisma?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x076",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never be taken for granted again or never take anyone for granted again?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x077",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Know you did everything right and still lose, or win purely by luck?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x078",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live completely off-grid in peace for a decade or lead a massive city movement?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x079",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Speak three hard truths to someone you love or leave them comfortable in delusion?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x080",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keep your integrity when nobody watches or win big once and hide the shortcut?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x081",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Erase all jealousy from your heart or erase all self-doubt?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x082",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Heal old family wounds slowly or start fresh completely elsewhere?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x083",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Watch your best friend fulfill your shared dream without you or fail together trying?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x084",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spend your whole career helping one community or changing laws from a distance?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x085",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never compromise your values even at great cost or bend once to protect your family?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x086",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be free from caring what anyone thinks or gifted at understanding everyone’s feelings?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x087",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Forgive yourself for past ignorance or apologize to everyone you disappointed?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x088",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live one unforgettable bold decade or three quiet peaceful ones?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x089",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always choose truth over harmony or harmony over truth?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x090",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Hold on through a brutal storm expecting sun or walk away early into unknown weather?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x091",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Have a clear conscience tonight or an easy win tomorrow?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-x092",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Let the past stay completely behind you or revisit one lost evening cleanly?",
+    "is_reserve": 1
   },
   {
     "id": "would-you-rather-hard-nonveg-prompt-01",
@@ -325,7 +4505,8 @@
     "level": "hard",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "Passion that fades or calm that lasts?"
+    "text": "Passion that fades or calm that lasts?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-hard-nonveg-prompt-02",
@@ -333,7 +4514,8 @@
     "level": "hard",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "Know a partner's past or never ask?"
+    "text": "Know a partner's past or never ask?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-hard-nonveg-prompt-03",
@@ -341,7 +4523,8 @@
     "level": "hard",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "Confess to a crush who may say no, or wonder forever?"
+    "text": "Confess to a crush who may say no, or wonder forever?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-hard-nonveg-prompt-04",
@@ -349,7 +4532,8 @@
     "level": "hard",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "Great physical chemistry or deep conversation?"
+    "text": "Great physical chemistry or deep conversation?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-hard-nonveg-prompt-05",
@@ -357,7 +4541,8 @@
     "level": "hard",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "Be cheated on and told, or never find out?"
+    "text": "Be cheated on and told, or never find out?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-hard-nonveg-prompt-06",
@@ -365,7 +4550,8 @@
     "level": "hard",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "Love someone more or be loved more?"
+    "text": "Love someone more or be loved more?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-hard-nonveg-prompt-07",
@@ -373,7 +4559,8 @@
     "level": "hard",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "One intense year or a quiet lifetime?"
+    "text": "One intense year or a quiet lifetime?",
+    "is_reserve": 0
   },
   {
     "id": "would-you-rather-hard-nonveg-prompt-08",
@@ -381,6 +4568,1735 @@
     "level": "hard",
     "mode": "nonveg",
     "kind": "prompt",
-    "text": "Share every fantasy or keep a little mystery?"
+    "text": "Share every fantasy or keep a little mystery?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x001",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Stay with a faithful, gentle partner where physical spark faded, or leave hoping for both?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x002",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Know if a partner ever cheated once and truly repented, or never find out while they love you fiercely now?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x003",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Experience once-in-a-lifetime breathtaking passion that ends in a year, or gentle warm love for fifty?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x004",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess feelings to your closest friend risking everything or take that secret to the grave?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x005",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date someone who loves you far more than you love them, or love someone far more than they love you?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x006",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have your partner read every private thought about them or every past flirtation?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x007",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Walk away from true love over timing/distance or uproot your entire life uncertainly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x008",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Know how your longest relationship will end before starting or go in completely blind?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x009",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Forgive emotional infidelity more easily or forgive a single reckless physical mistake?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x010",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Never feel sexual/romantic desire again or feel intense desire only for one person who leaves?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x011",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be deeply desired by many yet truly known by none, or deeply loved by one who struggles to show it?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x012",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "End a toxic bond that feels like home or stay and lose yourself slowly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x013",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Tell a friend their partner is cheating even without hard proof, or wait until you’re 100% sure?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x014",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have an ex come back completely changed and genuinely ready, or move forward to someone brand new?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x015",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Keep absolute independence in a partnership or merge lives completely without walls?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x016",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choose a partner who challenges every flaw lovingly or accepts every flaw without pushing?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x017",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hear the brutal reason someone stopped loving you or get a gentle ambiguous goodbye?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x018",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Never settle down and keep thrilling adventures, or settle completely at 25 with total peace?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x019",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Give up physical touch for a year to heal deep emotional trust, or rebuild through closeness?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x020",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have your deepest romantic insecurity exposed to your partner once and healed, or guard it silently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x021",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Love someone with wildly different values because the chemistry feels unreal, or walk away early?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x022",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be remembered as the one who got away or the one who stayed too long?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x023",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Stay silent when someone’s vulnerability scares you or blurt out messy honesty?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x024",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Experience heartbreaking depth once or smooth easy affection forever?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x025",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Know every unspoken doubt your partner has or trust their actions cleanly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x026",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Leave a comfortable marriage/long-term life for unknown passion or mend what you built?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x027",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner who is completely transparent about past lovers or keeps a locked vault?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x028",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Risk getting your heart shattered at 30 or keep walls ten feet high until 50?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x029",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choose pure emotional safety or intense physical magnetism if you could only keep 80% of one?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x030",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Tell someone “I don’t love you anymore” honestly on day one or try six months hoping it returns?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x031",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Let a close friend date your serious ex or draw a permanent hard boundary?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x032",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Heal completely from your worst heartbreak tomorrow or erase the person from memory?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x033",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Watch someone move on happily right after hurting you or see them struggle still?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x034",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Give up privacy on phones totally in a relationship or insist on separate locked worlds?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x035",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess an embarrassing intimate insecurity to a new partner or keep pretending confidence?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x036",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner whose love language is fierce sacrifice or playful daily affection?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x037",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Break someone’s heart cleanly in five minutes or drag out a soft breakup over months?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x038",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Stay loyal through years of hard distance or let each other go free cleanly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x039",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Admit you fell out of love first or accept someone lost feelings for you?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x040",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Chase closure across states or burn the letters and walk ahead?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x041",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be brutally honest about what turns you on/off or wait for a partner to guess?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x042",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choose someone who heals your nervous system or someone who sets it on fire?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x043",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Risk turning a sacred 10-year friendship romantic or lock that door forever?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x044",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Know whether your ex truly ever loved you or stop caring completely?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x045",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Accept that timing beat love once or fight fate recklessly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x046",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Share your deepest romantic trauma early or wait until years in?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x047",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner who forgives too fast or holds boundaries strictly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x048",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Walk out the first time disrespect happens or communicate twice before leaving?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x049",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Let yourself be wildly vulnerable tonight or stay guarded and safe?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x050",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Fall in love again knowing heartbreak is always possible or guard your peace solo forever?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x051",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Tell a partner when chemistry feels off or fake it until it magically returns?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x052",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date someone with an intense unforgettable past or someone completely guarded?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x053",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Trade a picture-perfect partner on paper for someone chaotic who truly gets your soul?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x054",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Say “I miss you” first after an ugly silence or wait them out forever?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x055",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be completely seen in your messiest state by someone who loves you or stay polished?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x056",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Prefer hard truths whispered softly in bed or gentle space to think?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x057",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Watch someone love you right after you stopped believing in love, or never doubt at all?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x058",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Cut off an addictive situationship tonight or stay for one more chaotic weekend?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x059",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choose a partner who makes you feel safe to cry or safe to be bold?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x060",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Keep a quiet heartbreak private forever or write a brutally honest letter?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x061",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Let a partner go so they can chase a dream abroad or ask them to stay?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x062",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Know the exact moment attraction died or never pick apart the past?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x063",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be the partner who fixes conflicts tonight before sleep or needs three days of silence?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x064",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Risk rejection by saying “I want all of you” or keep playing it cool?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x065",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Love with zero backup plan or always keep one foot near the exit?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x066",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be honest about wanting commitment early or play chill until you hurt?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x067",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Forgive someone who chose fear over you once or close the chapter for good?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x068",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Stay true to your intimate boundaries even if they leave, or compromise to keep them?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x069",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hear “you were my greatest lesson” or “you were my greatest love”?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x070",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have your partner know all your fears or know all your desires?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x071",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Walk away from half-hearted love immediately or give them time to catch up?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x072",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Fall slowly over two years with unbreakable roots or fall in one wild weekend?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x073",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Tell an ex “thank you for setting me free” or never look back once?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x074",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Protect your peace solo for five years or settle into an “almost right” match?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x075",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choose someone wildly affectionate behind closed doors or proudly devoted in public?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x076",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Face an awkward truth about compatibility tonight or waste another year hoping?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x077",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have one person understand your silence or ten people praise your charm?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x078",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Love boldly again after betrayal or take years to crack the door open?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x079",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Accept someone’s apology without forgetting, or forget completely without forgiveness?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x080",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have intense honesty in intimacy or playful mystery?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x081",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Walk away the moment effort becomes one-sided or talk it out once clearly?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x082",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Tell someone why you pulled away or let them wonder?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x083",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choose raw authenticity over smooth perfection on every date?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x084",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Trust someone with your heart again completely or protect 20% forever?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x085",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Let someone hold you when you fall apart or lock the door till you recover?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x086",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Speak your real desires out loud without blushing or keep hinting subtly?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x087",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be loved gently without drama or swept away by cinematic storms?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x088",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Leave an unfulfilling bond before resentment grows or try couples counseling?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x089",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Value fidelity in tiny daily choices or grand romantic gestures?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x090",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Tell your younger self not to shrink for anyone’s love or let them learn the hard way?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x091",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Believe the right love feels calm and thrilling at once, or pick which comes first?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-x092",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Open your heart completely right now or wait till every scar fades?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x001",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be caught kissing someone in a parked car by security or caught sneaking out past a creaky door?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x002",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner whisper filthy-funny commentary in your ear at a formal dinner or steal kisses in an elevator?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x003",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get challenged to kiss someone cleanly for 5 seconds or confess your boldest secret crush right now?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x004",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spend a wild weekend locked in a luxury suite with zero phones or a spontaneous beach cabin getaway?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x005",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have an unforgettable secret holiday fling nobody knows about or an epic viral couples romance?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x006",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date someone wildly bold who initiates everywhere or someone subtly wicked behind closed doors?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x007",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Read your spiciest unsent text draft aloud to this room or do a 30-second clothed lap/slow-dance tease to an empty chair?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x008",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner pin your hands playfully mid-laugh or trace circles along your spine under a sweater?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x009",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Go skinny-dipping at midnight under stars or sneak onto a hotel rooftop pool after hours?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x010",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have unbelievable tension in a crowded party kitchen or a long breathless kiss in warm rain?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x011",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get caught by your friends holding someone’s waist way too tight or get caught sharing a sneaky bathroom/hallway kiss?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x012",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hear someone say “come here” in a low whisper or feel their fingers tug your belt/collar slowly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x013",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a secret safe-word for playful dares or have zero limits on teasing banter?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x014",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Trade a wildly adventurous romantic night for five calm Sundays, or chase the thrilling night?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x015",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have your partner wake you up with slow neck kisses or surprise you in just an oversized shirt?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x016",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess the wildest place you’ve ever made out or reveal who here you’d trust with your boldest secret?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x017",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be the smooth instigator who starts every daring game or the innocent-looking one who actually wins them?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x018",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner bite your lower lip mid-kiss or groan softly when you lean close?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x019",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spend three hours trapped in a power outage with your crush or stranded at an airport hotel together?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x020",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get caught leaving a cheeky voice note or caught biting your lip staring at someone across a bar?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x021",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Do a harmless clothed blindfolded taste test fed by your partner or a slow-dance blindfolded guessing game?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x022",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have someone leave a secret hickey under your collarbone or write a cheeky note inside your pocket?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x023",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date someone dangerously charming who keeps you breathless or dangerously intense with hypnotic eyes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x024",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Make out through the entire movie in an empty theater or pull over on a quiet scenic overlook?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x025",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have an irresistibly husky morning voice or an impossibly teasing smirk?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x026",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Play strip truth-or-dare down to socks/outerwear only with a partner or spin-the-bottle with bold dares?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x027",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hear your partner say “lock the door” as soon as guests leave or pull you onto their lap mid-movie?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x028",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Experience a sizzling enemies-to-lovers week or a friends-crossing-the-line-at-midnight night?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x029",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Send an audacious late-night “don’t sleep yet” text or show up at their door holding hot takeout and wine/tea?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x030",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner who leaves breathless notes on your mirror or pulls you close while you’re cooking?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x031",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Never run out of stamina during a wild night or never feel awkward the morning after?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x032",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Kiss someone against a bookshelf or kiss someone sitting on a kitchen counter?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x033",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get dared to whisper a wild compliment to someone here or act out your worst flirting fail?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x034",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have intense eye contact during a slow dance or breathless whispering in a dark room?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x035",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Keep a scandalous weekend entirely off the grid or spill one juicy anonymized story tonight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x036",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner who is a total sweetheart in public and delightfully bold in private, or brazen everywhere?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x037",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be caught sneaking back into your room at 5 a.m. holding your shoes or caught with completely messy hair on video?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x038",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have someone’s hands pull you flush against them mid-argument or mid-joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x039",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Let your partner pick your boldest night-out outfit or pick a mystery blindfold surprise night?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x040",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Taste whipped cream or chocolate off someone’s finger cleanly or feed them strawberries dramatically?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x041",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have someone remember every tiny sensitive spot that makes you shiver or discover them together playfully?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x042",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spend a stormy night with candles and zero Wi-Fi or a wild hotel night overlooking city lights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x043",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hear “you’re driving me crazy tonight” or “don’t move, stay right there”?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x044",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have an unforgettable secret crush turn mutual overnight or watch an old flame chase you hard?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x045",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get playfully handcuffed with soft silk scarves to talk for 10 minutes or answer 5 rapid-fire wild truths?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x046",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Kiss someone who tastes like mint & mischief or warm cinnamon & coffee?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x047",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner tease you verbally for an hour before even touching you or kiss you speechless immediately?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x048",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be dared to do a dramatic 15-second seductive commercial for a banana or share your boldest dream?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x049",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Go on a secret midnight drive with zero destination or stay up trading wild fantasies on a balcony?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x050",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have your friends discover your wildest party nickname or read the boldest DM you ever got?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x051",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Pull someone into a photo booth and kiss the entire four frames or sneak away from a dull party together?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x052",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner love pulling you in by your hips or running fingers slowly through your hair?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x053",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Admit the boldest thought you had today out loud or take two wild dares in a row?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x054",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be hopelessly addicted to someone’s laugh or hopelessly addicted to their touch?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x055",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a secret affair-style thrill within a committed relationship (roleplay meeting as strangers) or surprise hotel keys?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x056",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Kiss someone slowly right before they board a train or right after they walk through the door?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x057",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get caught smiling wickedly over a spicy message during work or have your phone buzz on speaker?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x058",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have someone trace words onto your palm in the dark or spell them softly against your neck?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x059",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Trade a week of tame dinners for one unforgettable chaotic night under neon lights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x060",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner who initiates out of nowhere while folding laundry or surprises you after work?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x061",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess whether you prefer gentle slow tension or reckless urgency when sparks fly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x062",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be known among exes as “the unforgettable kisser” or “the dangerous plot twist”?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x063",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spend a wild carnival night sharing cotton candy & stolen kisses or a masquerade party?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x064",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Let someone pick three songs for a private slow-dance challenge or pick three bold truths?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x065",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have someone grab your hand to put it straight on their racing chest or whisper “stay tonight”?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x066",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Survive a weekend without kissing your gorgeous partner or survive a week without talking?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x067",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get playfully dared at a rooftop bar or dare a partner to keep a straight face while you flirt shamelessly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x068",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a spicy harmless photo shoot fully clothed together or keep zero digital trace of wild nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x069",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hear a brutally honest confession of attraction from someone unexpected or from your longtime crush?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x070",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have someone undo your seatbelt with one smooth look or hand you their jacket and pull you close?",
+    "is_reserve": 0
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x071",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choose an effortlessly dangerous voice or effortlessly magnetic posture?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x072",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be caught dancing shamelessly on a living-room table or caught whispering secrets in a closet?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x073",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have one wildly cinematic rooftop night or three cozy cabin mornings?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x074",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Tell someone your boldest harmless fantasy in 20 seconds or act out a hilarious parody of a romance scene?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x075",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Keep your wild side strictly a two-person secret or playfully tease friends with vague hints?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x076",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have someone steal your breath with a single look across dinner or one unexpected brush of knees?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x077",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Experience a sizzling rain-soaked kiss or a warm fireplace cuddle that gets spicy fast?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x078",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Get asked “are we going home now?” in a look or in a text across the room?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x079",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner who is hilariously vocal and expressive or dangerously quiet and intense?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x080",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess your boldest “I shouldn’t have done that, yet I’d do it again” story or spin twice?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x081",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Do a 15-second dramatic tango with a mop/chair or deliver a cheesy line with total commitment?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x082",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have someone leave lipstick/cheek warmth on your collar or pull your scarf to bring you closer?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x083",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Trade an hour of wild flirting across a bar for a whole evening cuddled in oversized tees?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x084",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Let your partner whisper a naughty riddle in your ear at a family event or challenge your poker face?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x085",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have an unexpected power outage turn a boring game night electric or spontaneous midnight swims?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x086",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Say “come over” in the boldest way you dare or tell everyone what makes you lose control laughing?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x087",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have someone memorize your heartbeat pace or memorize every tiny thing that makes you blush?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x088",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Take a daring last-minute flight with someone you just kissed or spend three days locked in with takeout?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x089",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wear something effortlessly bold beneath a boring coat or rock statement confidence head-to-toe?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x090",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Know the wildest thing someone here ever thought about an ex or never ask?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x091",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have a partner who turns even grocery shopping into flirting or saves it all for midnight?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x092",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Kiss someone mid-sentence to shut up their teasing or let them tease until they cave first?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x093",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Keep one spicy polaroid in a secret spot or keep zero evidence and great memory?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x094",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have someone tug your wrist softly as you walk past or catch your chin gently before leaning in?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x095",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Admit your guilty-pleasure romance trope completely shamelessly or do a 10-second villain laugh?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x096",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spend New Year’s midnight tangled up on a quiet balcony or cheering wildly in a packed street?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x097",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hear “you have no idea what you do to me” or “good luck getting any sleep tonight”?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x098",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Take one reckless harmless dare tonight or play totally safe and watch everyone else squirm?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x099",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Leave the party together without telling a soul or make a dramatic exit hand-in-hand?",
+    "is_reserve": 1
+  },
+  {
+    "id": "would-you-rather-wild-nonveg-prompt-x100",
+    "game": "would-you-rather",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "End a thrilling night completely breathless laughing in the hallway or staring up at 4 a.m. ceiling?",
+    "is_reserve": 1
   }
 ]

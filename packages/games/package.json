@@ -11,6 +11,10 @@
     "./registry": {
       "types": "./src/registry.ts",
       "default": "./src/registry.ts"
+    },
+    "./views": {
+      "types": "./src/views.ts",
+      "default": "./src/views.ts"
     }
   },
   "dependencies": {
@@ -18,5 +22,9 @@
   },
   "scripts": {
     "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "react": "^19.3.1"
   }
 }

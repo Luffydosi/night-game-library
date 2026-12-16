@@ -1,0 +1,56 @@
+{
+  "rules": {
+    "2": {
+      "title": "You",
+      "desc": "Pick one friend to answer a rapid hot-seat truth or take a playful dare point."
+    },
+    "3": {
+      "title": "Me",
+      "desc": "Drawer takes a harmless dare card or shares a quick confession."
+    },
+    "4": {
+      "title": "Floor",
+      "desc": "Last player to tap the \"Touch Floor!\" button (or floor physically) takes a 1-pt penalty."
+    },
+    "5": {
+      "title": "Guys",
+      "desc": "Everyone wearing dark tops or all guys perform a quick 5-second group salute or mini dare."
+    },
+    "6": {
+      "title": "Chicks",
+      "desc": "Everyone wearing light tops or all ladies pick the next funny voice rule."
+    },
+    "7": {
+      "title": "Heaven",
+      "desc": "Last player to tap the \"Hands to Heaven!\" button takes a penalty point."
+    },
+    "8": {
+      "title": "Mate",
+      "desc": "Pick a partner-in-crime: whenever one gets a penalty/dare, the other shares it!"
+    },
+    "9": {
+      "title": "Rhyme",
+      "desc": "Say a word; go around naming fresh rhymes within 5s—first repeat/hesitation loses the round."
+    },
+    "10": {
+      "title": "Categories",
+      "desc": "Pick a category (e.g. pizza toppings); go around until someone repeats or blanks."
+    },
+    "A": {
+      "title": "Waterfall",
+      "desc": "Everyone starts a rhythm clap or continuous sip of water/mocktail until the player before stops."
+    },
+    "J": {
+      "title": "Never Have I Ever / Thumb Master",
+      "desc": "Play one rapid 3-finger NHIE round OR become Thumb Master until the next Jack!"
+    },
+    "Q": {
+      "title": "Question Master",
+      "desc": "Anyone who answers your direct questions without saying \"Question Master\" takes a penalty until next Queen!"
+    },
+    "K": {
+      "title": "King's Cup Rule",
+      "desc": "Invent a harmless house rule for the match! Drawing the 4th King triggers the Grand King’s Cup Penalty Dare."
+    }
+  }
+}

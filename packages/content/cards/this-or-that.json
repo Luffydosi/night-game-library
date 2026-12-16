@@ -1,0 +1,6302 @@
+[
+  {
+    "id": "this-or-that-easy-veg-prompt-x001",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Morning coffee vs Midnight chai",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x002",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Beach sunrise vs Mountain sunset",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x003",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Crispy thin-crust pizza vs Deep-dish cheesy slice",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x004",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Texting rapidly vs Long voice notes",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x005",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Window seat vs Aisle seat",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x006",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Rainy afternoon nap vs Sunny park walk",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x007",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Board games vs Video games",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x008",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sweet waffles vs Savory omelet",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x009",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Paperback book vs E-reader",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x010",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spontaneous road trip vs Planned itinerary",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x011",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Iced matcha vs Hot chocolate",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x012",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Comedy special vs Mystery thriller",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x013",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Dogs vs Cats",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x014",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sneakers everywhere vs Boots in autumn",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x015",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Homemade pasta vs Street tacos",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x016",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Early bird 6 a.m. vs Night owl 2 a.m.",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x017",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Karaoke night vs Trivia night",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x018",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sparkling water vs Fresh mango juice",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x019",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "City skyline view vs Quiet forest cabin",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x020",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Podcasts on walks vs Blast favorite playlist",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x021",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spicy ramen vs Creamy mac and cheese",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x022",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Summer festivals vs Winter cozy fires",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x023",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Movie theater popcorn vs Couch blanket snacks",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x024",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Museum afternoon vs Arcade marathon",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x025",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Handwritten birthday card vs Surprise dessert",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x026",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Roller coasters vs Ferris wheel views",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x027",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Solo shopping vs Friend browsing day",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x028",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Crispy French fries vs Garlic bread",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x029",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Puzzle night vs Escape room",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x030",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Train journey vs Coastal drive",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x031",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Mango sorbet vs Dark chocolate gelato",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x032",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Vintage thrift finds vs Crisp minimalist basics",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x033",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live acoustic concert vs Stadium tour",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x034",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Over-ear headphones vs Tiny earbuds",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x035",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Breakfast for dinner vs Leftovers for breakfast",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x036",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sunrise swim vs Night bonfire",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x037",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Classic chess vs Chaotic Uno",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x038",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Green tea vs Espresso tonic",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x039",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Crisp apple vs Juicy watermelon",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x040",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Long phone call vs Quick video check-in",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x041",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Camping in a tent vs Boutique hostel",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x042",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Scented candles vs Fresh open-window breeze",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x043",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Smooth peanut butter vs Crunchy peanut butter",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x044",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Cozy hoodie vs Oversized cardigan",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x045",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Horror movie with lights on vs Sci-fi epic",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x046",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Baking cookies vs Cooking curry",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x047",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Photo prints in album vs Cloud digital folders",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x048",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sunday market stroll vs Lazy noon brunch",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x049",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Lemonade with mint vs Cold brew",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x050",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Table tennis vs Badminton",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x051",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Gold jewelry vs Silver jewelry",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x052",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Handball/dodgeball vs Bowling",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x053",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Croissant vs Cinnamon roll",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x054",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Checkers vs Connect Four",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x055",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Botanical garden vs Aquarium",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x056",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Rain on tin roof vs Crackling fireplace",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x057",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pancakes vs Crepes",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x058",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Action comedy vs Animated classic",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x059",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Ferry ride vs Cable car",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x060",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Notebook & pen vs Notes app",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x061",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Popcorn salted vs Caramel popcorn",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x062",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Midnight noodles vs Early morning bagel",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x063",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Bike ride vs Kayaking",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x064",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Stargazing vs Watching thunderstorm safely indoors",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x065",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Hot soup on cold day vs Cold watermelon in heat",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x066",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Singing in shower vs Dancing while cooking",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x067",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Card games vs Dice games",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x068",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Waterpark slides vs Lazy river float",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x069",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Chai with ginger vs Filter coffee",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x070",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Street fair vs Rooftop cinema",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x071",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Crispy dosa vs Fluffy naan",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x072",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Strawberry cheesecake vs Tiramisu",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x073",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Co-op puzzle vs 1v1 duel",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x074",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Dark mode forever vs Crisp paper light mode",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x075",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "One giant suitcase vs Ultralight carry-on",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x076",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Piano solo vs Acoustic guitar",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x077",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Lemon tart vs Brownie sundae",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x078",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sunflowers vs Lavender",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x079",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Morning stretch vs Evening walk",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x080",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sushi platter vs Dim sum basket",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x081",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Art gallery vs Science museum",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x082",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Hoodie weather vs T-shirt weather",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x083",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Chilled mango lassi vs Fresh lime soda",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x084",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Boardwalk fries vs Churros",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x085",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Cozy diner vs Trendy food truck",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x086",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Mini golf vs Pool / billiards",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x087",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Mystery novel vs Sci-fi short stories",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x088",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Quiet study café vs Bustling food hall",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x089",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Binge whole series vs Weekly episode suspense",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x090",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Socks in bed vs Barefoot cold sheets",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x091",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Crispy edge brownie vs Gooey center brownie",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x092",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Weekend sleep-in vs Productive early Saturday",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x093",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Fruit tart vs Glazed donut",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x094",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Trivia master vs Wordle streak keeper",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x095",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sunset ferry vs Late-night tram ride",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x096",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spicy salsa vs Smoky guacamole",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x097",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sketchbook doodles vs Polaroid snapshots",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x098",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Warm muffin vs Toasted sourdough",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x099",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Cinnamon latte vs Vanilla milkshake",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-veg-prompt-x100",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "One perfect day off vs Three half-days off",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x001",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Slow-burn tension vs Instant spark",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x002",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Forehead kiss vs Neck hug",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x003",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Bookstore date vs Late-night diner date",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x004",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Flirty teasing vs Sweet sincerity",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x005",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Holding hands walking vs Arm around waist",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x006",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Handwritten love note vs Surprise late-night playlist",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x007",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rainy shared umbrella vs Cozy shared blanket",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x008",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Voice note goodnight vs Long midnight call",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x009",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sharp dressed up date vs Hoodies & takeout date",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x010",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Bold first move vs Subtle lingering eye contact",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x011",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dancing close at a party vs Sneaking out early together",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x012",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playful smirk vs Warm open laugh",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x013",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Coffee first date vs Evening drinks/mocktails first date",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x014",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Stealing their oversized hoodie vs Lending your favorite jacket",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x015",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Slow dance in kitchen vs Car-hood stargazing",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x016",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Compliments on looks vs Compliments on mind",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x017",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Kiss under fireworks vs Kiss in cozy elevator",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x018",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Witty banter over text vs Quiet tension in person",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x019",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Morning cuddles vs Midnight pillow talks",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x020",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Surprise flowers vs Surprise favorite takeout",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x021",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Public affection vs Secret private touches",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x022",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Romantic road trip vs Cabin snowed-in weekend",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x023",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Smooth charming confidence vs Adorable shy nervousness",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x024",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Shared dessert one spoon vs Street-food date hopping",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x025",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hair tucked behind ear vs Chin lifted gently",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x026",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spontaneous date tonight vs Planned dream Friday",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x027",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Scent you remember forever vs Voice tone that melts you",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x028",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long tight airport hug vs Breathless welcome-home kiss",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x029",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing argument vs Instant soft agreement",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x030",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Matching vibe completely vs Opposites attracting",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x031",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Eye contact across crowded room vs Whisper right next to ear",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x032",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sunset beach walk vs Neon city night walk",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x033",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Cheek kiss mid-laugh vs Slow lingering goodbye kiss",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x034",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Cooking pasta together vs Ordering sushi in pajamas",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x035",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Private couple inside jokes vs Hyping each other loudly",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x036",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Escape room date vs Museum hand-holding date",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x037",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Velvet low voice vs Warm bright laugh",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x038",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Early morning coffee in bed vs 3 a.m. rooftop talks",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x039",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Subtle thumb rub on hand vs Fingers locked tight",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x040",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Romantic poetry vs Playful roasting",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x041",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Polaroid booth kiss vs Candid sunset photo",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x042",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "First date spark vs Three-year deep comfort",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x043",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Slow morning stretches together vs Midnight drive with windows down",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x044",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Calling “just to hear your voice” vs Surprising at their door",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x045",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Warm hug from behind vs Pulling close by the jacket",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x046",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Shared headphones on train vs Singing terribly on highway",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x047",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dim candlelight dinner vs Fairground neon lights",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x048",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Heartfelt birthday letter vs Spontaneous weekend getaway",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x049",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Calm steady energy vs Electric unpredictable charm",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x050",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playful shoulder bump vs Long unblinking smile",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x051",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Romantic autumn walk vs Summer midnight swim",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x052",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sweet “text me when safe” vs “Stay ten more minutes”",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x053",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Soft forehead rest together vs Cheek-to-cheek slow sway",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x054",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Flirting with eyes only vs Flirting with sharp puns",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x055",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Making breakfast together vs Splitting late-night gelato",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x056",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest clear intentions vs Playful chase",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x057",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Secret admirer notes vs Bold direct confession",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x058",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Cozy bookstore corner vs Empty movie theater back row",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x059",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Warm flannel shirt vs Crisp tailored blazer",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x060",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Velvet R&B playlist vs Classic acoustic love songs",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x061",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Midnight ferry breeze vs Rain-soaked streetlamp glow",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x062",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sitting side-by-side in booth vs Sitting across locking eyes",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x063",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Soft kiss on knuckles vs Warm kiss on temple",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x064",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playful chase in rain vs Warm towel wrap after",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x065",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sweet morning voice vs Husky midnight voice",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x066",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Double-texting shamelessly vs Waiting coolly",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x067",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Caring protective gesture vs Fierce cheerleader support",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x068",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Unexpected bouquet vs Handwritten sticky notes around room",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x069",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Lazy Sunday morning in bed vs Wild Friday out dancing",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x070",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Candid laughter vs Smoldering candid glance",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x071",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spontaneous slow dance on street vs Living room blanket fort",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x072",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sharing secret dreams vs Sharing childhood embarrassments",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x073",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Warm vanilla scent vs Crisp cedarwood scent",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x074",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "First crush innocence vs Grown confident chemistry",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x075",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Soft whisper “missed you” vs Tight wordless squeeze",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x076",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playful dare night vs Deep two-hour confession walk",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x077",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Holding onto their arm walking vs Hand tucked in their pocket",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x078",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Loyal best-friend bond first vs Strangers-to-lovers whirlwind",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x079",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Surprise picnic vs Rooftop stargazing blanket",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x080",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing eyebrow raise vs Warm crinkly-eye smile",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x081",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Quiet cabin snow vs Breezy coastal porch",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x082",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sharing one scarf vs Sharing one oversized coat",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x083",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Saying “you look stunning” vs Saying “nobody gets me like you”",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x084",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Warm tea together at dawn vs Cold ice cream at midnight",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x085",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Soft touch on lower back vs Gentle tuck of hair",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x086",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Unplanned hour talking in parked car vs Fancy three-course dinner",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x087",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Boldly asking for a kiss vs Slowly leaning in half-way",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x088",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Keeping early dating secret vs Telling best friends minute one",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x089",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dancing terribly together vs Watching sunset in quiet comfort",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x090",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest awkward charm vs Polished movie smoothness",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x091",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long lingering eye contact vs Quick sneaky wink",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x092",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Being pursued smoothly vs Doing the smooth chasing",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x093",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sweet memory lane vs Wild bucket-list future",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x094",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Cozy rainy movie marathon vs Midnight karaoke duet",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x095",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Handwritten postcard from trips vs Live video call from airports",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x096",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Gentle honesty vs Playful suspense",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x097",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Soft laugh against your shoulder vs Deep sigh of relief together",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x098",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Morning sunshine face vs Candlelight glow",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x099",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "One unforgettable kiss vs A hundred tiny daily touches",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-easy-nonveg-prompt-x100",
+    "game": "this-or-that",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Falling slowly over months vs Falling all in one night",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x001",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Brutal honesty vs Gentle white lie",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x002",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always early 15m vs Fashionably late 15m",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x003",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Save every rupee/dollar vs Enjoy spontaneous treats",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x004",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Small tight circle of 4 vs Huge network of 50",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x005",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Know the ending early vs Enjoy total surprise",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x006",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Forgive easily vs Never forget cleanly",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x007",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Work solo quietly vs Lead loud brainstorms",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x008",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Clean room daily vs Organized chaos desk",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x009",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Plan six months ahead vs Wing it Saturday morning",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x010",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Confront immediately vs Cool down 24 hours first",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x011",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Give advice only when asked vs Jump in to help fast",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x012",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keep secrets locked forever vs Process aloud with bestie",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x013",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never lose your keys vs Never miss an alarm",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x014",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Cold shower wake-up vs Three cups of coffee",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x015",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Cook from strict recipe vs Chaos improvise spices",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x016",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Speak up in meetings vs Fix quietly after",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x017",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Travel light backpack vs Overpack for every scenario",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x018",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Read terms briefly vs Click agree immediately",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x019",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Competitive Monopoly vs Cooperative escape room",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x020",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Save screenshots as receipts vs Let drama pass unwritten",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x021",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Delete old photos cleanly vs Keep 40,000 cluttered pics",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x022",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Eat left-over curry vs Fresh boring sandwich",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x023",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Admit being wrong quickly vs Debate playfully till proven",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x024",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pay split down to cents vs Round up casually",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x025",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Mute noisy chats vs Leave groups openly",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x026",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Try weird mystery dish vs Stick to safe favorite",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x027",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Deep clean at midnight vs Clean lazily Sunday afternoon",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x028",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keep cash wallet vs Tap phone everywhere",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x029",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Watch scary movies solo vs Only with five friends",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x030",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Book aisle emergency row vs Cozy window nap corner",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x031",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Tell friends honest outfit critique vs Hype them unconditionally",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x032",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Learn from books vs Learn by breaking things",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x033",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Strict budget spreadsheet vs Vibes-based banking",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x034",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Fix broken gear yourself vs Call expert day one",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x035",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Rewatch comfort sitcoms vs Hunt brand new indie films",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x036",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Text “call me?” vs Just dial straight away",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x037",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Hold petty game scores vs Forget scores next morning",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x038",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Work four 10h days vs Five relaxed 8h days",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x039",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live in walkable noisy city vs Peaceful quiet suburb",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x040",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be overly polite to rude people vs Shut them down crisp",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x041",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Carry umbrella always vs Gamble against grey clouds",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x042",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keep 100 unread emails vs Inbox zero obsessive",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x043",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Shop online midnight vs Try clothes in store",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x044",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Eat slowly savoring vs Finish plate in five minutes",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x045",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Ask strangers directions vs Stare at spinning phone map",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x046",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keep personal journal vs Brain-dump voice memos",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x047",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Stay loyal to favorite spot vs Hunt new hidden gems",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x048",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Play safe strategy vs All-in high-risk gamble",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x049",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Arrive dressed overdressed vs Arrive slightly underdressed",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x050",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never procrastinate vs Pull off clutch 11th-hour miracles",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x051",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Truth that stings vs Comforting distraction",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x052",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Take blame for team vs Expose slackers cleanly",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x053",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Speak bluntly vs Wrap feedback in velvet",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x054",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spend bonus on travel vs Invest every cent quietly",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x055",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Stay awake driving on road trip vs Dj passenger duties",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x056",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Share food happily vs Guard your plate fiercely",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x057",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember names instantly vs Remember random trivia instantly",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x058",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live without AC/heating vs Live without hot showers",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x059",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Zero social media vs Flip phone only",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x060",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Public speaking to 300 vs Solo karaoke to friends",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x061",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always apologize first vs Wait until both cool down",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x062",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sleep 5h energized vs Need strict 9h minimum",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x063",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keep old friend hoodies vs Donate unused closet yearly",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x064",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Watch spoilers to chill vs Guard spoiler walls ruthlessly",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x065",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Eat salty snacks only vs Sweet desserts only",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x066",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Visit 20 cities rapidly vs Live one full month in one city",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x067",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never get traffic vs Never wait in line",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x068",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Cook Sunday meal prep vs Order fresh nightly",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x069",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keep promises even when tired vs Reschedule honestly early",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x070",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Trust intuition fast vs Demand three spreadsheets",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x071",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Argue logic vs Argue empathy",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x072",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Collect experiences vs Collect cozy home things",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x073",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Work remotely from mountains vs Office banter with team",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x074",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Take cold plunge daily vs Sauna sweat daily",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x075",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Laugh during awkwardness vs Stay stone-faced serious",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x076",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never lose wallet vs Never break phone screen",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x077",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Early flight 6 a.m. vs Red-eye midnight flight",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x078",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Speak two languages fluently vs Speak five conversationally",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x079",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Give handmade gifts vs Give exact wishlist items",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x080",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be invisible in crowds vs Light up every room",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x081",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Host chaotic dinner party vs Be punctual tidy guest",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x082",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keep spare charger everywhere vs Live dangerously on 8% battery",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x083",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Tell funny stories slightly embellished vs 100% dry accuracy",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x084",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Read non-fiction vs Dive into fantasy worlds",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x085",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keep peace quietly vs Spark healthy debate",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x086",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Pay more for convenience vs DIY grind to save",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x087",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Track steps daily vs Move purely for mood",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x088",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Morning run vs Midnight stretch",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x089",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always ask “why?” vs Always ask “how?”",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x090",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live near ocean breeze vs Live near snow peaks",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x091",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keep old nostalgic notes vs Minimalist clean drawers",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x092",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Celebrate quietly with cake vs Loud surprise party",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x093",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be trusted confidant vs Be hilarious life of party",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x094",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Try standup comedy once vs Skydive once",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x095",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Fix sleep schedule vs Embrace chaotic creativity",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x096",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Take scenic detour vs Shortest fastest route",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x097",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Stay curious forever vs Stay unshakeably calm",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x098",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never burn toast vs Always catch elevator doors",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x099",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Own less stuff vs Keep every useful tool",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-veg-prompt-x100",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Laugh hard daily vs Sleep deep nightly",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x001",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Friends-to-lovers vs Strangers-to-lovers",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x002",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Texting smooth vs In-person electric",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x003",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Kiss on first date vs Wait till third date",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x004",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dated ex again vs Dated friend’s sibling",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x005",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Bold confession vs Slow mutual flirting",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x006",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Chemistry off the charts vs Effortless calm harmony",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x007",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Passionate make-up vs Zero-fight peace",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x008",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Know every past ex vs Clean slate mystery",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x009",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Jealous slightly vs Completely unbothered always",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x010",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Long distance for right person vs Local casual comfort",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x011",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Ghost politely vs Brutal coffee breakup",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x012",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Caught sneaking out vs Caught sneaking in",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x013",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Flirt first Shamelessly vs Wait till they chase",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x014",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Overshare feelings week two vs Stay guarded month three",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x015",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Bad boy/girl thrill vs Golden retriever sweetheart",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x016",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Romantic chaos vs Predictable Sunday mornings",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x017",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Read their unlocked phone vs Keep total mystery",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x018",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "PDA everywhere vs Private affection only",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x019",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "One unforgettable summer fling vs Steady two-year match",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x020",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hot voice vs Hypnotic eyes",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x021",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spicy banter at dinner vs Whispering in the car",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x022",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Take them home to friends vs Keep relationship lowkey first",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x023",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Forget anniversary once vs Call wrong name once",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x024",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess first and blush vs Hide crush forever",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x025",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dating app luck vs Real-life meet-cute",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x026",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Stay friends with ex vs Clean no-contact block",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x027",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spontaneous midnight drive vs Planned luxury dinner",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x028",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Love letter in pocket vs Cheeky voice memo",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x029",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Make out in rain vs Make out in elevator",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x030",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Partner who dances vs Partner who cooks",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x031",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Show affection with gifts vs Show affection with touch",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x032",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Play hard to get vs Transparent enthusiasm",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x033",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Slight age gap older vs Exact same age",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x034",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Flirt with eyes vs Flirt with playful teasing",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x035",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Breakup closure talk vs Clean silent exit",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x036",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rebound distraction vs Solo healing months",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x037",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "First love nostalgia vs Grown mature passion",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x038",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date extrovert charm vs Date quiet magnetic introvert",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x039",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Love at first sight vs Growing fond over months",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x040",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Double-date with friends vs Strictly solo dates",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x041",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Slow neck kiss vs Sudden tight hug",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x042",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Share location casually vs Keep privacy sacred",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x043",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest “not feeling a spark” vs Fade out slowly",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x044",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Keep ex’s hoodie vs Return everything day after",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x045",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Steamy movie night vs Deep 3 a.m. trauma talk",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x046",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confident swagger vs Quiet gentle attentiveness",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x047",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Ask “what are we?” early vs Let vibe define itself",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x048",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Meet parents month three vs Wait full year",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x049",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Flirting in public vs Restraint till door locks",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x050",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Apologize mid-argument vs Cool off separately first",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x051",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wild vacation romance vs Home-city weekend love",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x052",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Great kisser terrible texter vs Smooth texter awkward kisser",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x053",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Tease until they blush vs Compliment until they melt",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x054",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Late-night diner pancakes vs Rooftop cocktails",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x055",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Take candid selfies together vs Keep off Instagram completely",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x056",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Second chance after mistake vs Zero strikes rule",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x057",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Share one tiny apartment early vs Keep two places longer",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x058",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Romantic tension with rival vs Safe sweet friendship turn",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x059",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Cuddling asleep vs Tangled late-night talking",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x060",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wink across crowded room vs Hand squeeze under table",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x061",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Read body language fast vs Ask directly out loud",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x062",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wear subtle perfume vs Crisp cologne/fresh linen",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x063",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Partner who argues passionately vs Partner who shuts down",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x064",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Laugh mid-kiss vs Dead serious intense kiss",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x065",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Surprise airport pickup vs Surprise lunch drop-off",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x066",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dated opposite type vs Dated exact mirror",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x067",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Stay till sunrise vs Slip out before dawn",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x068",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Secret workplace crush vs Mutual friend setup",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x069",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Deep intense gaze vs Bright infectious grin",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x070",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Slow burn for weeks vs Sparks within twenty minutes",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x071",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest flaw talk vs Smooth diplomatic compliment",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x072",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Give second key early vs Wait until moving in",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x073",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be someone’s safe harbor vs Be someone’s thrilling muse",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x074",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Text “miss you” first vs Wait for them to cave",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x075",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Keep spicy memories private vs Spill anonymized to bestie",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x076",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playful biting lip vs Soft cheek stroke",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x077",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Romantic balcony view vs Neon dive-bar booth",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x078",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hear “you’re trouble” vs Hear “I feel safe with you”",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x079",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dance close till last song vs Leave party early together",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x080",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Brutal dating truth vs Hopeful daydream",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x081",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Fast spark burnout vs Steady enduring warmth",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x082",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Bold pickup line vs Quiet genuine curiosity",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x083",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Share secrets in dark vs Over morning coffee",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x084",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Protect heart strictly vs Dive headfirst again",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x085",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sweet morning forehead kiss vs Deep midnight kiss",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x086",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Partner who challenges you vs Partner who pampers you",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x087",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Love notes in suitcase vs Goodnight voice calls",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x088",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Flirty dare game vs Honest truth session",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x089",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Unplanned kiss in kitchen vs Cinema back-row kiss",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x090",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Know they like you day one vs Enjoy mystery week one",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x091",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be desired widely vs Cherished deeply by one",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x092",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Trust fast until burned vs Earn trust slowly",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x093",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sweet domestic errands vs Wild weekend escapes",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x094",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Speak love openly vs Show it silently",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x095",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Passionate reunion vs Clean fresh start",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x096",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Heart racing tension vs Deep steady breathing together",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x097",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Forget past exes completely vs Learn kindly from each",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x098",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Say what you crave vs Hint until they guess",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x099",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choose chemistry vs Choose compatibility",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-medium-nonveg-prompt-x100",
+    "game": "this-or-that",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Fall in love right now vs Wait for perfect timing",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x001",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Painful truth today vs Comforting illusion forever",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x002",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Respected by thousands vs Understood deeply by two",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x003",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Forgive without apology vs Hold clean firm boundaries",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x004",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Wild uncertain dream vs Safe peaceful routine",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x005",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Fix the past cleanly vs Meet the future bravely",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x006",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Speak alone against crowd vs Keep group harmony",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x007",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Carry burden silently vs Share vulnerability openly",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x008",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Loyalty to old roots vs Growth in unknown city",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x009",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Know when life pivots vs Walk completely surprised",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x010",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Lose money to save pride vs Swallow pride to save bond",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x011",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Brutal self-awareness vs Peaceful self-acceptance",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x012",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Regret trying boldly vs Regret never starting",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x013",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Protect friend from self vs Respect their right to fail",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x014",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choose peace over winning vs Fight for exact fairness",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x015",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be remembered fondly vs Change history anonymously",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x016",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Heal childhood wound vs Gain massive career leap",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x017",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Trust again after hurt vs Guard heart forever",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x018",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "End fading bond cleanly vs Hold on out of history",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x019",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always know others’ motives vs Always speak your truth",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x020",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sacrifice comfort for freedom vs Freedom for security",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x021",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Face biggest fear once vs Live comfortable around it",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x022",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be the strong rock always vs Be allowed to fall apart",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x023",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Give second chances freely vs Draw unbreakable lines",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x024",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Outgrow everyone gently vs Stay familiar forever",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x025",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Admit “I was wrong” fast vs Explain full context first",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x026",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Burn out chasing greatness vs Coast peacefully happily",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x027",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keep promise at huge cost vs Break promise gently",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x028",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be deeply loved vs Be deeply admired",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x029",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live completely authentic vs Blend smoothly everywhere",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x030",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Forget worst mistake vs Keep hard-won wisdom",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x031",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Help stranger silently vs Credit close friend publicly",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x032",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live short thrilling flame vs Long gentle warmth",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x033",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choose career calling vs Choose hometown family",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x034",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never feel envy vs Never feel regret",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x035",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Confront parent honestly vs Keep holiday peace",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x036",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Build unbreakable self-trust vs Earn instant public praise",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x037",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Walk away early vs Fight till last ember",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x038",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Cry openly with friends vs Process privately at night",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x039",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live zero regrets vs Live zero fears",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x040",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Take hard honest feedback vs Give gentle tough truth",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x041",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Erase one old wound vs Double current joy",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x042",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Start over from zero vs Fix cracked foundation",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x043",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always be the giver vs Learn to receive grace",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x044",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keep quiet dignity vs Demand public apology",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x045",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Believe people change vs Believe patterns repeat",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x046",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Value freedom highest vs Value belonging highest",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x047",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Spend last year traveling vs Surrounded at home",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x048",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Protect innocence vs Gain sharp wisdom",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x049",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Forgive yourself first vs Seek forgiveness first",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x050",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Speak truth gently vs Hold silence mercifully",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x051",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Chase meaning vs Chase happiness",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x052",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Love fiercely knowing loss vs Guard gently solo",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x053",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Accept ambiguity vs Demand black-and-white answers",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x054",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be patient for decades vs Risk all tomorrow",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x055",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Trust gut instinct vs Trust hard evidence",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x056",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Leave legacy of art vs Leave legacy of kindness",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x057",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Carry grief openly vs Honor joy fiercely",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x058",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Stay curious in pain vs Seek numb comfort",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x059",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Lead imperfectly vs Wait on sidelines cleanly",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x060",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Let people misunderstand vs Exhaust yourself explaining",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x061",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choose growth discomfort vs Familiar ache",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x062",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Save one relationship vs Save ten casual ties",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x063",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Own flaws proudly vs Polish image endlessly",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x064",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live slower deliberately vs Hustle relentlessly",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x065",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Speak up for absent friend vs Stay neutral safe",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x066",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Accept unchangeable past vs Fight for better future",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x067",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Give grace to younger self vs Push current self harder",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x068",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Cherish small Tuesdays vs Wait for giant milestones",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x069",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keep sacred privacy vs Share raw testimony",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x070",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Break generational habits vs Honor old traditions",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x071",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Ask for help early vs Struggle heroically solo",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x072",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "End chapter neatly vs Walk away mid-sentence",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x073",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live light unattached vs Put deep roots down",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x074",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Measure life by love given vs Challenges overcome",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x075",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Hold soft heart in hard world vs Wear steel armor",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x076",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Never betray yourself vs Never disappoint parents",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x077",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Know exact purpose vs Enjoy endless curiosity",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x078",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Heal family quietly vs Build chosen family loudly",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x079",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Listen twice as much vs Speak twice as boldly",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x080",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choose fairness always vs Choose mercy always",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x081",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be brave when shaking vs Wait till fearless",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x082",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Leave room better than found vs Protect personal peace",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x083",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Value truth over loyalty vs Loyalty over truth",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x084",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Trust timing vs Force momentum",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x085",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keep promises to yourself vs Promises to strangers",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x086",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Release control vs Tighten every plan",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x087",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Celebrate friends’ wins vs Comfort friends’ losses",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x088",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Stay soft after betrayal vs Stay sharp guarded",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x089",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Embrace aging gracefully vs Chase eternal youth",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x090",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Take blame calmly vs Defend honor loudly",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x091",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be known as kind vs Be known as brilliant",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x092",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live intentionally daily vs Drift joyfully spontaneously",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x093",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Forgive an enemy vs Reconcile with a friend",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x094",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Let go of approval vs Seek honest mirror",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x095",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Write your own rules vs Master existing craft",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x096",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Stay grounded in triumph vs Hopeful in storm",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x097",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be fully seen once vs Polished forever",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x098",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Love without scorekeeping vs Fair equal splits",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x099",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Sleep with clear conscience vs Wake with big ambition",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-veg-prompt-x100",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Choose peace tonight vs Win argument tomorrow",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x001",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Breathtaking short passion vs Gentle fifty-year warmth",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x002",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Know partner’s every secret vs Keep sacred privacy",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x003",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess to best friend vs Guard bond forever",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x004",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Love more deeply vs Be loved more fiercely",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x005",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Walk away over timing vs Uproot life for love",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x006",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Forgive once cleanly vs End immediately always",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x007",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Emotional safety vs Electric magnetic spark",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x008",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Stay single five years vs Settle at 80% match",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x009",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Brutal breakup honesty vs Gentle soft fade",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x010",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be the one who left vs Be the one left behind",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x011",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Total transparency vs Playful private mystery",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x012",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Trust blindly once vs Doubt cautiously always",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x013",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rebuild after crack vs Start brand new elsewhere",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x014",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Say what hurts immediately vs Wait till calm",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x015",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choose wild passion vs Calm nervous-system peace",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x016",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Admit falling out of love vs Try six more months",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x017",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Keep ex completely blocked vs Stay distant civil",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x018",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reveal biggest insecurity early vs Guard until safe",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x019",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Take massive romantic risk vs Protect bruised heart",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x020",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Love without guarantee vs Hold one foot out",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x021",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Tell friend partner cheats vs Wait for smoking gun",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x022",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Heal alone before dating vs Heal alongside right partner",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x023",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be desired by many vs Cherished completely by one",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x024",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "End toxic comfort today vs Survive another season",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x025",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Ask directly “what do you want?” vs Watch actions silently",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x026",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sacrifice career city for love vs Choose ambition cleanly",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x027",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Let partner see you cry vs Lock bathroom door",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x028",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choose deep soul talk vs Intense physical closeness",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x029",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Forgive emotional slip vs Forgive one physical slip",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x030",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wait years for right love vs Enjoy seasonal chapters",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x031",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Admit jealousy honestly vs Pretend cool indifference",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x032",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Leave half-hearted love fast vs Communicate patiently twice",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x033",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Keep past lovers private vs Share full history openly",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x034",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Risk heart shattering vs Wear impenetrable armor",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x035",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Fall for potential vs Judge strictly present reality",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x036",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Stay loyal through distance vs Release each other free",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x037",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Tell ex “thank you” vs Burn memories cleanly",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x038",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choose someone who heals you vs Someone who thrills you",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x039",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Accept partner’s past fully vs Struggle quietly comparing",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x040",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Speak raw desire aloud vs Wait for partner to guess",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x041",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Value fierce loyalty vs Value playful daily sparks",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x042",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Walk out at disrespect one vs Discuss boundary calmly",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x043",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Share phone passcodes vs Trust without checking",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x044",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Grieve lost future cleanly vs Reconnect years later",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x045",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Love softly without ego vs Protect pride fiercely",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x046",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Pick calm Sunday partner vs Chaotic adventure partner",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x047",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be honest about losing spark vs Fake warmth politely",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x048",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choose truth in intimacy vs Flattering white lies",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x049",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Open heart after betrayal vs Take decade to trust",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x050",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Say “I miss you” first vs Let silence speak",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x051",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Love someone completely flawed vs Wait for unicorn",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x052",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Leave comfort for calling vs Build home together",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x053",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Stay vulnerable mid-conflict vs Shut down quietly",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x054",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Prioritize partner’s peace vs Prioritize personal space",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x055",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be unforgettable plot twist vs Forever steady anchor",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x056",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Heal trauma solo vs Grow through honest partnership",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x057",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choose mutual respect vs Wild butterflies",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x058",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Speak needs without guilt vs Minimize needs to please",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x059",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "End ambiguous bond tonight vs Float one more month",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x060",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Trust actions over words vs Believe heartfelt apologies",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x061",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Let partner chase dreams far vs Ask to build together",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x062",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Keep secret heartbreak private vs Lean on close friends",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x063",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Love with zero scorekeeping vs Expect equal effort always",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x064",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Accept unreturned love gently vs Keep fighting for spark",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x065",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Value deep emotional intimacy vs Electric physical magnetism",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x066",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Know how bond ends vs Dive in joyfully blind",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x067",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Admit being selfish in love vs Carry guilt silently",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x068",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Walk away smiling kindly vs Leave doors slammed shut",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x069",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choose honest incompatibility vs Comfortable denial",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x070",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be fully seen in darkness vs Stay effortlessly polished",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x071",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Trust again boldly vs Keep careful distance",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x072",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Tell partner every fear vs Shelter partner from worry",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x073",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Love fiercely today vs Hedge bets for tomorrow",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x074",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Forgive careless hurt vs Cut off disrespect fast",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x075",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Build calm slow roots vs Chase wild lightning strikes",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x076",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Say “I need you” vs Say “I’ve got this myself”",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x077",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Keep independence intact vs Merge lives seamlessly",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x078",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choose partner who listens vs Partner who surprises",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x079",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Face hard money/values talk early vs Enjoy honeymoon haze",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x080",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Value tender touch vs Value intense passion",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x081",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be brave first to say love vs Wait to hear it first",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x082",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Let past go completely vs Keep fond bittersweet memories",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x083",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Accept human flaws vs Expect constant perfection",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x084",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Pick steady kindness vs Magnetic unpredictability",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x085",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Grow together through storms vs Part ways peacefully",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x086",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Love without fear vs Live without attachments",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x087",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choose deep vulnerability vs Cool mysterious charm",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x088",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Protect sacred couple space vs Blend seamlessly in group",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x089",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Speak hard honesty gently vs Avoid hurting feelings",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x090",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Cherish quiet loyalty vs Grand cinematic gestures",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x091",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Love completely unguarded vs Guard 10% always",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x092",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Start fresh after heartbreak vs Take five healing years",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x093",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Value fidelity in thoughts vs Fidelity in actions",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x094",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choose shared laughter vs Intense eye contact",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x095",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "End gracefully vs Fight desperately",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x096",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Know your worth fiercely vs Compromise softly",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x097",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Love with open palms vs Hold tight terrified",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x098",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Choose peace with right person vs Thrill with wrong one",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x099",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Say every truth before sleep vs Wait for calm morning",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-hard-nonveg-prompt-x100",
+    "game": "this-or-that",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Believe real love feels safe vs Believe love stays wild",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x001",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Slow breathless teasing vs Sudden reckless passion",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x002",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Make out in warm rain vs Make out against locked door",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x003",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Husky midnight whisper vs Playful breathless laugh",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x004",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Surprise hotel weekend vs Spontaneous midnight drive",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x005",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Eyes locked across room vs Hands pulling waist close",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x006",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Blindfold surprise vs Silk scarf playful restraint",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x007",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Lights completely off vs Warm flickering candles",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x008",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Morning neck kisses vs Midnight kitchen counter",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x009",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Skinny-dipping under stars vs Steamy private rooftop soak",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x010",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Tease verbally for an hour vs Kiss speechless minute one",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x011",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Caught in parked car vs Caught sneaking out at dawn",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x012",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Bold “come over now” text vs Showing up at door with wine",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x013",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Slow dance in underwear/tees vs Dressed up sharp out dancing",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x014",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Whisper bold secrets in public vs Keep totally calm till home",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x015",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playful bite on lower lip vs Slow fingers through hair",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x016",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Secret vacation fling vs Roleplay strangers at a hotel bar",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x017",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Cinema back-row kisses vs Elevator door-close kisses",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x018",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Bold confidence that commands room vs Quiet wicked smirk",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x019",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Whipped cream / chocolate taste game vs Ice-cube tease",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x020",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Messy 5 a.m. hair & borrowed shirt vs Flawless midnight glamour",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x021",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Pulling partner onto lap vs Pinning against bookshelf gently",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x022",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Leaving subtle collar mark vs Writing cheeky note in pocket",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x023",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Two-day weekend locked indoors vs Chaotic wild party escape",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x024",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Honest wild fantasy confession vs Live cheeky truth-or-dare",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x025",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Tracing slow patterns on spine vs Holding chin firmly gently",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x026",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spicy voice note at work vs Flirty wink across family dinner",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x027",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Breathless panting laugh vs Silent smoldering stare",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x028",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Stamina till sunrise vs Quick electric hallway ambush",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x029",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wild enemies-to-lovers week vs Friends-crossing-line midnight",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x030",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Tasting strawberries blindfolded vs Guessing whispered words",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x031",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Pulling partner in by belt/collar vs Lifting effortlessly off feet",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x032",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "One tiny shared bed “strictly to sleep” vs Two-person hammock",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x033",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dangerous charm vs Innocent face with wicked streak",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x034",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Secret bathroom kiss at wedding vs Rooftop pool trespass",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x035",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spicy polaroids locked in vault vs Zero trace pure memory",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x036",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Groan softly against neck vs Whisper “don’t stop”",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x037",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wearing nothing beneath oversized trench vs Sharp suit no tie",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x038",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spontaneous 3 a.m. kiss waking up vs Slow lazy Sunday morning",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x039",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Trading naughty riddles at bar vs Leaving tab early breathless",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x040",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hard passionate grip vs Feather-light teasing fingertips",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x041",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Seducing someone with cooking vs Seducing with one playlist",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x042",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Breaking “no friends” rule vs Breaking “no exes” rule",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x043",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playful slap/spank dare vs Slow breathless lap-sit",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x044",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Steamy bathroom mirror notes vs Midnight balcony breeze",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x045",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Unbuttoning collar slowly vs Tugging jacket straight off",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x046",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wild carnival kiss vs Masquerade ball mystery kiss",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x047",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Keeping neighbors guessing vs Whispering quiet in dark",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x048",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Initiating completely out of nowhere vs Building tension all day",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x049",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sharing bath by candlelight vs Stormy tent wrapped tight",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x050",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Saying “you’re mine tonight” vs Saying “show me”",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x051",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spicy dare that actually happens vs Truth that stuns table",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x052",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Chasing lips slowly vs Claiming immediately",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x053",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sweet in daylight bold at night vs Shameless flirty always",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x054",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hot coffee spilled laughing vs Wine/mocktail kissed off lips",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x055",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sweatshirt stolen next morning vs Perfume lingering three days",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x056",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Bold eye-contact staring contest vs Truth roulette spin",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x057",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Stranded airport hotel storm vs Power-outage candle night",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x058",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Gentle hair tug vs Tight waist pull",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x059",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Sizzling suspense before touch vs Zero hesitation dive",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x060",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Cheeky under-table foot brush vs Whispered dare at dinner",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x061",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Passionate wall kiss vs Tangled couch marathon",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x062",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Leaving party without saying bye vs Dramatic hand-in-hand exit",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x063",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confessing wildest dream vs Testing wildest bluff",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x064",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Morning sunlight sheets vs Neon city skyline window",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x065",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Fast racing heartbeat vs Deep shaky exhale",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x066",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playful power switch vs Smooth steady lead",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x067",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dancing way too close vs Slow swaying in silence",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x068",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Risky hallway kiss near friends vs Locked bedroom peace",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x069",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spicy text during boring meeting vs Bold voice call in car",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x070",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hot breath against collarbone vs Soft nibble on earlobe",
+    "is_reserve": 0
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x071",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Keeping wild scorecard private vs Bragging playfully to partner",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x072",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Slow strip-trivia game vs Bold forfeit spin",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x073",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Rain-soaked t-shirt hug vs Warm fireplace bare feet",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x074",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Seductive jazz/R&B groove vs Heart-pounding bass beat",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x075",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Unexpected kiss mid-joke vs Lingering kiss after “goodbye”",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x076",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Testing partner’s self-control vs Giving in instantly",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x077",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Writing a secret desire on paper vs Whispering it live",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x078",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Midnight balcony blanket vs Luxury hotel tub",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x079",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Cheeky grin after wild night vs Innocent morning coffee face",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x080",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wild reckless summer trip vs Cozy snowed-in wild weekend",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x081",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing thighs under table vs Interlocking fingers fiercely",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x082",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Saying “lock the door” vs Saying “come closer”",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x083",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Thrilling taboo tension vs Unapologetic open heat",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x084",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Breathless 4 a.m. giggles vs Tangled exhausted silence",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x085",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Bold dare won cleanly vs Bluff called shamelessly",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x086",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Hands wandering under sweater vs Lips grazing jawline",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x087",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Spontaneous night drive detour vs Planned romantic suite",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x088",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Unfiltered dirty-funny banter vs Smooth cinematic intensity",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x089",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Teasing “catch me” chase vs Instant surrender smile",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x090",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Soft whisper “say my name” vs Quiet smirk watching them melt",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x091",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Reckless impulse kiss vs Calculated slow-burn trap",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x092",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Wild chemistry from second one vs Slow fuse blowing sky-high",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x093",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Memorable scar-free thrill vs Deep lingering afterglow",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x094",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Dancing on kitchen floor midnight vs Sprawled across rug",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x095",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Two glasses spilled forgotten vs Cold breakfast eaten noon",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x096",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Eyes dark with mischief vs Smile wickedly bright",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x097",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Playing safe till midnight vs Throwing rulebook out window",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x098",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "One fearless bold night vs Ten shy missed chances",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x099",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Pulling them back by wrist vs Letting them pull you in",
+    "is_reserve": 1
+  },
+  {
+    "id": "this-or-that-wild-nonveg-prompt-x100",
+    "game": "this-or-that",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Leaving completely breathless vs Wanting just five more minutes",
+    "is_reserve": 1
+  }
+]

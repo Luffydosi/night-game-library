@@ -1,0 +1,6302 @@
+[
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x001",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What is my absolute favorite comfort meal when I am exhausted?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x002",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which city or country tops my bucket list right now?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x003",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What is my default morning drink order?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x004",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which movie can I quote almost word-for-word?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x005",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What is my biggest irrational tiny fear?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x006",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which season makes me happiest?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x007",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What snack disappears from my desk fastest?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x008",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Am I an early bird or a helpless night owl?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x009",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which school subject did I actually dislike the most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x010",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What is my signature go-to karaoke song?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x011",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which pizza topping do I refuse to order?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x012",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Would I pick mountains, beach, or bustling city for a week off?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x013",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What color makes up half my closet?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x014",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which childhood cartoon was my favorite after school?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x015",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Do I prefer sweet breakfasts or savory breakfasts?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x016",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What hobby do I keep talking about trying next?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x017",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which app steals most of my screen time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x018",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What is my usual iced vs hot drink preference?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x019",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which pet would I adopt tomorrow if space were unlimited?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x020",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What is one chore I weirdly don’t mind doing?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x021",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite weekend treat for Sunday mornings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x022",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite weekend treat for long flights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x023",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite weekend treat for rainy nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x024",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite weekend treat for game nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x025",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite weekend treat for road trips?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x026",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite weekend treat for busy Fridays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x027",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite weekend treat for lazy afternoons?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x028",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite weekend treat for birthdays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x029",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite late-night snack for long flights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x030",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite late-night snack for rainy nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x031",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite late-night snack for game nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x032",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite late-night snack for road trips?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x033",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite late-night snack for busy Fridays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x034",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite late-night snack for lazy afternoons?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x035",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite late-night snack for birthdays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x036",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite late-night snack for Sunday mornings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x037",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite comfort movie for rainy nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x038",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite comfort movie for game nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x039",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite comfort movie for road trips?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x040",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite comfort movie for busy Fridays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x041",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite comfort movie for lazy afternoons?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x042",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite comfort movie for birthdays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x043",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite comfort movie for Sunday mornings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x044",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite comfort movie for long flights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x045",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite board game for game nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x046",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite board game for road trips?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x047",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite board game for busy Fridays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x048",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite board game for lazy afternoons?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x049",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite board game for birthdays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x050",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite board game for Sunday mornings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x051",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite board game for long flights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x052",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite board game for rainy nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x053",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite music genre for road trips?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x054",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite music genre for busy Fridays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x055",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite music genre for lazy afternoons?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x056",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite music genre for birthdays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x057",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite music genre for Sunday mornings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x058",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite music genre for long flights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x059",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite music genre for rainy nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x060",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite music genre for game nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x061",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite road-trip duty for busy Fridays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x062",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite road-trip duty for lazy afternoons?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x063",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite road-trip duty for birthdays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x064",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite road-trip duty for Sunday mornings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x065",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite road-trip duty for long flights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x066",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite road-trip duty for rainy nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x067",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite road-trip duty for game nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x068",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite road-trip duty for road trips?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x069",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite coffee order for lazy afternoons?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x070",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite coffee order for birthdays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x071",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite coffee order for Sunday mornings?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x072",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite coffee order for long flights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x073",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite coffee order for rainy nights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x074",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite coffee order for game nights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x075",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite coffee order for road trips?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x076",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite coffee order for busy Fridays?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x077",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite holiday season for birthdays?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x078",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite holiday season for Sunday mornings?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x079",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite holiday season for long flights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x080",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite holiday season for rainy nights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x081",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite holiday season for game nights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x082",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite holiday season for road trips?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x083",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite holiday season for busy Fridays?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x084",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite holiday season for lazy afternoons?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x085",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite ice cream flavor for Sunday mornings?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x086",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite ice cream flavor for long flights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x087",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite ice cream flavor for rainy nights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x088",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite ice cream flavor for game nights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x089",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite ice cream flavor for road trips?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x090",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite ice cream flavor for busy Fridays?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x091",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite ice cream flavor for lazy afternoons?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x092",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite ice cream flavor for birthdays?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x093",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite rainy-day activity for long flights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x094",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite rainy-day activity for rainy nights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x095",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite rainy-day activity for game nights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x096",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite rainy-day activity for road trips?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x097",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite rainy-day activity for busy Fridays?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x098",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite rainy-day activity for lazy afternoons?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x099",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite rainy-day activity for birthdays?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-veg-prompt-x100",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which of these is my favorite rainy-day activity for Sunday mornings?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x001",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my number-one green flag in someone new?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x002",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What instantly gives me “the ick” on a first date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x003",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Who was my very first celebrity crush?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x004",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Do I fall faster for sharp humor or quiet confidence?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x005",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my ideal low-key Friday date night?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x006",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Would I rather get a handwritten letter or a surprise playlist?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x007",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Am I the type to double-text shamelessly or play it cool?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x008",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What song puts me straight in a romantic mood?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x009",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Do I prefer coffee walks or evening drinks for date one?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x010",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What tiny gesture from someone special melts me immediately?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x011",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Am I oblivious when someone flirts with me or hyper-aware?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x012",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What type of voice tone catches my attention fastest?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x013",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Would I make the first move or wait for a clear hint?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x014",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Which rom-com trope is my secret guilty pleasure?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x015",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Do I prefer PDA hugs or private subtle touches?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x016",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What outfit color do I feel most confident wearing on a date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x017",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Am I a fast texter or a late-night voice-note person?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x018",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Do I get flustered easily when teased by a crush?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x019",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What kind of compliment sticks with me longest?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x020",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Would I rather stargaze on a car hood or slow dance in the kitchen?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x021",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to playful flirting during a first coffee date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x022",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to playful flirting during a crowded party?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x023",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to playful flirting during a rainy walk?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x024",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to playful flirting during midnight texting?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x025",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to playful flirting during a long drive?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x026",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to playful flirting during elevator rides?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x027",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to playful flirting during sunset picnics?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x028",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to playful flirting during movie nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x029",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to first-date awkwardness during a crowded party?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x030",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to first-date awkwardness during a rainy walk?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x031",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to first-date awkwardness during midnight texting?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x032",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to first-date awkwardness during a long drive?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x033",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to first-date awkwardness during elevator rides?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x034",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to first-date awkwardness during sunset picnics?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x035",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to first-date awkwardness during movie nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x036",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to first-date awkwardness during a first coffee date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x037",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to bold openers during a rainy walk?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x038",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to bold openers during midnight texting?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x039",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to bold openers during a long drive?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x040",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to bold openers during elevator rides?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x041",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to bold openers during sunset picnics?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x042",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to bold openers during movie nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x043",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to bold openers during a first coffee date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x044",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to bold openers during a crowded party?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x045",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to eye contact during midnight texting?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x046",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to eye contact during a long drive?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x047",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to eye contact during elevator rides?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x048",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to eye contact during sunset picnics?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x049",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to eye contact during movie nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x050",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to eye contact during a first coffee date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x051",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to eye contact during a crowded party?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x052",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to eye contact during a rainy walk?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x053",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to shared desserts during a long drive?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x054",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to shared desserts during elevator rides?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x055",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to shared desserts during sunset picnics?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x056",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to shared desserts during movie nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x057",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to shared desserts during a first coffee date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x058",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to shared desserts during a crowded party?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x059",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to shared desserts during a rainy walk?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x060",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to shared desserts during midnight texting?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x061",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to late-night calls during elevator rides?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x062",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to late-night calls during sunset picnics?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x063",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to late-night calls during movie nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x064",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to late-night calls during a first coffee date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x065",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to late-night calls during a crowded party?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x066",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to late-night calls during a rainy walk?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x067",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to late-night calls during midnight texting?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x068",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to late-night calls during a long drive?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x069",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to compliments during sunset picnics?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x070",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to compliments during movie nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x071",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to compliments during a first coffee date?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x072",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to compliments during a crowded party?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x073",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to compliments during a rainy walk?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x074",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to compliments during midnight texting?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x075",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to compliments during a long drive?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x076",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to compliments during elevator rides?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x077",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to slow dancing during movie nights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x078",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to slow dancing during a first coffee date?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x079",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to slow dancing during a crowded party?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x080",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to slow dancing during a rainy walk?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x081",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to slow dancing during midnight texting?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x082",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to slow dancing during a long drive?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x083",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to slow dancing during elevator rides?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x084",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to slow dancing during sunset picnics?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x085",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to stealing hoodies during a first coffee date?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x086",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to stealing hoodies during a crowded party?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x087",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to stealing hoodies during a rainy walk?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x088",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to stealing hoodies during midnight texting?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x089",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to stealing hoodies during a long drive?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x090",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to stealing hoodies during elevator rides?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x091",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to stealing hoodies during sunset picnics?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x092",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to stealing hoodies during movie nights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x093",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to holding hands during a crowded party?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x094",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to holding hands during a rainy walk?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x095",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to holding hands during midnight texting?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x096",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to holding hands during a long drive?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x097",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to holding hands during elevator rides?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x098",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to holding hands during sunset picnics?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x099",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to holding hands during movie nights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-easy-nonveg-prompt-x100",
+    "game": "how-well-do-you-know-me",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest reaction to holding hands during a first coffee date?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x001",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What small pet peeve annoys me way more than I admit?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x002",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What was my worst impulse purchase I refuse to regret?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x003",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Who in this group do I text first with random breaking news?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x004",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What bad habit did I definitely inherit from my family?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x005",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What is my go-to excuse when canceling plans to stay home?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x006",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which childhood memory still makes me cringe slightly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x007",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What skill do people assume I have that I mostly improvise?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x008",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What is the longest I have procrastinated on one tiny chore?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x009",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which movie or book changed how I looked at life?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x010",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What do I spend money on without blinking while budgeting everything else?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x011",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually react when genuinely stressed out?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x012",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What is my most underrated hidden talent?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x013",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which city have I visited that I would move back to in a heartbeat?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x014",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What food did I swear I hated until tasting it properly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x015",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What is my favorite Sunday afternoon routine?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x016",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which board game turns me overly competitive?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x017",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What is one rumor or assumption strangers make about me wrongly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x018",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Do I ask for directions or stare stubbornly at maps?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x019",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What gift actually means the most to me?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x020",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which time of day am I sharpest mentally?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x021",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle sudden plan changes when dealing with a chaotic weekend?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x022",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle sudden plan changes when dealing with vacation prep?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x023",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle sudden plan changes when dealing with work stress?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x024",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle sudden plan changes when dealing with family holidays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x025",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle sudden plan changes when dealing with tight deadlines?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x026",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle sudden plan changes when dealing with unexpected guests?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x027",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle sudden plan changes when dealing with long commutes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x028",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle sudden plan changes when dealing with board-game ties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x029",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle splitting group tabs when dealing with vacation prep?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x030",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle splitting group tabs when dealing with work stress?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x031",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle splitting group tabs when dealing with family holidays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x032",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle splitting group tabs when dealing with tight deadlines?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x033",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle splitting group tabs when dealing with unexpected guests?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x034",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle splitting group tabs when dealing with long commutes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x035",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle splitting group tabs when dealing with board-game ties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x036",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle splitting group tabs when dealing with a chaotic weekend?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x037",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle terrible directions when dealing with work stress?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x038",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle terrible directions when dealing with family holidays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x039",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle terrible directions when dealing with tight deadlines?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x040",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle terrible directions when dealing with unexpected guests?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x041",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle terrible directions when dealing with long commutes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x042",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle terrible directions when dealing with board-game ties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x043",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle terrible directions when dealing with a chaotic weekend?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x044",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle terrible directions when dealing with vacation prep?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x045",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle missing alarms when dealing with family holidays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x046",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle missing alarms when dealing with tight deadlines?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x047",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle missing alarms when dealing with unexpected guests?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x048",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle missing alarms when dealing with long commutes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x049",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle missing alarms when dealing with board-game ties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x050",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle missing alarms when dealing with a chaotic weekend?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x051",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle missing alarms when dealing with vacation prep?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x052",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle missing alarms when dealing with work stress?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x053",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle impulse spending when dealing with tight deadlines?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x054",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle impulse spending when dealing with unexpected guests?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x055",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle impulse spending when dealing with long commutes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x056",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle impulse spending when dealing with board-game ties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x057",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle impulse spending when dealing with a chaotic weekend?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x058",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle impulse spending when dealing with vacation prep?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x059",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle impulse spending when dealing with work stress?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x060",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle impulse spending when dealing with family holidays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x061",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle group drama when dealing with unexpected guests?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x062",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle group drama when dealing with long commutes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x063",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle group drama when dealing with board-game ties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x064",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle group drama when dealing with a chaotic weekend?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x065",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle group drama when dealing with vacation prep?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x066",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle group drama when dealing with work stress?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x067",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle group drama when dealing with family holidays?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x068",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle group drama when dealing with tight deadlines?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x069",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle burnt dinners when dealing with long commutes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x070",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle burnt dinners when dealing with board-game ties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x071",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle burnt dinners when dealing with a chaotic weekend?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x072",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle burnt dinners when dealing with vacation prep?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x073",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle burnt dinners when dealing with work stress?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x074",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle burnt dinners when dealing with family holidays?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x075",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle burnt dinners when dealing with tight deadlines?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x076",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle burnt dinners when dealing with unexpected guests?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x077",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle packed airports when dealing with board-game ties?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x078",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle packed airports when dealing with a chaotic weekend?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x079",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle packed airports when dealing with vacation prep?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x080",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle packed airports when dealing with work stress?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x081",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle packed airports when dealing with family holidays?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x082",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle packed airports when dealing with tight deadlines?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x083",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle packed airports when dealing with unexpected guests?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x084",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle packed airports when dealing with long commutes?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x085",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle cold weather when dealing with a chaotic weekend?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x086",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle cold weather when dealing with vacation prep?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x087",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle cold weather when dealing with work stress?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x088",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle cold weather when dealing with family holidays?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x089",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle cold weather when dealing with tight deadlines?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x090",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle cold weather when dealing with unexpected guests?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x091",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle cold weather when dealing with long commutes?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x092",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle cold weather when dealing with board-game ties?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x093",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle noisy rooms when dealing with vacation prep?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x094",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle noisy rooms when dealing with work stress?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x095",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle noisy rooms when dealing with family holidays?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x096",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle noisy rooms when dealing with tight deadlines?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x097",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle noisy rooms when dealing with unexpected guests?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x098",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle noisy rooms when dealing with long commutes?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x099",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle noisy rooms when dealing with board-game ties?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-veg-prompt-x100",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I usually handle noisy rooms when dealing with a chaotic weekend?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x001",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What was my funniest awkward first-date disaster?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x002",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Do I stay civil friends with exes or prefer clean no-contact?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x003",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my biggest non-negotiable relationship boundary?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x004",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Am I more likely to fall slowly over months or in one evening?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x005",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What mixed signal drives me completely crazy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x006",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Which flirting style actually works best on me?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x007",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What kind of argument style shuts me down fastest?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x008",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have I ever stayed with someone way past the expiration date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x009",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What romantic cliché secretly works on me every time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x010",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Do I trust my gut immediately or give three extra chances?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x011",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my primary love language to receive?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x012",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my primary love language to show someone?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x013",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Would I survive long-distance if an end date was clear?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x014",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What instantly makes me feel seen by a partner?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x015",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Am I more likely to ghost gently or have an awkward coffee talk?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x016",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What small habit makes someone instantly more attractive to me?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x017",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Have I ever caught feelings for someone I swore was “just a friend”?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x018",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Do I hide my feelings behind jokes when nervous?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x019",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What type of surprise getaway would win me over instantly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x020",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What dating mistake did I only need to learn once?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x021",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on mixed signals inside early dating?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x022",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on mixed signals inside long distance?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x023",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on mixed signals inside mutual friend groups?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x024",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on mixed signals inside midnight calls?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x025",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on mixed signals inside a second date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x026",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on mixed signals inside breakup recovery?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x027",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on mixed signals inside vacation flings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x028",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on mixed signals inside serious talks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x029",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on exes reaching out inside long distance?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x030",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on exes reaching out inside mutual friend groups?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x031",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on exes reaching out inside midnight calls?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x032",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on exes reaching out inside a second date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x033",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on exes reaching out inside breakup recovery?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x034",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on exes reaching out inside vacation flings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x035",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on exes reaching out inside serious talks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x036",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on exes reaching out inside early dating?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x037",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on double-texting inside mutual friend groups?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x038",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on double-texting inside midnight calls?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x039",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on double-texting inside a second date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x040",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on double-texting inside breakup recovery?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x041",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on double-texting inside vacation flings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x042",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on double-texting inside serious talks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x043",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on double-texting inside early dating?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x044",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on double-texting inside long distance?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x045",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on subtle jealousy inside midnight calls?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x046",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on subtle jealousy inside a second date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x047",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on subtle jealousy inside breakup recovery?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x048",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on subtle jealousy inside vacation flings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x049",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on subtle jealousy inside serious talks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x050",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on subtle jealousy inside early dating?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x051",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on subtle jealousy inside long distance?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x052",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on subtle jealousy inside mutual friend groups?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x053",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on public affection inside a second date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x054",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on public affection inside breakup recovery?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x055",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on public affection inside vacation flings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x056",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on public affection inside serious talks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x057",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on public affection inside early dating?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x058",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on public affection inside long distance?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x059",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on public affection inside mutual friend groups?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x060",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on public affection inside midnight calls?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x061",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on bad timing inside breakup recovery?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x062",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on bad timing inside vacation flings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x063",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on bad timing inside serious talks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x064",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on bad timing inside early dating?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x065",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on bad timing inside long distance?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x066",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on bad timing inside mutual friend groups?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x067",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on bad timing inside midnight calls?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x068",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on bad timing inside a second date?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x069",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on first kisses inside vacation flings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x070",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on first kisses inside serious talks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x071",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on first kisses inside early dating?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x072",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on first kisses inside long distance?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x073",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on first kisses inside mutual friend groups?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x074",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on first kisses inside midnight calls?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x075",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on first kisses inside a second date?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x076",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on first kisses inside breakup recovery?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x077",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on blind dates inside serious talks?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x078",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on blind dates inside early dating?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x079",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on blind dates inside long distance?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x080",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on blind dates inside mutual friend groups?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x081",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on blind dates inside midnight calls?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x082",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on blind dates inside a second date?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x083",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on blind dates inside breakup recovery?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x084",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on blind dates inside vacation flings?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x085",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on slow replies inside early dating?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x086",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on slow replies inside long distance?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x087",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on slow replies inside mutual friend groups?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x088",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on slow replies inside midnight calls?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x089",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on slow replies inside a second date?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x090",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on slow replies inside breakup recovery?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x091",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on slow replies inside vacation flings?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x092",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on slow replies inside serious talks?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x093",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on crush rumors inside long distance?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x094",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on crush rumors inside mutual friend groups?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x095",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on crush rumors inside midnight calls?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x096",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on crush rumors inside a second date?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x097",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on crush rumors inside breakup recovery?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x098",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on crush rumors inside vacation flings?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x099",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on crush rumors inside serious talks?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-medium-nonveg-prompt-x100",
+    "game": "how-well-do-you-know-me",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my honest stance on crush rumors inside early dating?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x001",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What is a quiet fear I rarely talk about openly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x002",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which life detour turned out to be my luckiest redirection?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x003",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What value do I refuse to compromise even under pressure?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x004",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What makes me feel completely safe to drop my guard?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x005",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which version of my past self am I proudest of surviving?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x006",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "How do I tend to handle deep disappointment silently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x007",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What boundary took me years to finally learn to enforce?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x008",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What compliment would genuinely hit my heart deepest?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x009",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Which dream do I still quietly protect for the next five years?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x010",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "When do I feel most truly understood in this circle?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x011",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What misconception about me took people longest to unlearn?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x012",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What kind of loyalty means more to me than grand favors?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x013",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "When I go quiet in conflict, what am I actually thinking?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x014",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What older lesson from family still shapes how I work?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x015",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What is one insecurity I have mostly outgrown now?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x016",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What kind of failure actually scares me the least?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x017",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "When was a time I chose peace over being proven right?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x018",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Who outside this room shaped who I am most deeply?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x019",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What does a truly successful life look like to me at age 50?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x020",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What quiet ritual keeps me grounded when everything feels chaotic?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x021",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on quiet boundaries regarding close friendships?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x022",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on quiet boundaries regarding hard transitions?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x023",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on quiet boundaries regarding family expectations?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x024",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on quiet boundaries regarding personal goals?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x025",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on quiet boundaries regarding tough setbacks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x026",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on quiet boundaries regarding quiet seasons?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x027",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on quiet boundaries regarding conflict?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x028",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on quiet boundaries regarding big leaps?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x029",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on asking for help regarding hard transitions?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x030",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on asking for help regarding family expectations?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x031",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on asking for help regarding personal goals?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x032",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on asking for help regarding tough setbacks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x033",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on asking for help regarding quiet seasons?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x034",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on asking for help regarding conflict?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x035",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on asking for help regarding big leaps?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x036",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on asking for help regarding close friendships?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x037",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on starting fresh regarding family expectations?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x038",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on starting fresh regarding personal goals?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x039",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on starting fresh regarding tough setbacks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x040",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on starting fresh regarding quiet seasons?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x041",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on starting fresh regarding conflict?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x042",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on starting fresh regarding big leaps?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x043",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on starting fresh regarding close friendships?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x044",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on starting fresh regarding hard transitions?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x045",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on handling unfairness regarding personal goals?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x046",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on handling unfairness regarding tough setbacks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x047",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on handling unfairness regarding quiet seasons?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x048",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on handling unfairness regarding conflict?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x049",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on handling unfairness regarding big leaps?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x050",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on handling unfairness regarding close friendships?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x051",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on handling unfairness regarding hard transitions?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x052",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on handling unfairness regarding family expectations?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x053",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on forgiving silently regarding tough setbacks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x054",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on forgiving silently regarding quiet seasons?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x055",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on forgiving silently regarding conflict?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x056",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on forgiving silently regarding big leaps?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x057",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on forgiving silently regarding close friendships?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x058",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on forgiving silently regarding hard transitions?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x059",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on forgiving silently regarding family expectations?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x060",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on forgiving silently regarding personal goals?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x061",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on facing burnout regarding quiet seasons?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x062",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on facing burnout regarding conflict?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x063",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on facing burnout regarding big leaps?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x064",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on facing burnout regarding close friendships?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x065",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on facing burnout regarding hard transitions?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x066",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on facing burnout regarding family expectations?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x067",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on facing burnout regarding personal goals?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x068",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on facing burnout regarding tough setbacks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x069",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on outgrowing spaces regarding conflict?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x070",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on outgrowing spaces regarding big leaps?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x071",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on outgrowing spaces regarding close friendships?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x072",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on outgrowing spaces regarding hard transitions?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x073",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on outgrowing spaces regarding family expectations?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x074",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on outgrowing spaces regarding personal goals?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x075",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on outgrowing spaces regarding tough setbacks?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x076",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on outgrowing spaces regarding quiet seasons?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x077",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on carrying stress regarding big leaps?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x078",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on carrying stress regarding close friendships?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x079",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on carrying stress regarding hard transitions?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x080",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on carrying stress regarding family expectations?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x081",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on carrying stress regarding personal goals?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x082",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on carrying stress regarding tough setbacks?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x083",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on carrying stress regarding quiet seasons?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x084",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on carrying stress regarding conflict?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x085",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on trusting intuition regarding close friendships?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x086",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on trusting intuition regarding hard transitions?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x087",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on trusting intuition regarding family expectations?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x088",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on trusting intuition regarding personal goals?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x089",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on trusting intuition regarding tough setbacks?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x090",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on trusting intuition regarding quiet seasons?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x091",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on trusting intuition regarding conflict?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x092",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on trusting intuition regarding big leaps?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x093",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on protecting peace regarding hard transitions?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x094",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on protecting peace regarding family expectations?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x095",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on protecting peace regarding personal goals?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x096",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on protecting peace regarding tough setbacks?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x097",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on protecting peace regarding quiet seasons?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x098",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on protecting peace regarding conflict?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x099",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on protecting peace regarding big leaps?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-veg-prompt-x100",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "What shaped my deepest view on protecting peace regarding close friendships?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x001",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What lesson did my hardest heartbreak leave behind?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x002",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What scares me most about letting someone completely close?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x003",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What pattern in romance did I finally break cleanly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x004",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What kind of emotional betrayal hurts me deeper than anger?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x005",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What makes attraction transform into genuine lasting trust for me?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x006",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Do I struggle more with asking for comfort or giving comfort?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x007",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What unspoken romantic need took me years to admit aloud?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x008",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What makes me walk away permanently without second-guessing?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x009",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What difference between calm love and chaotic sparks matters most to me?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x010",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "How do I show someone I truly love them without saying a word?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x011",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What old wound still gets triggered occasionally in closeness?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x012",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What does fierce romantic loyalty look like to me daily?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x013",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "When I pull back in dating, what usually caused it?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x014",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What kind of partner brings out my softest fearless version?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x015",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What romantic dream do I still hope comes true one day?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x016",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Why did I wait or rush in my biggest past relationship?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x017",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What honest advice would I give my 20-year-old self about love?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x018",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What makes me feel truly desired beyond physical attraction?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x019",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "How long does it honestly take me to trust someone fully?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x020",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What matters more to me in a lifelong match: shared peace or shared fire?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x021",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about vulnerability when navigating deep commitment?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x022",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about vulnerability when navigating hard conversations?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x023",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about vulnerability when navigating past heartbreak?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x024",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about vulnerability when navigating long-term sparks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x025",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about vulnerability when navigating quiet nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x026",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about vulnerability when navigating life changes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x027",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about vulnerability when navigating honest intimacy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x028",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about vulnerability when navigating self-respect?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x029",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about rebuilding trust when navigating hard conversations?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x030",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about rebuilding trust when navigating past heartbreak?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x031",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about rebuilding trust when navigating long-term sparks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x032",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about rebuilding trust when navigating quiet nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x033",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about rebuilding trust when navigating life changes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x034",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about rebuilding trust when navigating honest intimacy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x035",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about rebuilding trust when navigating self-respect?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x036",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about rebuilding trust when navigating deep commitment?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x037",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about unspoken desires when navigating past heartbreak?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x038",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about unspoken desires when navigating long-term sparks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x039",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about unspoken desires when navigating quiet nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x040",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about unspoken desires when navigating life changes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x041",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about unspoken desires when navigating honest intimacy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x042",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about unspoken desires when navigating self-respect?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x043",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about unspoken desires when navigating deep commitment?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x044",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about unspoken desires when navigating hard conversations?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x045",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about emotional safety when navigating long-term sparks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x046",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about emotional safety when navigating quiet nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x047",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about emotional safety when navigating life changes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x048",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about emotional safety when navigating honest intimacy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x049",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about emotional safety when navigating self-respect?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x050",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about emotional safety when navigating deep commitment?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x051",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about emotional safety when navigating hard conversations?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x052",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about emotional safety when navigating past heartbreak?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x053",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about walking away cleanly when navigating quiet nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x054",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about walking away cleanly when navigating life changes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x055",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about walking away cleanly when navigating honest intimacy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x056",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about walking away cleanly when navigating self-respect?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x057",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about walking away cleanly when navigating deep commitment?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x058",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about walking away cleanly when navigating hard conversations?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x059",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about walking away cleanly when navigating past heartbreak?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x060",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about walking away cleanly when navigating long-term sparks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x061",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about healing old wounds when navigating life changes?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x062",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about healing old wounds when navigating honest intimacy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x063",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about healing old wounds when navigating self-respect?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x064",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about healing old wounds when navigating deep commitment?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x065",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about healing old wounds when navigating hard conversations?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x066",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about healing old wounds when navigating past heartbreak?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x067",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about healing old wounds when navigating long-term sparks?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x068",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about healing old wounds when navigating quiet nights?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x069",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about honest conflict when navigating honest intimacy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x070",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about honest conflict when navigating self-respect?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x071",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about honest conflict when navigating deep commitment?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x072",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about honest conflict when navigating hard conversations?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x073",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about honest conflict when navigating past heartbreak?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x074",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about honest conflict when navigating long-term sparks?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x075",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about honest conflict when navigating quiet nights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x076",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about honest conflict when navigating life changes?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x077",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about personal space when navigating self-respect?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x078",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about personal space when navigating deep commitment?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x079",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about personal space when navigating hard conversations?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x080",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about personal space when navigating past heartbreak?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x081",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about personal space when navigating long-term sparks?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x082",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about personal space when navigating quiet nights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x083",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about personal space when navigating life changes?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x084",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about personal space when navigating honest intimacy?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x085",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about fierce loyalty when navigating deep commitment?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x086",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about fierce loyalty when navigating hard conversations?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x087",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about fierce loyalty when navigating past heartbreak?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x088",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about fierce loyalty when navigating long-term sparks?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x089",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about fierce loyalty when navigating quiet nights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x090",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about fierce loyalty when navigating life changes?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x091",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about fierce loyalty when navigating honest intimacy?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x092",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about fierce loyalty when navigating self-respect?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x093",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about fear of loss when navigating hard conversations?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x094",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about fear of loss when navigating past heartbreak?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x095",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about fear of loss when navigating long-term sparks?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x096",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about fear of loss when navigating quiet nights?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x097",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about fear of loss when navigating life changes?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x098",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about fear of loss when navigating honest intimacy?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x099",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about fear of loss when navigating self-respect?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-hard-nonveg-prompt-x100",
+    "game": "how-well-do-you-know-me",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What really matters to me about fear of loss when navigating deep commitment?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x001",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Where is the boldest place I would actually love to sneak away for a kiss?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x002",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What instant sensory detail turns my brain off fastest?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x003",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Am I the smooth instigator or the playfully flustered one behind closed doors?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x004",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What kind of cheeky whisper works on me with 100 percent accuracy?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x005",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Would I prefer an unforgettable hotel escape or a rainy cabin lock-in?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x006",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What innocent daily move makes me do an immediate double-take?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x007",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Do I prefer slow teasing suspense for an hour or fearless urgency?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x008",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What song practically guarantees sparks fly when lights go low?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x009",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Would I say yes faster to a midnight drive or a rooftop pool dip?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x010",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What bold compliment about my vibe or style stays with me all week?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x011",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Am I harder to read in daylight or dangerously obvious after midnight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x012",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What playful dare would I actually jump at tonight?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x013",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Do I love trading cheeky notes across crowded rooms?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x014",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What kind of touch makes me lose my train of thought mid-sentence?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x015",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Would I ever play a strangers-at-a-bar roleplay with a partner?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x016",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Which movie romance vibe matches my wild energy closest?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x017",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Am I more vocal and playful or intense and quiet when sparks fly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x018",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What time after midnight is my official “bad decision” danger zone?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x019",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Would I survive one weekend completely phone-free locked indoors with a crush?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x020",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "What is my signature tell right before I lean in to kiss someone?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x021",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with slow teasing during a stormy night in?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x022",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with slow teasing during crowded parties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x023",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with slow teasing during rainy evenings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x024",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with slow teasing during empty elevators?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x025",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with slow teasing during weekend getaways?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x026",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with slow teasing during after-hours parties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x027",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with slow teasing during slow dances?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x028",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with slow teasing during quiet balconies?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x029",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with whispered dares during crowded parties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x030",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with whispered dares during rainy evenings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x031",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with whispered dares during empty elevators?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x032",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with whispered dares during weekend getaways?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x033",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with whispered dares during after-hours parties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x034",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with whispered dares during slow dances?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x035",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with whispered dares during quiet balconies?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x036",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with whispered dares during a stormy night in?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x037",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with candlelit rooms during rainy evenings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x038",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with candlelit rooms during empty elevators?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x039",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with candlelit rooms during weekend getaways?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x040",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with candlelit rooms during after-hours parties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x041",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with candlelit rooms during slow dances?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x042",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with candlelit rooms during quiet balconies?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x043",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with candlelit rooms during a stormy night in?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x044",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with candlelit rooms during crowded parties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x045",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with midnight drives during empty elevators?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x046",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with midnight drives during weekend getaways?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x047",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with midnight drives during after-hours parties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x048",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with midnight drives during slow dances?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x049",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with midnight drives during quiet balconies?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x050",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with midnight drives during a stormy night in?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x051",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with midnight drives during crowded parties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x052",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with midnight drives during rainy evenings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x053",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with unexpected pulls during weekend getaways?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x054",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with unexpected pulls during after-hours parties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x055",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with unexpected pulls during slow dances?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x056",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with unexpected pulls during quiet balconies?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x057",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with unexpected pulls during a stormy night in?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x058",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with unexpected pulls during crowded parties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x059",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with unexpected pulls during rainy evenings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x060",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with unexpected pulls during empty elevators?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x061",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with cheeky banter during after-hours parties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x062",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with cheeky banter during slow dances?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x063",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with cheeky banter during quiet balconies?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x064",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with cheeky banter during a stormy night in?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x065",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with cheeky banter during crowded parties?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x066",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with cheeky banter during rainy evenings?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x067",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with cheeky banter during empty elevators?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x068",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with cheeky banter during weekend getaways?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x069",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with hotel escapes during slow dances?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x070",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with hotel escapes during quiet balconies?",
+    "is_reserve": 0
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x071",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with hotel escapes during a stormy night in?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x072",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with hotel escapes during crowded parties?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x073",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with hotel escapes during rainy evenings?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x074",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with hotel escapes during empty elevators?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x075",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with hotel escapes during weekend getaways?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x076",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with hotel escapes during after-hours parties?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x077",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with blindfold surprises during quiet balconies?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x078",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with blindfold surprises during a stormy night in?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x079",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with blindfold surprises during crowded parties?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x080",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with blindfold surprises during rainy evenings?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x081",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with blindfold surprises during empty elevators?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x082",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with blindfold surprises during weekend getaways?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x083",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with blindfold surprises during after-hours parties?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x084",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with blindfold surprises during slow dances?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x085",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with stolen kisses during a stormy night in?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x086",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with stolen kisses during crowded parties?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x087",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with stolen kisses during rainy evenings?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x088",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with stolen kisses during empty elevators?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x089",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with stolen kisses during weekend getaways?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x090",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with stolen kisses during after-hours parties?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x091",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with stolen kisses during slow dances?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x092",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with stolen kisses during quiet balconies?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x093",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with late-night playlists during crowded parties?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x094",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with late-night playlists during rainy evenings?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x095",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with late-night playlists during empty elevators?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x096",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with late-night playlists during weekend getaways?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x097",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with late-night playlists during after-hours parties?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x098",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with late-night playlists during slow dances?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x099",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with late-night playlists during quiet balconies?",
+    "is_reserve": 1
+  },
+  {
+    "id": "how-well-do-you-know-me-wild-nonveg-prompt-x100",
+    "game": "how-well-do-you-know-me",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "After midnight, how bold am I with late-night playlists during a stormy night in?",
+    "is_reserve": 1
+  }
+]

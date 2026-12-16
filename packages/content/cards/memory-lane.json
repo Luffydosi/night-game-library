@@ -1,0 +1,6302 @@
+[
+  {
+    "id": "memory-lane-easy-veg-prompt-x001",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Our funniest spontaneous trip or detour together",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x002",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "The hardest we all laughed when nobody else got the joke",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x003",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "The strangest late-night snack run this group ever pulled off",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x004",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "The worst weather we got caught in together",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x005",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "The game night moment nobody will ever let die",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x006",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Our best group photo and the chaos behind taking it",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x007",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "A tiny inside joke from years ago that still works instantly",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x008",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "The weirdest place we somehow ended up hanging out",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x009",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "The funniest typo or voice note ever dropped in our chat",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x010",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Our best celebratory dinner or cake moment together",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x011",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the road trip everyone still brings up fondly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x012",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the road trip that started with a terrible idea?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x013",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the road trip you remember slightly differently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x014",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the road trip nobody got a clear photo of?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x015",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the birthday night that started with a terrible idea?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x016",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the birthday night you remember slightly differently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x017",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the birthday night nobody got a clear photo of?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x018",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the birthday night everyone still brings up fondly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x019",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the rainstorm walk you remember slightly differently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x020",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the rainstorm walk nobody got a clear photo of?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x021",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the rainstorm walk everyone still brings up fondly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x022",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the rainstorm walk that started with a terrible idea?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x023",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the midnight snack run nobody got a clear photo of?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x024",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the midnight snack run everyone still brings up fondly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x025",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the midnight snack run that started with a terrible idea?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x026",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the midnight snack run you remember slightly differently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x027",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the game marathon everyone still brings up fondly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x028",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the game marathon that started with a terrible idea?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x029",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the game marathon you remember slightly differently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x030",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the game marathon nobody got a clear photo of?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x031",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the hotel stay that started with a terrible idea?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x032",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the hotel stay you remember slightly differently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x033",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the hotel stay nobody got a clear photo of?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x034",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the hotel stay everyone still brings up fondly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x035",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the airport dash you remember slightly differently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x036",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the airport dash nobody got a clear photo of?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x037",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the airport dash everyone still brings up fondly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x038",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the airport dash that started with a terrible idea?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x039",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the kitchen disaster nobody got a clear photo of?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x040",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the kitchen disaster everyone still brings up fondly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x041",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the kitchen disaster that started with a terrible idea?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x042",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the kitchen disaster you remember slightly differently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x043",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the power outage everyone still brings up fondly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x044",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the power outage that started with a terrible idea?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x045",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the power outage you remember slightly differently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x046",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the power outage nobody got a clear photo of?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x047",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the sunset hangout that started with a terrible idea?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x048",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the sunset hangout you remember slightly differently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x049",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the sunset hangout nobody got a clear photo of?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x050",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the sunset hangout everyone still brings up fondly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x051",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable road trip that started with a terrible idea: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x052",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable road trip you remember slightly differently: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x053",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable road trip nobody got a clear photo of: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x054",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable road trip everyone still brings up fondly: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x055",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable birthday night you remember slightly differently: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x056",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable birthday night nobody got a clear photo of: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x057",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable birthday night everyone still brings up fondly: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x058",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable birthday night that started with a terrible idea: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x059",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable rainstorm walk nobody got a clear photo of: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x060",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable rainstorm walk everyone still brings up fondly: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x061",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable rainstorm walk that started with a terrible idea: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x062",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable rainstorm walk you remember slightly differently: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x063",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight snack run everyone still brings up fondly: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x064",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight snack run that started with a terrible idea: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x065",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight snack run you remember slightly differently: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x066",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight snack run nobody got a clear photo of: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x067",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable game marathon that started with a terrible idea: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x068",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable game marathon you remember slightly differently: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x069",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable game marathon nobody got a clear photo of: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x070",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable game marathon everyone still brings up fondly: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x071",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable hotel stay you remember slightly differently: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x072",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable hotel stay nobody got a clear photo of: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x073",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable hotel stay everyone still brings up fondly: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x074",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable hotel stay that started with a terrible idea: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x075",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable airport dash nobody got a clear photo of: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x076",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable airport dash everyone still brings up fondly: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x077",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable airport dash that started with a terrible idea: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x078",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable airport dash you remember slightly differently: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x079",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable kitchen disaster everyone still brings up fondly: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x080",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable kitchen disaster that started with a terrible idea: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x081",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable kitchen disaster you remember slightly differently: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x082",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable kitchen disaster nobody got a clear photo of: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x083",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable power outage that started with a terrible idea: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x084",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable power outage you remember slightly differently: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x085",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable power outage nobody got a clear photo of: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x086",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable power outage everyone still brings up fondly: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x087",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable sunset hangout you remember slightly differently: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x088",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable sunset hangout nobody got a clear photo of: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x089",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable sunset hangout everyone still brings up fondly: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x090",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable sunset hangout that started with a terrible idea: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x091",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically who laughed first.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x092",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically what went sideways.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x093",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically what saved the night.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x094",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically the funniest quote.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x095",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically how we got home.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x096",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically what surprised everyone.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x097",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically the exact turning point.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x098",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically what nobody noticed then.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x099",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically why it still hits hard.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-veg-prompt-x100",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically the best five seconds.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x001",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "The funniest group wingperson moment we ever pulled off",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x002",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A time someone here blushed so hard the whole table lost it",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x003",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Our wildest harmless group truth-or-dare memory",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x004",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A party moment where everyone quietly watched a crush interaction",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x005",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "The smoothest—or worst—flirt anyone here ever attempted in public",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x006",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A celebratory toast or song we sang loudly for someone’s love win",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x007",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "The funniest dating debrief session we stayed up till 3 a.m. having",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x008",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A time someone tried playing it cool and fooled zero people here",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x009",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "The best outfit someone rocked when trying to impress a date",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x010",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A late-night car-ride playlist moment everyone felt in their bones",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x011",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the party night everyone still brings up fondly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x012",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the party night that started with a terrible idea?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x013",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the party night you remember slightly differently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x014",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the party night nobody got a clear photo of?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x015",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the late-night debrief that started with a terrible idea?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x016",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the late-night debrief you remember slightly differently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x017",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the late-night debrief nobody got a clear photo of?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x018",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the late-night debrief everyone still brings up fondly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x019",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the truth-or-dare round you remember slightly differently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x020",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the truth-or-dare round nobody got a clear photo of?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x021",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the truth-or-dare round everyone still brings up fondly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x022",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the truth-or-dare round that started with a terrible idea?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x023",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the wedding afterparty nobody got a clear photo of?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x024",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the wedding afterparty everyone still brings up fondly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x025",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the wedding afterparty that started with a terrible idea?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x026",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the wedding afterparty you remember slightly differently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x027",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the crush mission everyone still brings up fondly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x028",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the crush mission that started with a terrible idea?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x029",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the crush mission you remember slightly differently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x030",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the crush mission nobody got a clear photo of?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x031",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the texting crisis that started with a terrible idea?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x032",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the texting crisis you remember slightly differently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x033",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the texting crisis nobody got a clear photo of?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x034",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the texting crisis everyone still brings up fondly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x035",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the road-trip confession you remember slightly differently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x036",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the road-trip confession nobody got a clear photo of?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x037",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the road-trip confession everyone still brings up fondly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x038",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the road-trip confession that started with a terrible idea?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x039",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the midnight walk nobody got a clear photo of?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x040",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the midnight walk everyone still brings up fondly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x041",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the midnight walk that started with a terrible idea?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x042",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the midnight walk you remember slightly differently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x043",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the balcony talk everyone still brings up fondly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x044",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the balcony talk that started with a terrible idea?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x045",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the balcony talk you remember slightly differently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x046",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the balcony talk nobody got a clear photo of?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x047",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the vacation night that started with a terrible idea?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x048",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the vacation night you remember slightly differently?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x049",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the vacation night nobody got a clear photo of?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x050",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the vacation night everyone still brings up fondly?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x051",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable party night that started with a terrible idea: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x052",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable party night you remember slightly differently: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x053",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable party night nobody got a clear photo of: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x054",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable party night everyone still brings up fondly: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x055",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable late-night debrief you remember slightly differently: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x056",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable late-night debrief nobody got a clear photo of: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x057",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable late-night debrief everyone still brings up fondly: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x058",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable late-night debrief that started with a terrible idea: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x059",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable truth-or-dare round nobody got a clear photo of: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x060",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable truth-or-dare round everyone still brings up fondly: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x061",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable truth-or-dare round that started with a terrible idea: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x062",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable truth-or-dare round you remember slightly differently: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x063",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable wedding afterparty everyone still brings up fondly: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x064",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable wedding afterparty that started with a terrible idea: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x065",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable wedding afterparty you remember slightly differently: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x066",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable wedding afterparty nobody got a clear photo of: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x067",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable crush mission that started with a terrible idea: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x068",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable crush mission you remember slightly differently: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x069",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable crush mission nobody got a clear photo of: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x070",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable crush mission everyone still brings up fondly: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x071",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable texting crisis you remember slightly differently: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x072",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable texting crisis nobody got a clear photo of: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x073",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable texting crisis everyone still brings up fondly: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x074",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable texting crisis that started with a terrible idea: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x075",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable road-trip confession nobody got a clear photo of: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x076",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable road-trip confession everyone still brings up fondly: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x077",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable road-trip confession that started with a terrible idea: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x078",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable road-trip confession you remember slightly differently: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x079",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight walk everyone still brings up fondly: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x080",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight walk that started with a terrible idea: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x081",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight walk you remember slightly differently: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x082",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight walk nobody got a clear photo of: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x083",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable balcony talk that started with a terrible idea: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x084",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable balcony talk you remember slightly differently: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x085",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable balcony talk nobody got a clear photo of: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x086",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable balcony talk everyone still brings up fondly: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x087",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable vacation night you remember slightly differently: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x088",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable vacation night nobody got a clear photo of: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x089",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable vacation night everyone still brings up fondly: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x090",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable vacation night that started with a terrible idea: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x091",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically who laughed first.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x092",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically what went sideways.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x093",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically what saved the night.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x094",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically the funniest quote.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x095",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically how we got home.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x096",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically what surprised everyone.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x097",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically the exact turning point.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x098",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically what nobody noticed then.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x099",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically why it still hits hard.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-easy-nonveg-prompt-x100",
+    "game": "memory-lane",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically the best five seconds.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x001",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "A time everything went hilariously wrong on a plan yet turned legendary",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x002",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "The most unexpected adventure we had with zero budget",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x003",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "A moment someone in this group surprised everyone completely",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x004",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "The longest uninterrupted late-night talk we ever had",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x005",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "A time we had to rescue one friend from mild chaos smoothly",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x006",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "The hardest we cheered for someone in this circle",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x007",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "A weird tradition we started purely by accident",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x008",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "The sleepiest, most chaotic morning after hanging out late",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x009",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "A moment a complete stranger joined our vibe effortlessly",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x010",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "The funniest stubborn argument over something completely trivial",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x011",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the road trip where someone panicked hilariously?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x012",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the road trip that turned into a permanent inside joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x013",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the road trip we barely pulled off on time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x014",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the road trip someone still refuses to admit happened?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x015",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the birthday night that turned into a permanent inside joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x016",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the birthday night we barely pulled off on time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x017",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the birthday night someone still refuses to admit happened?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x018",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the birthday night where someone panicked hilariously?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x019",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the rainstorm walk we barely pulled off on time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x020",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the rainstorm walk someone still refuses to admit happened?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x021",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the rainstorm walk where someone panicked hilariously?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x022",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the rainstorm walk that turned into a permanent inside joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x023",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the midnight snack run someone still refuses to admit happened?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x024",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the midnight snack run where someone panicked hilariously?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x025",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the midnight snack run that turned into a permanent inside joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x026",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the midnight snack run we barely pulled off on time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x027",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the game marathon where someone panicked hilariously?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x028",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the game marathon that turned into a permanent inside joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x029",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the game marathon we barely pulled off on time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x030",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the game marathon someone still refuses to admit happened?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x031",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the hotel stay that turned into a permanent inside joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x032",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the hotel stay we barely pulled off on time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x033",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the hotel stay someone still refuses to admit happened?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x034",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the hotel stay where someone panicked hilariously?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x035",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the airport dash we barely pulled off on time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x036",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the airport dash someone still refuses to admit happened?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x037",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the airport dash where someone panicked hilariously?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x038",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the airport dash that turned into a permanent inside joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x039",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the kitchen disaster someone still refuses to admit happened?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x040",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the kitchen disaster where someone panicked hilariously?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x041",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the kitchen disaster that turned into a permanent inside joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x042",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the kitchen disaster we barely pulled off on time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x043",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the power outage where someone panicked hilariously?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x044",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the power outage that turned into a permanent inside joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x045",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the power outage we barely pulled off on time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x046",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the power outage someone still refuses to admit happened?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x047",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the sunset hangout that turned into a permanent inside joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x048",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the sunset hangout we barely pulled off on time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x049",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the sunset hangout someone still refuses to admit happened?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x050",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the sunset hangout where someone panicked hilariously?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x051",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable road trip that turned into a permanent inside joke: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x052",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable road trip we barely pulled off on time: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x053",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable road trip someone still refuses to admit happened: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x054",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable road trip where someone panicked hilariously: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x055",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable birthday night we barely pulled off on time: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x056",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable birthday night someone still refuses to admit happened: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x057",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable birthday night where someone panicked hilariously: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x058",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable birthday night that turned into a permanent inside joke: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x059",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable rainstorm walk someone still refuses to admit happened: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x060",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable rainstorm walk where someone panicked hilariously: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x061",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable rainstorm walk that turned into a permanent inside joke: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x062",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable rainstorm walk we barely pulled off on time: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x063",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight snack run where someone panicked hilariously: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x064",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight snack run that turned into a permanent inside joke: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x065",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight snack run we barely pulled off on time: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x066",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight snack run someone still refuses to admit happened: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x067",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable game marathon that turned into a permanent inside joke: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x068",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable game marathon we barely pulled off on time: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x069",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable game marathon someone still refuses to admit happened: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x070",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable game marathon where someone panicked hilariously: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x071",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable hotel stay we barely pulled off on time: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x072",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable hotel stay someone still refuses to admit happened: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x073",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable hotel stay where someone panicked hilariously: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x074",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable hotel stay that turned into a permanent inside joke: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x075",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable airport dash someone still refuses to admit happened: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x076",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable airport dash where someone panicked hilariously: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x077",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable airport dash that turned into a permanent inside joke: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x078",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable airport dash we barely pulled off on time: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x079",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable kitchen disaster where someone panicked hilariously: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x080",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable kitchen disaster that turned into a permanent inside joke: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x081",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable kitchen disaster we barely pulled off on time: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x082",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable kitchen disaster someone still refuses to admit happened: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x083",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable power outage that turned into a permanent inside joke: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x084",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable power outage we barely pulled off on time: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x085",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable power outage someone still refuses to admit happened: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x086",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable power outage where someone panicked hilariously: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x087",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable sunset hangout we barely pulled off on time: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x088",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable sunset hangout someone still refuses to admit happened: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x089",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable sunset hangout where someone panicked hilariously: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x090",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable sunset hangout that turned into a permanent inside joke: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x091",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically who laughed first.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x092",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically what went sideways.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x093",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically what saved the night.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x094",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically the funniest quote.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x095",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically how we got home.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x096",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically what surprised everyone.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x097",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically the exact turning point.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x098",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically what nobody noticed then.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x099",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically why it still hits hard.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-veg-prompt-x100",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically the best five seconds.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x001",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A midnight confession session that brought the whole group closer",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x002",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A time we helped someone compose a risky text like a SWAT team",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x003",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "The most dramatic plot twist in anyone’s dating history we witnessed",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x004",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A wedding, party, or trip night that felt straight out of a movie",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x005",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A time someone broke their own strict dating rule within hours",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x006",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "The funniest bad-date rescue story ever reported to this group",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x007",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A moment someone’s poker face completely cracked in front of us",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x008",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A secret crush everyone clocked months before the confession",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x009",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "The wildest harmless dare someone actually completed cleanly",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x010",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A heartbreak recovery night where friends turned tears into laughs",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x011",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the party night where someone panicked hilariously?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x012",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the party night that turned into a permanent inside joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x013",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the party night we barely pulled off on time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x014",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the party night someone still refuses to admit happened?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x015",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the late-night debrief that turned into a permanent inside joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x016",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the late-night debrief we barely pulled off on time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x017",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the late-night debrief someone still refuses to admit happened?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x018",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the late-night debrief where someone panicked hilariously?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x019",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the truth-or-dare round we barely pulled off on time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x020",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the truth-or-dare round someone still refuses to admit happened?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x021",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the truth-or-dare round where someone panicked hilariously?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x022",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the truth-or-dare round that turned into a permanent inside joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x023",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the wedding afterparty someone still refuses to admit happened?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x024",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the wedding afterparty where someone panicked hilariously?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x025",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the wedding afterparty that turned into a permanent inside joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x026",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the wedding afterparty we barely pulled off on time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x027",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the crush mission where someone panicked hilariously?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x028",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the crush mission that turned into a permanent inside joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x029",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the crush mission we barely pulled off on time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x030",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the crush mission someone still refuses to admit happened?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x031",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the texting crisis that turned into a permanent inside joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x032",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the texting crisis we barely pulled off on time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x033",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the texting crisis someone still refuses to admit happened?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x034",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the texting crisis where someone panicked hilariously?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x035",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the road-trip confession we barely pulled off on time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x036",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the road-trip confession someone still refuses to admit happened?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x037",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the road-trip confession where someone panicked hilariously?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x038",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the road-trip confession that turned into a permanent inside joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x039",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the midnight walk someone still refuses to admit happened?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x040",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the midnight walk where someone panicked hilariously?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x041",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the midnight walk that turned into a permanent inside joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x042",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the midnight walk we barely pulled off on time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x043",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the balcony talk where someone panicked hilariously?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x044",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the balcony talk that turned into a permanent inside joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x045",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the balcony talk we barely pulled off on time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x046",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the balcony talk someone still refuses to admit happened?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x047",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the vacation night that turned into a permanent inside joke?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x048",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the vacation night we barely pulled off on time?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x049",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the vacation night someone still refuses to admit happened?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x050",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the vacation night where someone panicked hilariously?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x051",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable party night that turned into a permanent inside joke: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x052",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable party night we barely pulled off on time: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x053",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable party night someone still refuses to admit happened: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x054",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable party night where someone panicked hilariously: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x055",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable late-night debrief we barely pulled off on time: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x056",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable late-night debrief someone still refuses to admit happened: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x057",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable late-night debrief where someone panicked hilariously: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x058",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable late-night debrief that turned into a permanent inside joke: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x059",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable truth-or-dare round someone still refuses to admit happened: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x060",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable truth-or-dare round where someone panicked hilariously: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x061",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable truth-or-dare round that turned into a permanent inside joke: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x062",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable truth-or-dare round we barely pulled off on time: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x063",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable wedding afterparty where someone panicked hilariously: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x064",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable wedding afterparty that turned into a permanent inside joke: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x065",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable wedding afterparty we barely pulled off on time: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x066",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable wedding afterparty someone still refuses to admit happened: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x067",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable crush mission that turned into a permanent inside joke: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x068",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable crush mission we barely pulled off on time: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x069",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable crush mission someone still refuses to admit happened: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x070",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable crush mission where someone panicked hilariously: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x071",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable texting crisis we barely pulled off on time: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x072",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable texting crisis someone still refuses to admit happened: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x073",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable texting crisis where someone panicked hilariously: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x074",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable texting crisis that turned into a permanent inside joke: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x075",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable road-trip confession someone still refuses to admit happened: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x076",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable road-trip confession where someone panicked hilariously: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x077",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable road-trip confession that turned into a permanent inside joke: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x078",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable road-trip confession we barely pulled off on time: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x079",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight walk where someone panicked hilariously: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x080",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight walk that turned into a permanent inside joke: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x081",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight walk we barely pulled off on time: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x082",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight walk someone still refuses to admit happened: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x083",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable balcony talk that turned into a permanent inside joke: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x084",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable balcony talk we barely pulled off on time: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x085",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable balcony talk someone still refuses to admit happened: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x086",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable balcony talk where someone panicked hilariously: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x087",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable vacation night we barely pulled off on time: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x088",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable vacation night someone still refuses to admit happened: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x089",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable vacation night where someone panicked hilariously: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x090",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable vacation night that turned into a permanent inside joke: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x091",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically who laughed first.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x092",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically what went sideways.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x093",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically what saved the night.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x094",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically the funniest quote.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x095",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically how we got home.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x096",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically what surprised everyone.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x097",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically the exact turning point.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x098",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically what nobody noticed then.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x099",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically why it still hits hard.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-medium-nonveg-prompt-x100",
+    "game": "memory-lane",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically the best five seconds.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x001",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "A moment this group showed up for someone silently when life hit hard",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x002",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "The memory that proves our friendship outlasts distance and busy years",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x003",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "A quiet evening together that meant far more than any big party",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x004",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "The moment we first realized this circle wasn’t temporary",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x005",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "A hard transition where everyone’s encouragement mattered deeply",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x006",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "The bravest change we watched one of us make up close",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x007",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "A memory from years ago that still reminds you why you trust these people",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x008",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "A time forgiveness or honest talk saved a close bond cleanly",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x009",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "A milestone celebration you’d relive word-for-word tonight",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x010",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "The quietest, warmest memory you hold from all our nights together",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x011",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the road trip that quietly cemented our trust?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x012",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the road trip where someone showed real heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x013",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the road trip you look back on with deep gratitude?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x014",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the road trip that changed how we look out for each other?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x015",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the birthday night where someone showed real heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x016",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the birthday night you look back on with deep gratitude?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x017",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the birthday night that changed how we look out for each other?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x018",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the birthday night that quietly cemented our trust?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x019",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the rainstorm walk you look back on with deep gratitude?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x020",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the rainstorm walk that changed how we look out for each other?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x021",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the rainstorm walk that quietly cemented our trust?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x022",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the rainstorm walk where someone showed real heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x023",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the midnight snack run that changed how we look out for each other?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x024",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the midnight snack run that quietly cemented our trust?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x025",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the midnight snack run where someone showed real heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x026",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the midnight snack run you look back on with deep gratitude?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x027",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the game marathon that quietly cemented our trust?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x028",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the game marathon where someone showed real heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x029",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the game marathon you look back on with deep gratitude?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x030",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the game marathon that changed how we look out for each other?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x031",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the hotel stay where someone showed real heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x032",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the hotel stay you look back on with deep gratitude?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x033",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the hotel stay that changed how we look out for each other?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x034",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the hotel stay that quietly cemented our trust?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x035",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the airport dash you look back on with deep gratitude?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x036",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the airport dash that changed how we look out for each other?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x037",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the airport dash that quietly cemented our trust?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x038",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the airport dash where someone showed real heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x039",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the kitchen disaster that changed how we look out for each other?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x040",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the kitchen disaster that quietly cemented our trust?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x041",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the kitchen disaster where someone showed real heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x042",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the kitchen disaster you look back on with deep gratitude?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x043",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the power outage that quietly cemented our trust?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x044",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the power outage where someone showed real heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x045",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the power outage you look back on with deep gratitude?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x046",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the power outage that changed how we look out for each other?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x047",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the sunset hangout where someone showed real heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x048",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the sunset hangout you look back on with deep gratitude?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x049",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the sunset hangout that changed how we look out for each other?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x050",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Remember the sunset hangout that quietly cemented our trust?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x051",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable road trip where someone showed real heart: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x052",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable road trip you look back on with deep gratitude: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x053",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable road trip that changed how we look out for each other: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x054",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable road trip that quietly cemented our trust: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x055",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable birthday night you look back on with deep gratitude: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x056",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable birthday night that changed how we look out for each other: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x057",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable birthday night that quietly cemented our trust: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x058",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable birthday night where someone showed real heart: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x059",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable rainstorm walk that changed how we look out for each other: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x060",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable rainstorm walk that quietly cemented our trust: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x061",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable rainstorm walk where someone showed real heart: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x062",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable rainstorm walk you look back on with deep gratitude: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x063",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight snack run that quietly cemented our trust: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x064",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight snack run where someone showed real heart: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x065",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight snack run you look back on with deep gratitude: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x066",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight snack run that changed how we look out for each other: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x067",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable game marathon where someone showed real heart: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x068",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable game marathon you look back on with deep gratitude: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x069",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable game marathon that changed how we look out for each other: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x070",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable game marathon that quietly cemented our trust: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x071",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable hotel stay you look back on with deep gratitude: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x072",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable hotel stay that changed how we look out for each other: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x073",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable hotel stay that quietly cemented our trust: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x074",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable hotel stay where someone showed real heart: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x075",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable airport dash that changed how we look out for each other: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x076",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable airport dash that quietly cemented our trust: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x077",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable airport dash where someone showed real heart: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x078",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable airport dash you look back on with deep gratitude: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x079",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable kitchen disaster that quietly cemented our trust: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x080",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable kitchen disaster where someone showed real heart: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x081",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable kitchen disaster you look back on with deep gratitude: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x082",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable kitchen disaster that changed how we look out for each other: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x083",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable power outage where someone showed real heart: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x084",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable power outage you look back on with deep gratitude: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x085",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable power outage that changed how we look out for each other: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x086",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable power outage that quietly cemented our trust: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x087",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable sunset hangout you look back on with deep gratitude: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x088",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable sunset hangout that changed how we look out for each other: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x089",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable sunset hangout that quietly cemented our trust: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x090",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "That unforgettable sunset hangout where someone showed real heart: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x091",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically who laughed first.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x092",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically what went sideways.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x093",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically what saved the night.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x094",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically the funniest quote.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x095",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically how we got home.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x096",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically what surprised everyone.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x097",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically the exact turning point.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x098",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically what nobody noticed then.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x099",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically why it still hits hard.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-veg-prompt-x100",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Describe our classic summer hangout from your angle — specifically the best five seconds.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x001",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "The most honest conversation about love, trust, or heartbreak we ever shared",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x002",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A moment friends helped someone walk away from something hurting them",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x003",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "The hardest romantic storm we watched someone here survive and heal from",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x004",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A quiet late-night talk where everyone dropped armor completely",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x005",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A time someone finally chose their own self-worth and we cheered",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x006",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "An unforgettable realization about relationships born from group honesty",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x007",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A goodbye or reunion moment that caught everyone’s throat",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x008",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "The proudest growth we witnessed in someone’s relationship standards",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x009",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A moment someone finally felt truly seen and cherished cleanly",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x010",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A timeless memory of warmth, honesty, and zero judgment in this room",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x011",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the party night that quietly cemented our trust?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x012",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the party night where someone showed real heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x013",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the party night you look back on with deep gratitude?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x014",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the party night that changed how we look out for each other?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x015",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the late-night debrief where someone showed real heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x016",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the late-night debrief you look back on with deep gratitude?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x017",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the late-night debrief that changed how we look out for each other?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x018",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the late-night debrief that quietly cemented our trust?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x019",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the truth-or-dare round you look back on with deep gratitude?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x020",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the truth-or-dare round that changed how we look out for each other?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x021",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the truth-or-dare round that quietly cemented our trust?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x022",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the truth-or-dare round where someone showed real heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x023",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the wedding afterparty that changed how we look out for each other?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x024",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the wedding afterparty that quietly cemented our trust?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x025",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the wedding afterparty where someone showed real heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x026",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the wedding afterparty you look back on with deep gratitude?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x027",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the crush mission that quietly cemented our trust?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x028",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the crush mission where someone showed real heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x029",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the crush mission you look back on with deep gratitude?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x030",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the crush mission that changed how we look out for each other?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x031",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the texting crisis where someone showed real heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x032",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the texting crisis you look back on with deep gratitude?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x033",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the texting crisis that changed how we look out for each other?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x034",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the texting crisis that quietly cemented our trust?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x035",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the road-trip confession you look back on with deep gratitude?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x036",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the road-trip confession that changed how we look out for each other?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x037",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the road-trip confession that quietly cemented our trust?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x038",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the road-trip confession where someone showed real heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x039",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the midnight walk that changed how we look out for each other?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x040",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the midnight walk that quietly cemented our trust?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x041",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the midnight walk where someone showed real heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x042",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the midnight walk you look back on with deep gratitude?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x043",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the balcony talk that quietly cemented our trust?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x044",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the balcony talk where someone showed real heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x045",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the balcony talk you look back on with deep gratitude?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x046",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the balcony talk that changed how we look out for each other?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x047",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the vacation night where someone showed real heart?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x048",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the vacation night you look back on with deep gratitude?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x049",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the vacation night that changed how we look out for each other?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x050",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the vacation night that quietly cemented our trust?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x051",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable party night where someone showed real heart: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x052",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable party night you look back on with deep gratitude: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x053",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable party night that changed how we look out for each other: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x054",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable party night that quietly cemented our trust: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x055",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable late-night debrief you look back on with deep gratitude: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x056",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable late-night debrief that changed how we look out for each other: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x057",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable late-night debrief that quietly cemented our trust: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x058",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable late-night debrief where someone showed real heart: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x059",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable truth-or-dare round that changed how we look out for each other: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x060",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable truth-or-dare round that quietly cemented our trust: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x061",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable truth-or-dare round where someone showed real heart: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x062",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable truth-or-dare round you look back on with deep gratitude: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x063",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable wedding afterparty that quietly cemented our trust: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x064",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable wedding afterparty where someone showed real heart: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x065",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable wedding afterparty you look back on with deep gratitude: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x066",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable wedding afterparty that changed how we look out for each other: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x067",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable crush mission where someone showed real heart: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x068",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable crush mission you look back on with deep gratitude: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x069",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable crush mission that changed how we look out for each other: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x070",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable crush mission that quietly cemented our trust: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x071",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable texting crisis you look back on with deep gratitude: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x072",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable texting crisis that changed how we look out for each other: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x073",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable texting crisis that quietly cemented our trust: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x074",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable texting crisis where someone showed real heart: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x075",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable road-trip confession that changed how we look out for each other: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x076",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable road-trip confession that quietly cemented our trust: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x077",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable road-trip confession where someone showed real heart: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x078",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable road-trip confession you look back on with deep gratitude: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x079",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight walk that quietly cemented our trust: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x080",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight walk where someone showed real heart: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x081",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight walk you look back on with deep gratitude: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x082",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight walk that changed how we look out for each other: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x083",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable balcony talk where someone showed real heart: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x084",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable balcony talk you look back on with deep gratitude: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x085",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable balcony talk that changed how we look out for each other: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x086",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable balcony talk that quietly cemented our trust: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x087",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable vacation night you look back on with deep gratitude: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x088",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable vacation night that changed how we look out for each other: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x089",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable vacation night that quietly cemented our trust: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x090",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable vacation night where someone showed real heart: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x091",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically who laughed first.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x092",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically what went sideways.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x093",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically what saved the night.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x094",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically the funniest quote.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x095",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically how we got home.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x096",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically what surprised everyone.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x097",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically the exact turning point.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x098",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically what nobody noticed then.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x099",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically why it still hits hard.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-hard-nonveg-prompt-x100",
+    "game": "memory-lane",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically the best five seconds.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x001",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "The wildest after-hours party story that stayed locked strictly in this circle",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x002",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A midnight truth-or-dare round that left jaws permanently on the floor",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x003",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "The boldest harmless prank, dare, or dance move anyone here ever pulled",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x004",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A chaotic trip night we agreed never to explain to parents",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x005",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "The funniest unexpected encounter after midnight on vacation",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x006",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A spicy game-night answer nobody has ever let that player forget",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x007",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A spontaneous 3 a.m. adventure nobody thought we’d actually do",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x008",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "The most iconic walk-in-late or sneak-out memory of the group",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x009",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A wedding or festival night that spiraled into pure unforgettable chaos",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x010",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "The single wildest quote someone dropped mid-game in this room",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x011",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the party night that escalated within ten minutes flat?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x012",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the party night that stays strictly inside this vault?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x013",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the party night nobody predicted at 9 p.m.?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x014",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the party night where everyone lost their composure?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x015",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the late-night debrief that stays strictly inside this vault?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x016",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the late-night debrief nobody predicted at 9 p.m.?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x017",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the late-night debrief where everyone lost their composure?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x018",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the late-night debrief that escalated within ten minutes flat?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x019",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the truth-or-dare round nobody predicted at 9 p.m.?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x020",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the truth-or-dare round where everyone lost their composure?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x021",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the truth-or-dare round that escalated within ten minutes flat?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x022",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the truth-or-dare round that stays strictly inside this vault?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x023",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the wedding afterparty where everyone lost their composure?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x024",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the wedding afterparty that escalated within ten minutes flat?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x025",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the wedding afterparty that stays strictly inside this vault?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x026",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the wedding afterparty nobody predicted at 9 p.m.?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x027",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the crush mission that escalated within ten minutes flat?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x028",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the crush mission that stays strictly inside this vault?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x029",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the crush mission nobody predicted at 9 p.m.?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x030",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the crush mission where everyone lost their composure?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x031",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the texting crisis that stays strictly inside this vault?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x032",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the texting crisis nobody predicted at 9 p.m.?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x033",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the texting crisis where everyone lost their composure?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x034",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the texting crisis that escalated within ten minutes flat?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x035",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the road-trip confession nobody predicted at 9 p.m.?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x036",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the road-trip confession where everyone lost their composure?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x037",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the road-trip confession that escalated within ten minutes flat?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x038",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the road-trip confession that stays strictly inside this vault?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x039",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the midnight walk where everyone lost their composure?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x040",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the midnight walk that escalated within ten minutes flat?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x041",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the midnight walk that stays strictly inside this vault?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x042",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the midnight walk nobody predicted at 9 p.m.?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x043",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the balcony talk that escalated within ten minutes flat?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x044",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the balcony talk that stays strictly inside this vault?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x045",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the balcony talk nobody predicted at 9 p.m.?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x046",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the balcony talk where everyone lost their composure?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x047",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the vacation night that stays strictly inside this vault?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x048",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the vacation night nobody predicted at 9 p.m.?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x049",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the vacation night where everyone lost their composure?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x050",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Remember the vacation night that escalated within ten minutes flat?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x051",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable party night that stays strictly inside this vault: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x052",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable party night nobody predicted at 9 p.m.: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x053",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable party night where everyone lost their composure: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x054",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable party night that escalated within ten minutes flat: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x055",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable late-night debrief nobody predicted at 9 p.m.: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x056",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable late-night debrief where everyone lost their composure: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x057",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable late-night debrief that escalated within ten minutes flat: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x058",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable late-night debrief that stays strictly inside this vault: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x059",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable truth-or-dare round where everyone lost their composure: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x060",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable truth-or-dare round that escalated within ten minutes flat: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x061",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable truth-or-dare round that stays strictly inside this vault: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x062",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable truth-or-dare round nobody predicted at 9 p.m.: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x063",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable wedding afterparty that escalated within ten minutes flat: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x064",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable wedding afterparty that stays strictly inside this vault: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x065",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable wedding afterparty nobody predicted at 9 p.m.: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x066",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable wedding afterparty where everyone lost their composure: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x067",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable crush mission that stays strictly inside this vault: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x068",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable crush mission nobody predicted at 9 p.m.: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x069",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable crush mission where everyone lost their composure: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x070",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable crush mission that escalated within ten minutes flat: what detail sticks most?",
+    "is_reserve": 0
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x071",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable texting crisis nobody predicted at 9 p.m.: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x072",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable texting crisis where everyone lost their composure: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x073",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable texting crisis that escalated within ten minutes flat: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x074",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable texting crisis that stays strictly inside this vault: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x075",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable road-trip confession where everyone lost their composure: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x076",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable road-trip confession that escalated within ten minutes flat: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x077",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable road-trip confession that stays strictly inside this vault: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x078",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable road-trip confession nobody predicted at 9 p.m.: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x079",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight walk that escalated within ten minutes flat: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x080",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight walk that stays strictly inside this vault: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x081",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight walk nobody predicted at 9 p.m.: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x082",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable midnight walk where everyone lost their composure: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x083",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable balcony talk that stays strictly inside this vault: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x084",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable balcony talk nobody predicted at 9 p.m.: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x085",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable balcony talk where everyone lost their composure: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x086",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable balcony talk that escalated within ten minutes flat: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x087",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable vacation night nobody predicted at 9 p.m.: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x088",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable vacation night where everyone lost their composure: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x089",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable vacation night that escalated within ten minutes flat: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x090",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "That unforgettable vacation night that stays strictly inside this vault: what detail sticks most?",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x091",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically who laughed first.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x092",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically what went sideways.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x093",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically what saved the night.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x094",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically the funniest quote.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x095",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically how we got home.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x096",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically what surprised everyone.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x097",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically the exact turning point.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x098",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically what nobody noticed then.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x099",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically why it still hits hard.",
+    "is_reserve": 1
+  },
+  {
+    "id": "memory-lane-wild-nonveg-prompt-x100",
+    "game": "memory-lane",
+    "level": "wild",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Describe our classic truth-or-dare showdown from your angle — specifically the best five seconds.",
+    "is_reserve": 1
+  }
+]
