@@ -15,11 +15,7 @@ export type PigDiceMove =
   | { type: 'roll'; die?: number }
   | { type: 'hold' };
 
-export const pigDiceGame: Game<PigDiceState, PigDiceMove> = {
-  slug: 'pig-dice',
-  name: 'Pig Dice',
-  minPlayers: 2,
-  maxPlayers: 5,
+export const pigDiceGame: Game<PigDiceState, PigDiceMove, Record<string, never>> = {
   setup: (players) => ({
     players: [...players],
     scores: players.map(() => 0),

@@ -45,11 +45,7 @@ function nextActivePlayer(diceCounts: number[], fromIndex: number): number {
   return fromIndex;
 }
 
-export const liarsDiceGame: Game<LiarsDiceState, LiarsDiceMove> = {
-  slug: 'liars-dice',
-  name: "Liar's Dice",
-  minPlayers: 2,
-  maxPlayers: 5,
+export const liarsDiceGame: Game<LiarsDiceState, LiarsDiceMove, Record<string, never>> = {
   setup: (players) => {
     const diceCounts = players.map(() => 5);
     return {

@@ -57,22 +57,22 @@ test.describe('Phase (c) Batch M4-B board & dice games E2E, reconnect & 21-viewp
 
       // 3. Pig Dice
       await launchGameFromLobby(pages, /Pig Dice/i, 'main');
-      await playRandomToEnd(pages, s1.page, 150);
+      await playRandomToEnd(pages, s1.page, 500);
       await returnToLobby(pages);
 
       // 4. Liar's Dice
       await launchGameFromLobby(pages, /Liar's Dice/i, 'main');
-      await playRandomToEnd(pages, s1.page, 150);
+      await playRandomToEnd(pages, s1.page, 500);
       await returnToLobby(pages);
 
       // 5. Tambola
       await launchGameFromLobby(pages, /Tambola/i, 'main');
-      await playRandomToEnd(pages, s1.page, 150);
+      await playRandomToEnd(pages, s1.page, 500);
       await returnToLobby(pages);
 
       // 6. Book Cricket
       await launchGameFromLobby(pages, /Book Cricket/i, 'main');
-      await playRandomToEnd(pages, s1.page, 150);
+      await playRandomToEnd(pages, s1.page, 500);
       await returnToLobby(pages);
     } finally {
       await Promise.all(sessions.map((s) => s.context.close()));

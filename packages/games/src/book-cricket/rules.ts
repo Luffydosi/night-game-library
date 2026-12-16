@@ -20,11 +20,7 @@ export interface BookCricketMove {
 const MAX_WICKETS = 2;
 const MAX_BALLS = 60;
 
-export const bookCricketGame: Game<BookCricketState, BookCricketMove> = {
-  slug: 'book-cricket',
-  name: 'Book Cricket',
-  minPlayers: 2,
-  maxPlayers: 5,
+export const bookCricketGame: Game<BookCricketState, BookCricketMove, Record<string, never>> = {
   setup: (players) => ({
     players: [...players],
     runs: players.map(() => 0),

@@ -38,11 +38,7 @@ export function getLegalLudoTokens(tokens: number[], roll: number): number[] {
   return legal;
 }
 
-export const ludoGame: Game<LudoState, LudoMove> = {
-  slug: 'ludo',
-  name: 'Ludo',
-  minPlayers: 2,
-  maxPlayers: 4,
+export const ludoGame: Game<LudoState, LudoMove, Record<string, never>> = {
   setup: (players) => ({
     players: [...players],
     tokens: players.map(() => [-1, -1, -1, -1]),

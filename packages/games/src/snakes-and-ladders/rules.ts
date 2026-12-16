@@ -42,11 +42,7 @@ export interface SnakesAndLaddersMove {
   die?: number;
 }
 
-export const snakesAndLaddersGame: Game<SnakesAndLaddersState, SnakesAndLaddersMove> = {
-  slug: 'snakes-and-ladders',
-  name: 'Snakes and Ladders',
-  minPlayers: 2,
-  maxPlayers: 5,
+export const snakesAndLaddersGame: Game<SnakesAndLaddersState, SnakesAndLaddersMove, Record<string, never>> = {
   setup: (players) => ({
     players: [...players],
     positions: players.map(() => 0),

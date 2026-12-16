@@ -92,11 +92,7 @@ export function generateTambolaTicket(): TambolaTicket {
   return ticket;
 }
 
-export const tambolaGame: Game<TambolaState, TambolaMove> = {
-  slug: 'tambola',
-  name: 'Tambola',
-  minPlayers: 2,
-  maxPlayers: 5,
+export const tambolaGame: Game<TambolaState, TambolaMove, Record<string, never>> = {
   setup: (players) => {
     const tickets = players.map(() => generateTambolaTicket());
     const marked = players.map(() => [
