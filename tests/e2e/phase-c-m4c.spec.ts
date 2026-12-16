@@ -132,7 +132,7 @@ async function playChineseCheckersToEnd(pages: Page[], s1Page: Page, maxSteps = 
   }
 }
 
-async function playDraughtsToEnd(pages: Page[], s1Page: Page, maxSteps = 1500) {
+async function playDraughtsToEnd(pages: Page[], s1Page: Page, maxSteps = 1200) {
   for (let step = 0; step < maxSteps; step++) {
     if (await isGameDone(s1Page)) break;
     for (let pIdx = 0; pIdx < pages.length; pIdx++) {
@@ -141,13 +141,18 @@ async function playDraughtsToEnd(pages: Page[], s1Page: Page, maxSteps = 1500) {
         if (!/your turn/i.test(document.body.innerText)) return null;
         const pieces = Array.from(document.querySelectorAll(`main button[data-owner="${playerIdx}"]`)) as HTMLButtonElement[];
         if (pieces.length === 0) return null;
-        const fwd = playerIdx === 0 ? [-18, -14, 18, 14, -9, -7, 9, 7] : [18, 14, -18, -14, 9, 7, -9, -7];
         const allMoves: { piece: HTMLButtonElement; targetSq: number; isJump: boolean }[] = [];
         for (const piece of pieces) {
           const sq = parseInt(piece.getAttribute('data-square') ?? '-1', 10);
           if (sq < 0) continue;
+          const isKing = (piece.textContent ?? '').includes('K');
+          const offs = isKing
+            ? [18, 14, -18, -14, 9, 7, -9, -7]
+            : playerIdx === 0
+              ? [18, 14, 9, 7]
+              : [-18, -14, -9, -7];
           const col = sq % 8;
-          for (const off of fwd) {
+          for (const off of offs) {
             const tSq = sq + off;
             if (tSq < 0 || tSq >= 64) continue;
             const isJump = Math.abs(off) > 10;
@@ -177,7 +182,7 @@ async function playDraughtsToEnd(pages: Page[], s1Page: Page, maxSteps = 1500) {
       }, pick);
       break;
     }
-    await s1Page.waitForTimeout(5);
+    await s1Page.waitForTimeout(10);
   }
 }
 
