@@ -1,0 +1,55 @@
+{
+  "name": "@ngl/engines",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./core": {
+      "types": "./src/core/index.ts",
+      "default": "./src/core/index.ts"
+    },
+    "./turn": {
+      "types": "./src/turn/index.ts",
+      "default": "./src/turn/index.ts"
+    },
+    "./cards": {
+      "types": "./src/cards/index.ts",
+      "default": "./src/cards/index.ts"
+    },
+    "./prompts": {
+      "types": "./src/prompts/index.ts",
+      "default": "./src/prompts/index.ts"
+    },
+    "./secret": {
+      "types": "./src/secret/index.ts",
+      "default": "./src/secret/index.ts"
+    },
+    "./draw": {
+      "types": "./src/draw/index.ts",
+      "default": "./src/draw/index.ts"
+    },
+    "./word": {
+      "types": "./src/word/index.ts",
+      "default": "./src/word/index.ts"
+    },
+    "./physics": {
+      "types": "./src/physics/index.ts",
+      "default": "./src/physics/index.ts"
+    },
+    "./live": {
+      "types": "./src/live/index.ts",
+      "default": "./src/live/index.ts"
+    }
+  },
+  "dependencies": {
+    "@ngl/content": "workspace:*",
+    "matter-js": "^0.20.0"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  }
+}

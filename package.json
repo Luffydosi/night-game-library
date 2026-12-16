@@ -9,7 +9,7 @@
   },
   "scripts": {
     "typecheck": "pnpm -r --if-present typecheck",
-    "build": "pnpm -r --if-present build",
+    "build": "pnpm --filter @ngl/web build && pnpm --filter @ngl/worker build",
     "db:migrate:local": "wrangler d1 migrations apply ngl-db --local --force",
     "db:sync:cards": "node scripts/sync-card-migrations.mjs",
     "test:cards": "vitest run --project cards",

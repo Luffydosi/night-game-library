@@ -1,0 +1,16 @@
+{
+  "name": "@ngl/worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --config vitest.config.ts",
+    "build": "wrangler deploy --config ../../wrangler.toml --dry-run --outdir dist"
+  },
+  "dependencies": {
+    "@ngl/content": "workspace:*",
+    "@ngl/engines": "workspace:*",
+    "@ngl/games": "workspace:*"
+  }
+}

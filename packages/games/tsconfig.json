@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "paths": {
+      "@ngl/engines": ["../engines/src/index.ts"],
+      "@ngl/engines/*": ["../engines/src/*"],
+      "@ngl/content": ["../content/src/index.ts"],
+      "@ngl/content/*": ["../content/src/*"]
+    }
+  },
+  "include": ["src/**/*.ts"]
+}

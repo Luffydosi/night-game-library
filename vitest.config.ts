@@ -37,12 +37,7 @@ export default defineConfig({
           include: ['**/*.sim.test.ts', 'tests/harness/sim*.test.ts'],
         },
       },
-      {
-        test: {
-          name: 'worker',
-          include: ['apps/worker/**/*.test.ts'],
-        },
-      },
+      'apps/worker/vitest.config.ts',
     ],
   },
 });

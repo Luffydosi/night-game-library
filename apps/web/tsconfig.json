@@ -1,0 +1,18 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "types": ["vite/client"],
+    "paths": {
+      "@ngl/engines": ["../../packages/engines/src/index.ts"],
+      "@ngl/engines/*": ["../../packages/engines/src/*"],
+      "@ngl/games": ["../../packages/games/src/index.ts"],
+      "@ngl/games/registry": ["../../packages/games/src/registry.ts"],
+      "@ngl/games/*": ["../../packages/games/src/*"],
+      "@ngl/content": ["../../packages/content/src/index.ts"],
+      "@ngl/content/*": ["../../packages/content/src/*"]
+    }
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx"]
+}
