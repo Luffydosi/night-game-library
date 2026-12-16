@@ -1,25 +1,22 @@
 # Night Game Library — Session Handoff
 
 **Last updated:** 2026-12-17
-**Progress:** **117 `ready`** / **0 `beta`** / **0 `todo`** (100% of all 117 playable slugs / 112 canonical bible entries!)
+**Quality Audit Status:** **0 `ready`** / **117 `beta`** / **0 `todo`** under [docs/QUALITY.md](./QUALITY.md) (baseline functional engines existed at `4322d20`).
 
 ## Done
-- **M0 (`cd94590`)**: Monorepo scaffolding, D1 schema, `cards.json` 418-card import, `docs/status.md`.
-- **M1 & M2 / Phase (a) (`1f5786f`)**: 8 shared engines, auth, `RoomDO` SQLite + WebSocket Hibernation, Lobby/Chat/Editors.
-- **M3 / Phase (b) (`b26b82b`..`be3a5bf`) — 36/36 `ready`**: All card, prompt, and secret-choice games + 11,900 question cards (`0003_sync_cards.sql`).
-- **M4 / Phase (c) (`d345f27`) — 35/35 `ready`**: All board, strategy, and dice games.
-- **M5 / Phase (d) (`daadf0b`) — 24/24 `ready`**: All drawing, word, and co-op puzzle/party games.
-- **M6 / Phase (e) COMPLETE — 22/22 `ready`**:
-  - Batch A (`66bd73a`, 5): `pong`, `three-sided-pong`, `air-hockey`, `darts`, `bowling`.
-  - Batch B (`7e2feca`, 5): `tank-trouble`, `carrom`, `8-ball-pool`, `mini-golf`, `jenga`.
-  - Batch C (`275a75d`, 6): `worms`, `puzzle-bobble`, `tetris`, `chrome-dino`, `asteroids`, `bomberman`.
-  - Batch D (verified & ready, 6): `slither-io`, `agar-io`, `mario-kart`, `splatoon`, `zombie-last-stand` (`★`), `among-us`. Passing `m6d.test.ts` (6/6, 1k sims), `m6d.leaks.test.ts` (role/task leak & JSON serialization), and `phase-e-m6d.spec.ts` (4 sessions + 21-viewport matrix + reload/reconnect).
+- **M0–M6 Functional Baseline (`4322d20`)**: All 117 playable slugs (112 canonical bible entries), D1/DO Room, 11,900 question cards, unit/leak/sim/worker/21-viewport E2E baseline.
+- **Step 1 — Honest Audit & Asset Inventory (`docs/audit.md`, `docs/assets.md`)**:
+  - Audited all 117 games honestly row-by-row (`exists, rules, visuals, phone, network, tests, status`).
+  - Identified 24 Tailwind-broken slugs (`22` view files using Tailwind classes without Tailwind installed), `35` views with emoji characters, `7` missing `docs/rules/<slug>.md` files (`★` originals), incomplete rule sections, missing `onTimeout`/`forfeit` handlers, missing lazy-loading (`1,022.69 kB` eager bundle), missing shell Pause/Rematch/Quit/How-to-Play/Sound/Vibration controls, Worker security/noindex/quota/restore gaps, and `0` screenshot evidence.
+  - Created `docs/assets.md` documenting runtime dependencies (`react` MIT, `chess.js` BSD-2-Clause, `matter-js` MIT; `pnpm audit --prod` = 0 vulns), fonts, content packs, and vectors.
 
 ## In Progress
-- None — all phases (a)–(e) (`117/117` playable slugs / `112/112` canonical bible entries) are complete and marked `ready`.
+- **Step 2 — Shared Platform Hardening (`lazy loading`, `GameShell` Pause/Rematch/Quit/How-to-Play, Web Audio SFX + Vibration toggles, Zoom/Scroll lock, Worker security/Origin/CSP/robots/logout-all/quota/restore)**.
 
 ## Next Step
-- Ready for production Cloudflare deployment via the GitHub-connected Cloudflare Workers integration (`wrangler.toml`, `migrations/0001_init.sql`..`0003_sync_cards.sql`, `apps/worker`, `apps/web`).
+1. Refactor `packages/games/src/views.ts` / `apps/web/src/games/registry.ts` to per-game `React.lazy()` code splitting.
+2. Add procedural Web Audio SFX (`apps/web/src/utils/audio.ts`) with separate Sound & Vibration switches, zoom/scroll lock during active play, reduced-motion styling, and per-game How-to-Play + Pause/Resume + Rematch + Quit in `GameShell` + `RoomDO`.
+3. Add Worker/web security (`Origin` check on `/ws`, 64 KiB WS payload cap, CSP/`X-Robots-Tag`, `robots.txt`, `POST /api/auth/logout-all`, quota indicator + DB restore test) and network-fault tests.
 
 ## Commands to Run
 ```bash
@@ -30,11 +27,10 @@ pnpm test:leaks
 pnpm test:sim
 pnpm test:worker
 pnpm build
-node scripts/run-e2e.mjs tests/e2e/phase-c-m4d.spec.ts
+pnpm audit --prod
 ```
 
 ## Known Problems / Notes
-- `apps/web` does **not** use Tailwind CSS (`tokens.css` + `layout.css` only). Always build game views with `<SvgBoard viewBox="...">`, `<ResponsiveCanvas>`, or explicit inline CSS (`display: grid` / `display: flex`)—never Tailwind utility classes.
-- `layout.css` enforces `min-width: 44px; min-height: 44px` on `<button>` elements, which `auditDeviceMatrix` also checks (`>= 44px`). Use `<SvgBoard>` SVG elements for dense grids (9×9, 10×10, 15×15, 20×20) and keep `<button>` elements for >=44px controls.
-- Card question banks: D1 migrations (`0001_init.sql`..`0003_sync_cards.sql`) are synced (`11,900` cards); check `pnpm test:cards` if editing card JSONs.
-- Earlier game views in M4-A/B/C used Tailwind utility classes in JSX strings before this note—consider auditing or keeping them working cleanly on final full-E2E pass (their E2E specs already pass `auditDeviceMatrix`).
+- **Pre-existing repo state:** `cards.json` was removed in working tree earlier (`D cards.json`) after migrating into `packages/content/cards/*.json`; do not commit unrelated deletion without verifying, keep staging explicit (`git add docs/...`).
+- **Case sensitivity:** 15 M4 views in `packages/games/src/*/View.tsx` have capital `V`; preserve exact casing in imports for Linux compatibility.
+- **Dev advisories:** `pnpm audit --prod` reports 0 vulnerabilities; devDependencies (`@cloudflare/vitest-pool-workers` / `wrangler`) report 22 `undici`/`sharp`/`zod`/`ws` advisories.
