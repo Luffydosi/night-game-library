@@ -113,9 +113,15 @@ export function App() {
         'paranoia',
         'hot-takes',
         'compliment-roulette',
+        'memory-lane',
+        'two-truths-one-lie',
+        'how-well-do-you-know-me',
+        'heads-up',
       ].includes(room.game)
   );
-  const supportsUndoVote = Boolean(room.game && room.game.startsWith('custom:'));
+  const supportsUndoVote = Boolean(
+    room.game && (room.game.startsWith('custom:') || room.lobby?.selectedSettings?.allowUndo === true)
+  );
 
   if (authLoading) {
     return (

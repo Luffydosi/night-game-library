@@ -33,7 +33,7 @@ describe('@ngl/games catalog and registry', () => {
       expect(meta.minPlayers).toBeGreaterThanOrEqual(2);
       expect(meta.maxPlayers).toBeLessThanOrEqual(5);
       expect(meta.minPlayers).toBeLessThanOrEqual(meta.maxPlayers);
-      expect(meta.status).toBe('todo');
+      expect(['ready', 'beta', 'todo']).toContain(meta.status);
       if (meta.adaptationMode === 'winner-stays') {
         expect(meta.winnerStaysCap).toBeDefined();
         expect(meta.winnerStaysCap!).toBeLessThanOrEqual(meta.maxPlayers);
