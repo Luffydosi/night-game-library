@@ -83,6 +83,10 @@ import { splendorGame } from './splendor/rules';
 import { azulGame } from './azul/rules';
 import { cluedoGame } from './cluedo/rules';
 import { ticketToRideGame } from './ticket-to-ride/rules';
+import { catanGame } from './catan/rules';
+import { monopolyGame } from './monopoly/rules';
+import { carcassonneGame } from './carcassonne/rules';
+import { riskGame } from './risk/rules';
 
 export const DEFAULT_GAME_REGISTRY: GameRegistry = createGameRegistry();
 
@@ -153,6 +157,10 @@ registerGame(DEFAULT_GAME_REGISTRY, 'splendor', splendorGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'azul', azulGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'cluedo', cluedoGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'ticket-to-ride', ticketToRideGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'catan', catanGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'monopoly', monopolyGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'carcassonne', carcassonneGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'risk', riskGame);
 
 export {
   truthOrDareGame,
@@ -239,4 +247,8 @@ export {
   azulGame,
   cluedoGame,
   ticketToRideGame,
+  catanGame,
+  monopolyGame,
+  carcassonneGame,
+  riskGame,
 };

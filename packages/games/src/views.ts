@@ -73,6 +73,10 @@ import { SplendorView } from './splendor/view';
 import { AzulView } from './azul/view';
 import { CluedoView } from './cluedo/view';
 import { TicketToRideView } from './ticket-to-ride/view';
+import { CatanView } from './catan/view';
+import { MonopolyView } from './monopoly/view';
+import { CarcassonneView } from './carcassonne/view';
+import { RiskView } from './risk/view';
 
 export const GAME_VIEW_REGISTRY: Map<string, ComponentType<GameViewProps>> = new Map();
 
@@ -143,3 +147,7 @@ GAME_VIEW_REGISTRY.set('splendor', SplendorView);
 GAME_VIEW_REGISTRY.set('azul', AzulView);
 GAME_VIEW_REGISTRY.set('cluedo', CluedoView);
 GAME_VIEW_REGISTRY.set('ticket-to-ride', TicketToRideView);
+GAME_VIEW_REGISTRY.set('catan', CatanView);
+GAME_VIEW_REGISTRY.set('monopoly', MonopolyView);
+GAME_VIEW_REGISTRY.set('carcassonne', CarcassonneView);
+GAME_VIEW_REGISTRY.set('risk', RiskView);

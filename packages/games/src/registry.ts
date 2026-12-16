@@ -498,7 +498,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'official-expansion',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-E2 verified (rules, 2-5p 4k sim, devDeck/hand leak, SVG hex board, 21-vp E2E & reconnect `phase-c-m4e2.spec.ts`)',
   },
   {
     slug: 'uno',
@@ -518,7 +519,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-E2 verified (rules, 2-5p 4k sim, Chance/Chest leak, SVG Atlantic City, 21-vp E2E `phase-c-m4e2.spec.ts`)',
   },
   {
     slug: 'carrom',
@@ -1004,7 +1006,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-E2 verified (rules, 72-tile 2-5p 4k sim, tile stack leak, dynamic SVG, 21-vp E2E `phase-c-m4e2.spec.ts`)',
   },
   {
     slug: 'splendor',
@@ -1049,7 +1052,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-E2 verified (rules, 42-territory 2-5p 4k sim, card hand/deck leak, SVG map, 21-vp E2E `phase-c-m4e2.spec.ts`)',
   },
   {
     slug: '8-ball-pool',

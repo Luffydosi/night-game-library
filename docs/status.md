@@ -21,9 +21,9 @@ Precedence order: **`AGENTS.md` > later `docs/game-bible.md` > earlier `docs/gam
 
 - **Total bible entries:** 112
 - **Total playable slugs:** 117
-- **ready:** 67
+- **ready:** 71
 - **beta:** 0
-- **todo:** 50
+- **todo:** 46
 - **Last updated:** 2026-12-16
 
 ---
@@ -81,9 +81,9 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 41 | `compliment-roulette` | ★ Compliment Roulette | 9 | `prompts` | 2–5 | M3 (b) | Sec 22 | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
 | 42 | `memory-lane` | ★ Memory Lane | 9 | `prompts` | 2–5 | M3 (b) | Sec 22 | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
 | 43 | `time-capsule` | ★ Time Capsule | 9 | `prompts` | 2–5 | M3 (b) | Sec 22 | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
-| 44 | `catan` | Catan | 12 | `turn` | 2–5 (2p Catan for Two; 3–4 base; 5p 5–6 Ext) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
+| 44 | `catan` | Catan | 12 | `turn` | 2–5 (2p Catan for Two; 3–4 base; 5p 5–6 Ext) | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-E2 verified (unit, 2–5p 4k sim, deck/hand leak, SVG hex, 21-vp E2E & reconnect `phase-c-m4e2.spec.ts`) |
 | 45 | `uno` | Uno | 12 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D3 complete (unit, 1k sim 2–5p, leak, UI) |
-| 46 | `monopoly` | Monopoly | 12 | `turn` | 2–5 | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
+| 46 | `monopoly` | Monopoly | 12 | `turn` | 2–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-E2 verified (unit, 2–5p 4k sim, Chance/Chest leak, SVG board, 21-vp E2E `phase-c-m4e2.spec.ts`) |
 | 47 | `carrom` | Carrom | 12 | `physics` | 2 or 4 (winner-stays 3/5) | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 48 | `battleship` | Battleship | 12 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-C verified (rules, 1k sim, ship leak check, view, 21-vp E2E `phase-c-m4c.spec.ts`) |
 | 49 | `hand-cricket` | Hand Cricket | 12 | `secret` | 2 active (innings rotation 3–5) | M3 (b) | pass | pass | pass | pass (2p) | pass | pass | `ready` | Toss + 1–6 fingers + chase + RoomDO winner-stays across 5p |
@@ -128,11 +128,11 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 87 | `quoridor` | Quoridor | 18 | `turn` | 2 or 4 (winner-stays 3/5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-D verified (unit, 1k sim 2/4p, SVG view, 21-vp E2E `phase-c-m4d.spec.ts`) |
 | 88 | `blokus` | Blokus | 18 | `turn` | 2–4 (winner-stays 5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-D verified (unit, 1k sim 2–4p, SVG view, 21-vp E2E `phase-c-m4d.spec.ts`) |
 | 89 | `ticket-to-ride` | Ticket to Ride | 18 | `turn` | 2–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-E1 verified (unit, 4k sim 2–5p, ticket leak, SVG map, 21-vp E2E `phase-c-m4e1.spec.ts`) |
-| 90 | `carcassonne` | Carcassonne | 18 | `turn` | 2–5 | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
+| 90 | `carcassonne` | Carcassonne | 18 | `turn` | 2–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-E2 verified (unit, 72-tile 2–5p 4k sim, stack leak, dynamic SVG, 21-vp E2E `phase-c-m4e2.spec.ts`) |
 | 91 | `splendor` | Splendor | 18 | `turn` | 2–4 (winner-stays 5) | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-E1 verified (unit, 3k sim 2–4p, reserved leak, SVG, 21-vp E2E & reconnect `phase-c-m4e1.spec.ts`) |
 | 92 | `azul` | Azul | 18 | `turn` | 2–4 (winner-stays 5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-E1 verified (unit, 3k sim 2–4p, SVG wall/boards, 21-vp E2E `phase-c-m4e1.spec.ts`) |
 | 93 | `cluedo` | Cluedo | 18 | `secret` | 3–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-E1 verified (unit, 3k sim 3–5p, CaseFile/hand leak, SVG mansion, 21-vp E2E `phase-c-m4e1.spec.ts`) |
-| 94 | `risk` | Risk | 18 | `turn` | 2–5 | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
+| 94 | `risk` | Risk | 18 | `turn` | 2–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-E2 verified (unit, 42-territory 2–5p 4k sim, card leak, SVG map, 21-vp E2E `phase-c-m4e2.spec.ts`) |
 | 95 | `8-ball-pool` | 8-Ball Pool | 18 | `physics` | 2 (winner-stays 3–5) | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 96 | `mini-golf` | Mini Golf | 18 | `physics` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 97 | `darts` | Darts | 18 | `physics` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
