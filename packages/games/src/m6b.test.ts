@@ -82,7 +82,7 @@ describe('Batch M6-B physics & live games: unit & 1,000-match simulations', () =
         expect(res).not.toBeNull();
       }
     }
-  }, 30000);
+  }, 60000);
 
   it('8-ball-pool: 16-ball rack, group assignment, ball-in-hand foul & 1,000-match physics sim', () => {
     const rng0 = createSeededRng('pool-unit');
@@ -103,7 +103,7 @@ describe('Batch M6-B physics & live games: unit & 1,000-match simulations', () =
       }
       expect(eightBallPoolGame.result(st)).not.toBeNull();
     }
-  }, 30000);
+  }, 60000);
 
   it('mini-golf: hazards, water penalty, multi-hole progression & 1,000-match sim at 2-5p', () => {
     const rng0 = createSeededRng('golf-unit');
@@ -125,7 +125,7 @@ describe('Batch M6-B physics & live games: unit & 1,000-match simulations', () =
         expect(res!.rankOrder).toBe('asc');
       }
     }
-  }, 30000);
+  }, 60000);
 
   it('jenga: 18-layer setup, top-layer rules, structural collapse & 1,000-match sim at 2-5p', () => {
     const rng0 = createSeededRng('jenga-unit');

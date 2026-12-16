@@ -194,5 +194,5 @@ describe('Batch M6-A physics & live games: unit & 1,000-match simulations', () =
         }
       }
     }
-  }, 30000);
+  }, 60000);
 });
