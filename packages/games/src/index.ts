@@ -64,6 +64,14 @@ import { pigDiceGame } from './pig-dice/rules';
 import { liarsDiceGame } from './liars-dice/rules';
 import { tambolaGame } from './tambola/rules';
 import { bookCricketGame } from './book-cricket/rules';
+import { chineseCheckersGame, getReachableHoles } from './chinese-checkers/rules';
+import { battleshipGame } from './battleship/rules';
+import { chessGame } from './chess/rules';
+import { draughtsGame, getLegalDraughtsMoves } from './draughts/rules';
+import { othelloGame, getOthelloFlips, hasOthelloMove } from './othello/rules';
+import { backgammonGame, getLegalBackgammonMoves } from './backgammon/rules';
+import { mancalaGame } from './mancala/rules';
+import { goGame } from './go/rules';
 
 export const DEFAULT_GAME_REGISTRY: GameRegistry = createGameRegistry();
 
@@ -115,6 +123,14 @@ registerGame(DEFAULT_GAME_REGISTRY, 'pig-dice', pigDiceGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'liars-dice', liarsDiceGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'tambola', tambolaGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'book-cricket', bookCricketGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'chinese-checkers', chineseCheckersGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'battleship', battleshipGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'chess', chessGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'draughts', draughtsGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'othello', othelloGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'backgammon', backgammonGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'mancala', mancalaGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'go', goGame);
 
 export {
   truthOrDareGame,
@@ -177,4 +193,17 @@ export {
   liarsDiceGame,
   tambolaGame,
   bookCricketGame,
+  chineseCheckersGame,
+  getReachableHoles,
+  battleshipGame,
+  chessGame,
+  draughtsGame,
+  getLegalDraughtsMoves,
+  othelloGame,
+  getOthelloFlips,
+  hasOthelloMove,
+  backgammonGame,
+  getLegalBackgammonMoves,
+  mancalaGame,
+  goGame,
 };

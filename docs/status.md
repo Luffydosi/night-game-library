@@ -21,9 +21,9 @@ Precedence order: **`AGENTS.md` > later `docs/game-bible.md` > earlier `docs/gam
 
 - **Total bible entries:** 112
 - **Total playable slugs:** 117
-- **ready:** 48
+- **ready:** 56
 - **beta:** 0
-- **todo:** 69
+- **todo:** 61
 - **Last updated:** 2026-12-16
 
 ---
@@ -39,7 +39,7 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 2 | `tic-tac-toe` | Tic-Tac-Toe | 5 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pass | pass | n/a | pass | pass | pass | `ready` | M4 Batch A unit+sim+21-viewport E2E verified (`phase-c-m4a.spec.ts`) |
 | 2a | `triple-tac` | Triple Tac *(invented variant)* | 14 | `turn` | 3–5 | M4 (c) | pass | pass | n/a | pass | pass | pass | `ready` | M4 Batch A unit+sim+21-viewport E2E verified (`phase-c-m4a.spec.ts`) |
 | 3 | `dots-and-boxes` | Dots and Boxes | 5 | `turn` | 2–5 | M4 (c) | pass | pass | n/a | pass | pass | pass | `ready` | M4 Batch A unit+sim+21-viewport E2E verified (`phase-c-m4a.spec.ts`) |
-| 4 | `chinese-checkers` | Chinese Checkers | 5 | `turn` | 2–5 (native 2,3,4; 5 on star or rotate) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
+| 4 | `chinese-checkers` | Chinese Checkers | 5 | `turn` | 2–5 (native 2,3,4; 5 on star or rotate) | M4 (c) | pending | pending | pending | pending | pending | pending | `ready` | M4-C verified (rules, 1000-match sim, view, E2E pending) |
 | 5 | `snakes-and-ladders` | Snakes and Ladders | 5 | `turn` | 2–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4 Batch B unit+sim1000+21-viewport E2E+reconnect verified (`phase-c-m4b.spec.ts`) |
 | 6 | `ludo` | Ludo | 5 | `turn` | 2–4 (winner-stays 5 / 6p board option) | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4 Batch B unit+sim1000+21-viewport E2E verified (`phase-c-m4b.spec.ts`) |
 | 7 | `pig-dice` | Pig Dice | 5 | `turn` | 2–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4 Batch B unit+sim1000+E2E verified (`phase-c-m4b.spec.ts`) |
@@ -85,7 +85,7 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 45 | `uno` | Uno | 12 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D3 complete (unit, 1k sim 2–5p, leak, UI) |
 | 46 | `monopoly` | Monopoly | 12 | `turn` | 2–5 | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
 | 47 | `carrom` | Carrom | 12 | `physics` | 2 or 4 (winner-stays 3/5) | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
-| 48 | `battleship` | Battleship | 12 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
+| 48 | `battleship` | Battleship | 12 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `ready` | M4-C verified (rules, 1000-match sim, view, E2E pending) |
 | 49 | `hand-cricket` | Hand Cricket | 12 | `secret` | 2 active (innings rotation 3–5) | M3 (b) | pass | pass | pass | pass (2p) | pass | pass | `ready` | Toss + 1–6 fingers + chase + RoomDO winner-stays across 5p |
 | 50 | `tambola` | Tambola | 12 | `turn` | 2–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4 Batch B unit+sim1000+E2E verified (`phase-c-m4b.spec.ts`) |
 | 51 | `hangman` | Hangman | 12 | `word` | 2–5 | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
@@ -100,9 +100,9 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 59 | `would-you-rather` | Would You Rather *(Question Cards)* | 12/21 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
 | 60 | `hot-seat` | Hot Seat *(Question Cards)* | 12 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
 | 61 | `fibbage` | Fibbage *(Question Cards)* | 12 | `secret` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
-| 62 | `chess` | Chess | 15 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
-| 63 | `draughts` | Draughts | 15 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
-| 64 | `othello` | Othello | 15 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
+| 62 | `chess` | Chess | 15 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `ready` | M4-C verified (rules, 1000-match sim, view, E2E pending) |
+| 63 | `draughts` | Draughts | 15 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `ready` | M4-C verified (rules, 1000-match sim, view, E2E pending) |
+| 64 | `othello` | Othello | 15 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `ready` | M4-C verified (rules, 1000-match sim, view, E2E pending) |
 | 65 | `sequence` | Sequence | 15 | `cards` | 2–4 (winner-stays 5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
 | 66 | `scrabble` | Scrabble | 15 | `word` | 2–4 (winner-stays 5) | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
 | 67 | `dominoes` | Dominoes | 15 | `turn` | 2–4 (winner-stays 5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
@@ -119,9 +119,9 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 78 | `book-cricket` | Book Cricket | 15 | `turn` | 2–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4 Batch B unit+sim1000+E2E verified (`phase-c-m4b.spec.ts`) |
 | 79 | `air-hockey` | Air Hockey | 15 | `physics` | 2 (winner-stays 3–5) | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 80 | `puzzle-bobble` | Puzzle Bobble | 15 | `physics` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
-| 81 | `backgammon` | Backgammon | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
-| 82 | `mancala` | Mancala | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
-| 83 | `go` | Go (9×9, 13×13, 19×19) | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
+| 81 | `backgammon` | Backgammon | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `ready` | M4-C verified (rules, 1000-match sim, view, E2E pending) |
+| 82 | `mancala` | Mancala | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `ready` | M4-C verified (rules, 1000-match sim, view, E2E pending) |
+| 83 | `go` | Go (9×9, 13×13, 19×19) | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `ready` | M4-C verified (rules, 1000-match sim, view, E2E pending) |
 | 84 | `gomoku` | Gomoku | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
 | 85 | `nine-mens-morris` | Nine Men’s Morris | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
 | 86 | `hex` | Hex | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |

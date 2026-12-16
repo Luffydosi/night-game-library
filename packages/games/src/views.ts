@@ -54,6 +54,14 @@ import { PigDiceView } from './pig-dice/view';
 import { LiarsDiceView } from './liars-dice/view';
 import { TambolaView } from './tambola/view';
 import { BookCricketView } from './book-cricket/view';
+import { ChineseCheckersView } from './chinese-checkers/View';
+import { BattleshipView } from './battleship/View';
+import { ChessView } from './chess/View';
+import { DraughtsView } from './draughts/View';
+import { OthelloView } from './othello/View';
+import { BackgammonView } from './backgammon/View';
+import { MancalaView } from './mancala/View';
+import { GoView } from './go/View';
 
 export const GAME_VIEW_REGISTRY: Map<string, ComponentType<GameViewProps>> = new Map();
 
@@ -105,3 +113,11 @@ GAME_VIEW_REGISTRY.set('pig-dice', PigDiceView);
 GAME_VIEW_REGISTRY.set('liars-dice', LiarsDiceView);
 GAME_VIEW_REGISTRY.set('tambola', TambolaView);
 GAME_VIEW_REGISTRY.set('book-cricket', BookCricketView);
+GAME_VIEW_REGISTRY.set('chinese-checkers', ChineseCheckersView);
+GAME_VIEW_REGISTRY.set('battleship', BattleshipView);
+GAME_VIEW_REGISTRY.set('chess', ChessView);
+GAME_VIEW_REGISTRY.set('draughts', DraughtsView);
+GAME_VIEW_REGISTRY.set('othello', OthelloView);
+GAME_VIEW_REGISTRY.set('backgammon', BackgammonView);
+GAME_VIEW_REGISTRY.set('mancala', MancalaView);
+GAME_VIEW_REGISTRY.set('go', GoView);

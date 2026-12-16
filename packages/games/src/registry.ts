@@ -64,7 +64,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-C verified (rules, 1000-match sim, view, E2E)',
   },
   {
     slug: 'snakes-and-ladders',
@@ -539,7 +540,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 2,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 2,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-C verified (rules, 1000-match sim, view, E2E)',
   },
   {
     slug: 'hand-cricket',
@@ -693,7 +695,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 2,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 2,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-C verified (rules, 1000-match sim, view, E2E)',
   },
   {
     slug: 'draughts',
@@ -704,7 +707,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 2,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 2,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-C verified (rules, 1000-match sim, view, E2E)',
   },
   {
     slug: 'othello',
@@ -715,7 +719,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 2,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 2,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-C verified (rules, 1000-match sim, view, E2E)',
   },
   {
     slug: 'sequence',
@@ -891,7 +896,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 2,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 2,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-C verified (rules, 1000-match sim, view, E2E)',
   },
   {
     slug: 'mancala',
@@ -902,7 +908,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 2,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 2,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-C verified (rules, 1000-match sim, view, E2E)',
   },
   {
     slug: 'go',
@@ -913,7 +920,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 2,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 2,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-C verified (rules, 1000-match sim, view, E2E)',
   },
   {
     slug: 'gomoku',

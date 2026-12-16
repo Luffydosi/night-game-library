@@ -18,7 +18,8 @@
     }
   },
   "dependencies": {
-    "@ngl/engines": "workspace:*"
+    "@ngl/engines": "workspace:*",
+    "chess.js": "^1.4.0"
   },
   "scripts": {
     "typecheck": "tsc -p tsconfig.json --noEmit"
