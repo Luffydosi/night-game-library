@@ -1,0 +1,3346 @@
+[
+ {
+  "id": "truth-or-dare-easy-veg-truth-01",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What is your most useless talent?"
+ },
+ {
+  "id": "truth-or-dare-easy-veg-truth-02",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What food could you eat every day for a week?"
+ },
+ {
+  "id": "truth-or-dare-easy-veg-truth-03",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What is the silliest thing that still scares you?"
+ },
+ {
+  "id": "truth-or-dare-easy-veg-truth-04",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "Which song do you secretly replay?"
+ },
+ {
+  "id": "truth-or-dare-easy-veg-truth-05",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What was your childhood nickname and who started it?"
+ },
+ {
+  "id": "truth-or-dare-easy-veg-truth-06",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What is the laziest thing you have ever done?"
+ },
+ {
+  "id": "truth-or-dare-easy-veg-truth-07",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "Which cartoon would you still watch today?"
+ },
+ {
+  "id": "truth-or-dare-easy-veg-truth-08",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What is the worst haircut you have had?"
+ },
+ {
+  "id": "truth-or-dare-easy-veg-truth-09",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What did you believe far too long as a child?"
+ },
+ {
+  "id": "truth-or-dare-easy-veg-truth-10",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "Which app eats most of your time?"
+ },
+ {
+  "id": "truth-or-dare-easy-veg-truth-11",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What is your go-to excuse for being late?"
+ },
+ {
+  "id": "truth-or-dare-easy-veg-truth-12",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What is the weirdest food combination you enjoy?"
+ },
+ {
+  "id": "truth-or-dare-easy-veg-truth-13",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "Who in this group would survive longest without a phone?"
+ },
+ {
+  "id": "truth-or-dare-easy-veg-truth-14",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What is the last thing you pretended to understand?"
+ },
+ {
+  "id": "truth-or-dare-easy-veg-truth-15",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What was your most embarrassing school moment?"
+ },
+ {
+  "id": "truth-or-dare-easy-veg-truth-16",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "Which chore do you avoid at all costs?"
+ },
+ {
+  "id": "truth-or-dare-easy-veg-truth-17",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What is the strangest dream you remember?"
+ },
+ {
+  "id": "truth-or-dare-easy-veg-truth-18",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What would your autobiography be called?"
+ },
+ {
+  "id": "truth-or-dare-easy-veg-truth-19",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What is one thing you are oddly competitive about?"
+ },
+ {
+  "id": "truth-or-dare-easy-veg-truth-20",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "Which emoji describes you this week, and why?"
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-01",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Talk like a news anchor until your next turn."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-02",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Sing the alphabet as a sad ballad."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-03",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Do your best impression of another player."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-04",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Narrate what you are doing like a wildlife documentary."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-05",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Speak without using the letter S for one minute."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-06",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Sell us the nearest object in 30 seconds."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-07",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Send the fifth photo in your gallery, if you are happy to."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-08",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Invent a jingle for this group."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-09",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Count backwards from 30 while others distract you."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-10",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Give a weather report for your room."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-11",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Draw yourself with your weaker hand and share it."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-12",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Make three animal sounds and let us guess."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-13",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Speak in questions only until your next turn."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-14",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Describe your day as a movie trailer."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-15",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Say a tongue twister three times fast."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-16",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Rename each player for one round."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-17",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Do a dramatic reading of your last shopping list."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-18",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Laugh like a film villain for ten seconds."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-19",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Explain the internet as if to a king from 1500."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-20",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Send a voice note pretending you won an award."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-truth-01",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What did you last lie about?"
+ },
+ {
+  "id": "truth-or-dare-medium-veg-truth-02",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "When did you last pretend to be fine?"
+ },
+ {
+  "id": "truth-or-dare-medium-veg-truth-03",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What is a habit you want to quit but haven't?"
+ },
+ {
+  "id": "truth-or-dare-medium-veg-truth-04",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What was your first impression of each of us?"
+ },
+ {
+  "id": "truth-or-dare-medium-veg-truth-05",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What is the pettiest reason you stopped liking someone?"
+ },
+ {
+  "id": "truth-or-dare-medium-veg-truth-06",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "Which message have you avoided replying to, and why?"
+ },
+ {
+  "id": "truth-or-dare-medium-veg-truth-07",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What compliment do you still remember?"
+ },
+ {
+  "id": "truth-or-dare-medium-veg-truth-08",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What are you most insecure about at work or study?"
+ },
+ {
+  "id": "truth-or-dare-medium-veg-truth-09",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "When were you last jealous, and of what?"
+ },
+ {
+  "id": "truth-or-dare-medium-veg-truth-10",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What is something you bought and regret?"
+ },
+ {
+  "id": "truth-or-dare-medium-veg-truth-11",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What rumour about yourself have you heard?"
+ },
+ {
+  "id": "truth-or-dare-medium-veg-truth-12",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What do you exaggerate when telling stories?"
+ },
+ {
+  "id": "truth-or-dare-medium-veg-truth-13",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "When did you last cry over something small?"
+ },
+ {
+  "id": "truth-or-dare-medium-veg-truth-14",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What is a mistake you laughed off but still think about?"
+ },
+ {
+  "id": "truth-or-dare-medium-veg-truth-15",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "Which of your opinions would start a fight here?"
+ },
+ {
+  "id": "truth-or-dare-medium-veg-truth-16",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What do you wish you were better at?"
+ },
+ {
+  "id": "truth-or-dare-medium-veg-truth-17",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What is something your family does not know about your daily life?"
+ },
+ {
+  "id": "truth-or-dare-medium-veg-truth-18",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "When did you feel left out recently?"
+ },
+ {
+  "id": "truth-or-dare-medium-veg-truth-19",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What is the hardest apology you have made?"
+ },
+ {
+  "id": "truth-or-dare-medium-veg-truth-20",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What goal have you quietly given up on?"
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-01",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Say one honest compliment to every player."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-02",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Show the oldest photo you are happy to share."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-03",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Imitate how you sound when you are annoyed."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-04",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Let the others choose your display name for three rounds."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-05",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Tell a two-minute story with no pauses or \"um\"."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-06",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Read your last sent emoji-only message and explain it."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-07",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Share your most played song and defend it."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-08",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Give a sincere 30-second thank you to someone here."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-09",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Confess one small thing you never told the group."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-10",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Do a mock job interview; others ask three questions."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-11",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Make up a poem about the player on your left in one minute."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-12",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Describe each player as a kitchen appliance."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-13",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Plan our next meet-up out loud in one minute."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-14",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Send a selfie with your most serious face."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-15",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Act out your morning routine using only sounds."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-16",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Give the group one piece of advice you need yourself."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-17",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Apologise dramatically for something tiny."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-18",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Reveal your screen time total for yesterday."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-19",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Let each player ask you one quick yes or no question."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-20",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Record a ten-second motivational speech for the group."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-truth-01",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What are you most afraid of losing?"
+ },
+ {
+  "id": "truth-or-dare-hard-veg-truth-02",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What do you wish this group understood about you?"
+ },
+ {
+  "id": "truth-or-dare-hard-veg-truth-03",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "When did one of us hurt you without knowing?"
+ },
+ {
+  "id": "truth-or-dare-hard-veg-truth-04",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What is a regret you have not made peace with?"
+ },
+ {
+  "id": "truth-or-dare-hard-veg-truth-05",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What makes you feel not good enough?"
+ },
+ {
+  "id": "truth-or-dare-hard-veg-truth-06",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "When did you last feel truly lonely?"
+ },
+ {
+  "id": "truth-or-dare-hard-veg-truth-07",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What is something you are struggling with right now?"
+ },
+ {
+  "id": "truth-or-dare-hard-veg-truth-08",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "If you could redo one year, which and why?"
+ },
+ {
+  "id": "truth-or-dare-hard-veg-truth-09",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What do you envy about each person here?"
+ },
+ {
+  "id": "truth-or-dare-hard-veg-truth-10",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What have you never forgiven yourself for?"
+ },
+ {
+  "id": "truth-or-dare-hard-veg-truth-11",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "Which friendship ending still bothers you?"
+ },
+ {
+  "id": "truth-or-dare-hard-veg-truth-12",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What do you think people get most wrong about you?"
+ },
+ {
+  "id": "truth-or-dare-hard-veg-truth-13",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What are you pretending to want?"
+ },
+ {
+  "id": "truth-or-dare-hard-veg-truth-14",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "When did this group help you without realising?"
+ },
+ {
+  "id": "truth-or-dare-hard-veg-truth-15",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What is the kindest thing you never thanked someone for?"
+ },
+ {
+  "id": "truth-or-dare-hard-veg-truth-16",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What do you fear your life will look like in ten years?"
+ },
+ {
+  "id": "truth-or-dare-hard-veg-truth-17",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What truth about yourself took longest to accept?"
+ },
+ {
+  "id": "truth-or-dare-hard-veg-truth-18",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What would you ask us if you knew we would answer honestly?"
+ },
+ {
+  "id": "truth-or-dare-hard-veg-truth-19",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "When did you feel most proud and told no one?"
+ },
+ {
+  "id": "truth-or-dare-hard-veg-truth-20",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "truth",
+  "text": "What do you need more of from your friends?"
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-01",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Tell each player one thing you admire about them."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-02",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Name something you want help with this month and ask for it."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-03",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Say something you have been putting off telling the group."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-04",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Describe your lowest moment this year, as briefly as you like."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-05",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Make one promise to the group with a date."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-06",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Tell us what you are proud of without joking about it."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-07",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Thank each player for one specific memory."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-08",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Share one goal and let the others hold you to it."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-09",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Answer one serious question chosen by each player."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-10",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Stay silent while each player says something good about you."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-11",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Write a two-line note to your younger self and read it."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-12",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Admit one thing you were wrong about with this group."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-13",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Tell the player on your left what you hope for them."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-14",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Describe the friend you want to be and one step toward it."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-15",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Read aloud the last thing you saved in your notes, if you wish."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-16",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Pick a day to check in on each player and announce it."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-17",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Share a worry and let the group ask gentle questions."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-18",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Say what you would miss most if this group ended."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-19",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Tell the story behind something you keep for sentimental reasons."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-20",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Apologise properly for one real thing, big or small."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-truth-01",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Who was your first celebrity crush?"
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-truth-02",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is your worst pickup line?"
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-truth-03",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Have you ever practised kissing on something?"
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-truth-04",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is the cheesiest thing you have done for a crush?"
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-truth-05",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "How old were you at your first crush?"
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-truth-06",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Which film scene made you blush?"
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-truth-07",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Have you ever stalked a crush's profile for hours?"
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-truth-08",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What nickname would make you melt?"
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-truth-09",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Have you ever waved back at someone who wasn't waving at you, to flirt?"
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-truth-10",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What do you notice first in someone attractive?"
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-truth-11",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Have you ever had a crush on a teacher?"
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-truth-12",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is your most used flirting move?"
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-truth-13",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Who flirted with you and you only realised later?"
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-truth-14",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is the worst date outfit you have worn?"
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-truth-15",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Have you ever rehearsed a text before sending it?"
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-truth-16",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What song would play during your romantic entrance?"
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-truth-17",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Ever had a crush on a friend's sibling?"
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-truth-18",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Tall, funny or smart: rank them."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-truth-19",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is the longest you stared at your phone waiting for a reply?"
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-truth-20",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Have you ever pretended to like something to impress someone?"
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-01",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Deliver your best pickup line to a player."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-02",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Flirt with a household object for 20 seconds."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-03",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Say \"good night\" in your most attractive voice."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-04",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Make the sound of a wink."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-05",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Describe your crush type as a food menu."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-06",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Sing one made-up romantic line to the player on your right."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-07",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Give a dating-app bio for the player on your left."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-08",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Read a weather report as if seducing the listener."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-09",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Act out bumping into your crush."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-10",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Confess your love to a vegetable."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-11",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Say the alphabet in a flirty voice up to J."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-12",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Invent a pet name for each player."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-13",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Describe your best angle like a sales pitch."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-14",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Do a dramatic breakup with your pillow."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-15",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Rate the group's flirting skills and explain."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-16",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Send your most flirtatious emoji combination to the chat."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-17",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Pretend to ask someone out at a tea stall."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-18",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Give a ten-second romantic movie monologue."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-19",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Let others pick a romantic title for you."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-20",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Whisper a grocery list like a secret."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-truth-01",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What instantly attracts you to someone?"
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-truth-02",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "How was your first kiss, honestly?"
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-truth-03",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is your biggest turn-off?"
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-truth-04",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Have you ever kissed someone and regretted it?"
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-truth-05",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is the riskiest text you have sent?"
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-truth-06",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Have you ever liked two people at once?"
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-truth-07",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is your idea of a perfect make-out soundtrack?"
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-truth-08",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Who was your most surprising attraction?"
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-truth-09",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Have you ever been caught in a romantic moment?"
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-truth-10",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is a green flag that makes you weak?"
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-truth-11",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What red flag do you keep falling for?"
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-truth-12",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "How many people have you kissed, if you want to say?"
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-truth-13",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Have you ever sent a message to the wrong person while flirting?"
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-truth-14",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Which part of a person do you find unexpectedly attractive?"
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-truth-15",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is the longest you have hidden a crush?"
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-truth-16",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Have you ever flirted just to get something?"
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-truth-17",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is your most embarrassing rejection?"
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-truth-18",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Have you ever gone back to an ex?"
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-truth-19",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What compliment on your body do you like most?"
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-truth-20",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is something romantic you pretend to hate?"
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-01",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Describe your ideal date night, start to end."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-02",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Do your most dramatic flirting for 30 seconds."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-03",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Say three things that make someone irresistible to you."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-04",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Narrate your first kiss like a sports replay."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-05",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Voice a perfume advertisement, very seductively."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-06",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Give the player on your left a flirting lesson."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-07",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Let the others write your dating bio and read it proudly."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-08",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Show us your \"I am interested\" voice versus your normal one."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-09",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Improvise a love letter to your bed."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-10",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Act out how you behave when a crush texts."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-11",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Rank the group as hypothetical dating-show contestants."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-12",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Say the most romantic line you have ever used."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-13",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Make a kissing sound that deserves an award."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-14",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Pitch yourself as a partner in 30 seconds."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-15",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Send a flirty two-line message to an imaginary match."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-16",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Read the last food you ordered as a love confession."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-17",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Confess which fictional character you would date and why."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-18",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Do a slow, dramatic \"hey, you up?\" three ways."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-19",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Give each player a romance-novel title."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-20",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Describe a kiss using only cooking words."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-truth-01",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What romantic or intimate wish do you rarely admit?"
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-truth-02",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Have you ever fancied someone you should not have?"
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-truth-03",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What do you wish a partner would do without being asked?"
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-truth-04",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is your biggest insecurity when getting close to someone?"
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-truth-05",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "When did you feel most desired?"
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-truth-06",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Have you ever faked interest to avoid hurting someone?"
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-truth-07",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is the most intense chemistry you have felt?"
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-truth-08",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What did an ex do that you secretly miss?"
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-truth-09",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is a boundary you learned the hard way?"
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-truth-10",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Have you ever had feelings for a close friend?"
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-truth-11",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What would make you forgive cheating, if anything?"
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-truth-12",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What intimate topic are you shy to discuss with a partner?"
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-truth-13",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is the biggest lie you told in a relationship?"
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-truth-14",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "When did jealousy make you act badly?"
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-truth-15",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What does intimacy mean to you beyond the physical?"
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-truth-16",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Have you ever wanted a no-strings arrangement?"
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-truth-17",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Who broke your heart most, and what did it change?"
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-truth-18",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is something you enjoy in romance that surprises people?"
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-truth-19",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is your deal-breaker in bed or out of it?"
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-truth-20",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What have you never told anyone about your love life, that you can share now?"
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-01",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Describe your most attractive quality without being modest."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-02",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Say what you would text your ideal person at midnight."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-03",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Tell us your love language with a real example."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-04",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Describe the best kiss you can imagine, keeping it classy."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-05",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Share one dating mistake and the lesson."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-06",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Act out the confession you never made, with no real names."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-07",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Give honest, kind dating advice to each player."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-08",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Say three things you want in your next relationship."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-09",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Describe your perfect slow-burn romance in one minute."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-10",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Admit your most shameless flirting moment."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-11",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Let each player ask one bold question; answer one of them."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-12",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Reveal the pet name you secretly want to be called."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-13",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Deliver a seductive two-line invitation to an imaginary partner."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-14",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Tell the story of a crush nobody here knew about."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-15",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Name your weakness: voice, smile or attention, and prove it with a story."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-16",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Describe how you show attraction without saying anything."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-17",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Make a toast to your worst romantic decision."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-18",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Give your love life a film title and summarise the plot."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-19",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Say what you are done pretending to like in dating."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-20",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Read a fake breakup letter from your future self to a bad habit in love."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-truth-01",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is the boldest place you have made out?"
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-truth-02",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is a fantasy you would actually admit to?"
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-truth-03",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is your most awkward moment in bed?"
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-truth-04",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What turns you on faster than you would like?"
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-truth-05",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Rate your own kissing out of 10 and defend it."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-truth-06",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is the wildest thing you have done for attraction?"
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-truth-07",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Have you ever been nearly caught getting intimate?"
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-truth-08",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is the strangest thing you have found attractive?"
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-truth-09",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Have you ever had a dream about someone that you could not look at after?"
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-truth-10",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is your guiltiest late-night search about romance?"
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-truth-11",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Where is your favourite place to be kissed?"
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-truth-12",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is the most daring message you have received?"
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-truth-13",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Lights on or off, and why?"
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-truth-14",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is one thing you are curious to try with a consenting partner?"
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-truth-15",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What mood killer have you experienced first-hand?"
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-truth-16",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What song should never play during a romantic moment, from experience?"
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-truth-17",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "Have you ever said the wrong name or nearly did?"
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-truth-18",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is your secret confidence trick before a date?"
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-truth-19",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What is the most scandalous rumour about you that was true?"
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-truth-20",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "truth",
+  "text": "What compliment would instantly undo you?"
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-01",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Moan the name of a vegetable as dramatically as you can."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-02",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Seduce an object near you for 30 seconds."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-03",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Read your last food order in your most seductive voice."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-04",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Act out your worst flirting attempt."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-05",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Give a 20-second pitch on why you are a great kisser."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-06",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Let the others pick your pet name for three rounds."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-07",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Fake the most over-the-top reaction to eating chocolate."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-08",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Narrate an awkward romantic moment like a cricket commentator."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-09",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Whisper a spicy-sounding sentence about doing laundry."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-10",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Give a mock award speech for \"Best Flirt\"."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-11",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Do a phone-hotline voice selling insurance."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-12",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Improvise a steamy romance-novel scene between two spoons."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-13",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Say \"come here\" in five escalating styles."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-14",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Sing your own bedroom intro theme."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-15",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Confess to your pillow what it has witnessed, keeping it funny."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-16",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Describe your kissing style as a product review."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-17",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Make the others blush using only compliments about an imaginary stranger."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-18",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Give a dramatic weather forecast of your love life tonight."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-19",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Read a tax rule as the most tempting thing ever said."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-20",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Invent a wild but harmless rumour about yourself and sell it."
+ },
+ {
+  "id": "never-have-i-ever-easy-veg-prompt-01",
+  "game": "never-have-i-ever",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "fallen asleep in a class or meeting"
+ },
+ {
+  "id": "never-have-i-ever-easy-veg-prompt-02",
+  "game": "never-have-i-ever",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "pretended my phone died"
+ },
+ {
+  "id": "never-have-i-ever-easy-veg-prompt-03",
+  "game": "never-have-i-ever",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "laughed at the wrong moment"
+ },
+ {
+  "id": "never-have-i-ever-easy-veg-prompt-04",
+  "game": "never-have-i-ever",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "re-gifted a present"
+ },
+ {
+  "id": "never-have-i-ever-easy-veg-prompt-05",
+  "game": "never-have-i-ever",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "talked to myself in public"
+ },
+ {
+  "id": "never-have-i-ever-easy-veg-prompt-06",
+  "game": "never-have-i-ever",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "forgotten a friend's birthday"
+ },
+ {
+  "id": "never-have-i-ever-easy-veg-prompt-07",
+  "game": "never-have-i-ever",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "eaten something off the floor"
+ },
+ {
+  "id": "never-have-i-ever-easy-veg-prompt-08",
+  "game": "never-have-i-ever",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "sung loudly thinking I was alone"
+ },
+ {
+  "id": "never-have-i-ever-medium-veg-prompt-01",
+  "game": "never-have-i-ever",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "cancelled plans and then enjoyed the night alone"
+ },
+ {
+  "id": "never-have-i-ever-medium-veg-prompt-02",
+  "game": "never-have-i-ever",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "read a message and replied days later on purpose"
+ },
+ {
+  "id": "never-have-i-ever-medium-veg-prompt-03",
+  "game": "never-have-i-ever",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "blamed someone else for my mistake"
+ },
+ {
+  "id": "never-have-i-ever-medium-veg-prompt-04",
+  "game": "never-have-i-ever",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "checked my own profile as a stranger would"
+ },
+ {
+  "id": "never-have-i-ever-medium-veg-prompt-05",
+  "game": "never-have-i-ever",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "lied about having seen a film"
+ },
+ {
+  "id": "never-have-i-ever-medium-veg-prompt-06",
+  "game": "never-have-i-ever",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "cried at an advertisement"
+ },
+ {
+  "id": "never-have-i-ever-medium-veg-prompt-07",
+  "game": "never-have-i-ever",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "taken credit for food I did not make"
+ },
+ {
+  "id": "never-have-i-ever-medium-veg-prompt-08",
+  "game": "never-have-i-ever",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "muted a friend"
+ },
+ {
+  "id": "never-have-i-ever-hard-veg-prompt-01",
+  "game": "never-have-i-ever",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "felt jealous of a friend's success"
+ },
+ {
+  "id": "never-have-i-ever-hard-veg-prompt-02",
+  "game": "never-have-i-ever",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "hidden that I was struggling"
+ },
+ {
+  "id": "never-have-i-ever-hard-veg-prompt-03",
+  "game": "never-have-i-ever",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "ended a friendship without explaining"
+ },
+ {
+  "id": "never-have-i-ever-hard-veg-prompt-04",
+  "game": "never-have-i-ever",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "said \"I'm fine\" and wished someone would ask again"
+ },
+ {
+  "id": "never-have-i-ever-hard-veg-prompt-05",
+  "game": "never-have-i-ever",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "doubted I belonged in a group"
+ },
+ {
+  "id": "never-have-i-ever-hard-veg-prompt-06",
+  "game": "never-have-i-ever",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "read something I should not have"
+ },
+ {
+  "id": "never-have-i-ever-hard-veg-prompt-07",
+  "game": "never-have-i-ever",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "held a grudge for over a year"
+ },
+ {
+  "id": "never-have-i-ever-hard-veg-prompt-08",
+  "game": "never-have-i-ever",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "lied to protect someone"
+ },
+ {
+  "id": "never-have-i-ever-easy-nonveg-prompt-01",
+  "game": "never-have-i-ever",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "had a crush on a friend's friend"
+ },
+ {
+  "id": "never-have-i-ever-easy-nonveg-prompt-02",
+  "game": "never-have-i-ever",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "practised a flirty face in the mirror"
+ },
+ {
+  "id": "never-have-i-ever-easy-nonveg-prompt-03",
+  "game": "never-have-i-ever",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "liked an old photo by mistake while stalking"
+ },
+ {
+  "id": "never-have-i-ever-easy-nonveg-prompt-04",
+  "game": "never-have-i-ever",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "blushed because of a text"
+ },
+ {
+  "id": "never-have-i-ever-easy-nonveg-prompt-05",
+  "game": "never-have-i-ever",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "had a crush on a cartoon character"
+ },
+ {
+  "id": "never-have-i-ever-easy-nonveg-prompt-06",
+  "game": "never-have-i-ever",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "flirted with a stranger for fun"
+ },
+ {
+  "id": "never-have-i-ever-easy-nonveg-prompt-07",
+  "game": "never-have-i-ever",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "written a name in a notebook"
+ },
+ {
+  "id": "never-have-i-ever-easy-nonveg-prompt-08",
+  "game": "never-have-i-ever",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "dressed up just to be noticed"
+ },
+ {
+  "id": "never-have-i-ever-medium-nonveg-prompt-01",
+  "game": "never-have-i-ever",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "kissed someone I had just met"
+ },
+ {
+  "id": "never-have-i-ever-medium-nonveg-prompt-02",
+  "game": "never-have-i-ever",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "sent a risky text to the wrong person"
+ },
+ {
+  "id": "never-have-i-ever-medium-nonveg-prompt-03",
+  "game": "never-have-i-ever",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "ghosted someone after a date"
+ },
+ {
+  "id": "never-have-i-ever-medium-nonveg-prompt-04",
+  "game": "never-have-i-ever",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "flirted with two people in one day"
+ },
+ {
+  "id": "never-have-i-ever-medium-nonveg-prompt-05",
+  "game": "never-have-i-ever",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "gone back to an ex"
+ },
+ {
+  "id": "never-have-i-ever-medium-nonveg-prompt-06",
+  "game": "never-have-i-ever",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "pretended a kiss was good"
+ },
+ {
+  "id": "never-have-i-ever-medium-nonveg-prompt-07",
+  "game": "never-have-i-ever",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "been caught mid make-out"
+ },
+ {
+  "id": "never-have-i-ever-medium-nonveg-prompt-08",
+  "game": "never-have-i-ever",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "dreamt about someone in this contact list"
+ },
+ {
+  "id": "never-have-i-ever-hard-nonveg-prompt-01",
+  "game": "never-have-i-ever",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "had a secret relationship"
+ },
+ {
+  "id": "never-have-i-ever-hard-nonveg-prompt-02",
+  "game": "never-have-i-ever",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "fallen for someone who was unavailable and kept it to myself"
+ },
+ {
+  "id": "never-have-i-ever-hard-nonveg-prompt-03",
+  "game": "never-have-i-ever",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "stayed with someone only out of habit"
+ },
+ {
+  "id": "never-have-i-ever-hard-nonveg-prompt-04",
+  "game": "never-have-i-ever",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "regretted an intimate moment"
+ },
+ {
+  "id": "never-have-i-ever-hard-nonveg-prompt-05",
+  "game": "never-have-i-ever",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "wanted a friend to be more than a friend"
+ },
+ {
+  "id": "never-have-i-ever-hard-nonveg-prompt-06",
+  "game": "never-have-i-ever",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "checked a partner's phone"
+ },
+ {
+  "id": "never-have-i-ever-hard-nonveg-prompt-07",
+  "game": "never-have-i-ever",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "had a no-strings situation"
+ },
+ {
+  "id": "never-have-i-ever-hard-nonveg-prompt-08",
+  "game": "never-have-i-ever",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "pretended to be satisfied when I was not"
+ },
+ {
+  "id": "would-you-rather-easy-veg-prompt-01",
+  "game": "would-you-rather",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Lose your phone or your wallet?"
+ },
+ {
+  "id": "would-you-rather-easy-veg-prompt-02",
+  "game": "would-you-rather",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Always be early or always be late?"
+ },
+ {
+  "id": "would-you-rather-easy-veg-prompt-03",
+  "game": "would-you-rather",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Only sweet food or only spicy food?"
+ },
+ {
+  "id": "would-you-rather-easy-veg-prompt-04",
+  "game": "would-you-rather",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Fly slowly or run very fast?"
+ },
+ {
+  "id": "would-you-rather-easy-veg-prompt-05",
+  "game": "would-you-rather",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "No music or no videos for a year?"
+ },
+ {
+  "id": "would-you-rather-easy-veg-prompt-06",
+  "game": "would-you-rather",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Talk to animals or speak every language?"
+ },
+ {
+  "id": "would-you-rather-easy-veg-prompt-07",
+  "game": "would-you-rather",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Live by the sea or in the hills?"
+ },
+ {
+  "id": "would-you-rather-easy-veg-prompt-08",
+  "game": "would-you-rather",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Free travel or free food for life?"
+ },
+ {
+  "id": "would-you-rather-medium-veg-prompt-01",
+  "game": "would-you-rather",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Know how you die or when?"
+ },
+ {
+  "id": "would-you-rather-medium-veg-prompt-02",
+  "game": "would-you-rather",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Be respected or be liked?"
+ },
+ {
+  "id": "would-you-rather-medium-veg-prompt-03",
+  "game": "would-you-rather",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Read minds or be impossible to read?"
+ },
+ {
+  "id": "would-you-rather-medium-veg-prompt-04",
+  "game": "would-you-rather",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Restart at 15 or jump to 40?"
+ },
+ {
+  "id": "would-you-rather-medium-veg-prompt-05",
+  "game": "would-you-rather",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Great job far away or average job near friends?"
+ },
+ {
+  "id": "would-you-rather-medium-veg-prompt-06",
+  "game": "would-you-rather",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Forget names or forget faces?"
+ },
+ {
+  "id": "would-you-rather-medium-veg-prompt-07",
+  "game": "would-you-rather",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Always speak your thoughts or never speak first?"
+ },
+ {
+  "id": "would-you-rather-medium-veg-prompt-08",
+  "game": "would-you-rather",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Famous for something silly or unknown for something great?"
+ },
+ {
+  "id": "would-you-rather-hard-veg-prompt-01",
+  "game": "would-you-rather",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Keep one friend for life or have many for a few years?"
+ },
+ {
+  "id": "would-you-rather-hard-veg-prompt-02",
+  "game": "would-you-rather",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Hear every hard truth or be happily unaware?"
+ },
+ {
+  "id": "would-you-rather-hard-veg-prompt-03",
+  "game": "would-you-rather",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Erase your worst memory or relive your best one?"
+ },
+ {
+  "id": "would-you-rather-hard-veg-prompt-04",
+  "game": "would-you-rather",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Be forgiven or be able to forgive?"
+ },
+ {
+  "id": "would-you-rather-hard-veg-prompt-05",
+  "game": "would-you-rather",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Succeed alone or fail together?"
+ },
+ {
+  "id": "would-you-rather-hard-veg-prompt-06",
+  "game": "would-you-rather",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Know what friends think of you or never wonder again?"
+ },
+ {
+  "id": "would-you-rather-hard-veg-prompt-07",
+  "game": "would-you-rather",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Change one past choice or see one future one?"
+ },
+ {
+  "id": "would-you-rather-hard-veg-prompt-08",
+  "game": "would-you-rather",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "prompt",
+  "text": "Be needed or be free?"
+ },
+ {
+  "id": "would-you-rather-easy-nonveg-prompt-01",
+  "game": "would-you-rather",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "A love letter or a surprise visit?"
+ },
+ {
+  "id": "would-you-rather-easy-nonveg-prompt-02",
+  "game": "would-you-rather",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "Be chased or do the chasing?"
+ },
+ {
+  "id": "would-you-rather-easy-nonveg-prompt-03",
+  "game": "would-you-rather",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "Great smile or great voice?"
+ },
+ {
+  "id": "would-you-rather-easy-nonveg-prompt-04",
+  "game": "would-you-rather",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "First date at a cafe or a long drive?"
+ },
+ {
+  "id": "would-you-rather-easy-nonveg-prompt-05",
+  "game": "would-you-rather",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "Cute texts or long calls?"
+ },
+ {
+  "id": "would-you-rather-easy-nonveg-prompt-06",
+  "game": "would-you-rather",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "Blush easily or never be able to flirt?"
+ },
+ {
+  "id": "would-you-rather-easy-nonveg-prompt-07",
+  "game": "would-you-rather",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "Date a chef or a comedian?"
+ },
+ {
+  "id": "would-you-rather-easy-nonveg-prompt-08",
+  "game": "would-you-rather",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "Love at first sight or slow friendship?"
+ },
+ {
+  "id": "would-you-rather-medium-nonveg-prompt-01",
+  "game": "would-you-rather",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "An amazing kisser who is boring, or a funny one who is terrible?"
+ },
+ {
+  "id": "would-you-rather-medium-nonveg-prompt-02",
+  "game": "would-you-rather",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "A slow romance or instant chemistry?"
+ },
+ {
+  "id": "would-you-rather-medium-nonveg-prompt-03",
+  "game": "would-you-rather",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "Your search history or your chats shown to a date?"
+ },
+ {
+  "id": "would-you-rather-medium-nonveg-prompt-04",
+  "game": "would-you-rather",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "A jealous partner or an indifferent one?"
+ },
+ {
+  "id": "would-you-rather-medium-nonveg-prompt-05",
+  "game": "would-you-rather",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "Kiss in the rain or on a rooftop?"
+ },
+ {
+  "id": "would-you-rather-medium-nonveg-prompt-06",
+  "game": "would-you-rather",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "Date an ex again or a friend of an ex?"
+ },
+ {
+  "id": "would-you-rather-medium-nonveg-prompt-07",
+  "game": "would-you-rather",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "Always make the first move or never?"
+ },
+ {
+  "id": "would-you-rather-medium-nonveg-prompt-08",
+  "game": "would-you-rather",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "Public affection or strictly private?"
+ },
+ {
+  "id": "would-you-rather-hard-nonveg-prompt-01",
+  "game": "would-you-rather",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "Passion that fades or calm that lasts?"
+ },
+ {
+  "id": "would-you-rather-hard-nonveg-prompt-02",
+  "game": "would-you-rather",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "Know a partner's past or never ask?"
+ },
+ {
+  "id": "would-you-rather-hard-nonveg-prompt-03",
+  "game": "would-you-rather",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "Confess to a crush who may say no, or wonder forever?"
+ },
+ {
+  "id": "would-you-rather-hard-nonveg-prompt-04",
+  "game": "would-you-rather",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "Great physical chemistry or deep conversation?"
+ },
+ {
+  "id": "would-you-rather-hard-nonveg-prompt-05",
+  "game": "would-you-rather",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "Be cheated on and told, or never find out?"
+ },
+ {
+  "id": "would-you-rather-hard-nonveg-prompt-06",
+  "game": "would-you-rather",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "Love someone more or be loved more?"
+ },
+ {
+  "id": "would-you-rather-hard-nonveg-prompt-07",
+  "game": "would-you-rather",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "One intense year or a quiet lifetime?"
+ },
+ {
+  "id": "would-you-rather-hard-nonveg-prompt-08",
+  "game": "would-you-rather",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "prompt",
+  "text": "Share every fantasy or keep a little mystery?"
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-21",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Show us a childhood photo of yourself."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-22",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Show the funniest face photo in your gallery."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-23",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Show a photo of your worst hairstyle."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-24",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Call a friend and sing them one line of a made-up birthday song."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-25",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Ask someone at home what your most annoying habit is, on speaker."
+ },
+ {
+  "id": "truth-or-dare-easy-veg-dare-26",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Send a relative a random fruit emoji and report the reply."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-21",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Show the most embarrassing photo of yourself you are happy to share."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-22",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Show your oldest selfie and explain the pose."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-23",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Prank call a friend and order a pizza with total seriousness; reveal it within a minute."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-24",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Call a friend and ask them to explain how to boil water."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-25",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Text a friend \"I know what you did\", then explain within two minutes."
+ },
+ {
+  "id": "truth-or-dare-medium-veg-dare-26",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Ask a family member to rate your dancing from memory and share the verdict."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-21",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Show a photo from a time you were struggling, only if you want to, and tell its story."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-22",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Call someone you have not spoken to in months and catch up for two minutes."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-23",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Send a sincere thank-you message to someone outside this group."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-24",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Call a parent or relative and tell them one thing you appreciate."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-25",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Show a photo you once hated and say one kind thing about the person in it."
+ },
+ {
+  "id": "truth-or-dare-hard-veg-dare-26",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "veg",
+  "kind": "dare",
+  "text": "Message an old friend with a favourite shared memory."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-21",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Show the photo where you think you look most attractive."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-22",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Show a photo from when you were trying hard to impress someone."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-23",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Show your most filmy pose photo."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-24",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Ask a friend on speaker to describe your flirting style."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-25",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Call a friend and dramatically confess that you are in love with biryani."
+ },
+ {
+  "id": "truth-or-dare-easy-nonveg-dare-26",
+  "game": "truth-or-dare",
+  "level": "easy",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Show the cringiest romantic status or caption you ever posted."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-21",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Show your best \"date-ready\" photo and rate yourself."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-22",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Show an old photo taken when you had a crush, and tell the story."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-23",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Call a friend and ask for urgent advice on an imaginary date."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-24",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Ask a friend on speaker who they think your type is."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-25",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Prank a friend that you have a date in ten minutes and need a pickup line; then reveal."
+ },
+ {
+  "id": "truth-or-dare-medium-nonveg-dare-26",
+  "game": "truth-or-dare",
+  "level": "medium",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Show your most embarrassing dressed-up photo."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-21",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Show a photo linked to a romantic memory you are happy to talk about."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-22",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Call a friend and ask what they honestly think of your dating choices."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-23",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Ask a trusted friend on speaker for your biggest relationship red flag."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-24",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Show the photo you would put first on a dating profile and defend it."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-25",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Tell a friend on speaker one dating lesson you learned the hard way."
+ },
+ {
+  "id": "truth-or-dare-hard-nonveg-dare-26",
+  "game": "truth-or-dare",
+  "level": "hard",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Show a photo from your most awkward romantic phase."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-21",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Show your most dramatic \"thirst trap\" attempt, fully clothed."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-22",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Recreate an old embarrassing photo of yours and show it next to the original."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-23",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Call a friend and announce in a movie-hero voice that you are now irresistible, then explain."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-24",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Ask a friend on speaker to rate your pickup line out of 10."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-25",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Let the group pick a harmless silly selfie pose and send it to the chat."
+ },
+ {
+  "id": "truth-or-dare-wild-nonveg-dare-26",
+  "game": "truth-or-dare",
+  "level": "wild",
+  "mode": "nonveg",
+  "kind": "dare",
+  "text": "Prank a friend that you are writing a romance novel and need their honest love story."
+ }
+]

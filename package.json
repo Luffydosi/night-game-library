@@ -1,0 +1,36 @@
+{
+  "name": "night-game-library",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.22.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "typecheck": "pnpm -r --if-present typecheck",
+    "build": "pnpm -r --if-present build",
+    "db:migrate:local": "wrangler d1 migrations apply ngl-db --local --force",
+    "db:sync:cards": "node scripts/sync-card-migrations.mjs",
+    "test:cards": "vitest run --project cards",
+    "test:unit": "vitest run --project unit",
+    "test:leaks": "vitest run --project leaks",
+    "test:sim": "vitest run --project sim",
+    "test:worker": "vitest run --project worker",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "matter-js": "^0.20.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-pool-workers": "^0.23.0",
+    "@cloudflare/workers-types": "^5.20261214.1",
+    "@playwright/test": "^1.66.0",
+    "@types/matter-js": "^0.20.2",
+    "playwright": "^1.66.0",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.12",
+    "wrangler": "^4.174.0"
+  }
+}

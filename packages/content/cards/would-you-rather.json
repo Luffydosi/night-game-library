@@ -1,0 +1,386 @@
+[
+  {
+    "id": "would-you-rather-easy-veg-prompt-01",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Lose your phone or your wallet?"
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-02",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always be early or always be late?"
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-03",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Only sweet food or only spicy food?"
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-04",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Fly slowly or run very fast?"
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-05",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "No music or no videos for a year?"
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-06",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Talk to animals or speak every language?"
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-07",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Live by the sea or in the hills?"
+  },
+  {
+    "id": "would-you-rather-easy-veg-prompt-08",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Free travel or free food for life?"
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-01",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Know how you die or when?"
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-02",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be respected or be liked?"
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-03",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Read minds or be impossible to read?"
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-04",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Restart at 15 or jump to 40?"
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-05",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Great job far away or average job near friends?"
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-06",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Forget names or forget faces?"
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-07",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Always speak your thoughts or never speak first?"
+  },
+  {
+    "id": "would-you-rather-medium-veg-prompt-08",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Famous for something silly or unknown for something great?"
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-01",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Keep one friend for life or have many for a few years?"
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-02",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Hear every hard truth or be happily unaware?"
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-03",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Erase your worst memory or relive your best one?"
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-04",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be forgiven or be able to forgive?"
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-05",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Succeed alone or fail together?"
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-06",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Know what friends think of you or never wonder again?"
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-07",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Change one past choice or see one future one?"
+  },
+  {
+    "id": "would-you-rather-hard-veg-prompt-08",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "veg",
+    "kind": "prompt",
+    "text": "Be needed or be free?"
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-01",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A love letter or a surprise visit?"
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-02",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be chased or do the chasing?"
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-03",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Great smile or great voice?"
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-04",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "First date at a cafe or a long drive?"
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-05",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Cute texts or long calls?"
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-06",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Blush easily or never be able to flirt?"
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-07",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date a chef or a comedian?"
+  },
+  {
+    "id": "would-you-rather-easy-nonveg-prompt-08",
+    "game": "would-you-rather",
+    "level": "easy",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Love at first sight or slow friendship?"
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-01",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "An amazing kisser who is boring, or a funny one who is terrible?"
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-02",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A slow romance or instant chemistry?"
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-03",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Your search history or your chats shown to a date?"
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-04",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "A jealous partner or an indifferent one?"
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-05",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Kiss in the rain or on a rooftop?"
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-06",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Date an ex again or a friend of an ex?"
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-07",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Always make the first move or never?"
+  },
+  {
+    "id": "would-you-rather-medium-nonveg-prompt-08",
+    "game": "would-you-rather",
+    "level": "medium",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Public affection or strictly private?"
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-01",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Passion that fades or calm that lasts?"
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-02",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Know a partner's past or never ask?"
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-03",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Confess to a crush who may say no, or wonder forever?"
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-04",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Great physical chemistry or deep conversation?"
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-05",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Be cheated on and told, or never find out?"
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-06",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Love someone more or be loved more?"
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-07",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "One intense year or a quiet lifetime?"
+  },
+  {
+    "id": "would-you-rather-hard-nonveg-prompt-08",
+    "game": "would-you-rather",
+    "level": "hard",
+    "mode": "nonveg",
+    "kind": "prompt",
+    "text": "Share every fantasy or keep a little mystery?"
+  }
+]
