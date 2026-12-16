@@ -79,25 +79,32 @@ export function resolveQuestionConfig(
   const seenByUser = settings?.seenByUser ?? {};
   const initialSeen = collectSeenCardIds(game, playerIds[0] ?? null, playerIds, seenByUser);
   const fullBank = rawBank.length > 0 ? rawBank : fallbackCards;
-  // Keep state compact (~5KB max) while preserving veg/nonveg, truth/dare, and active/reserve balance
+  // Keep state compact while prioritizing unseen D1 cards and preserving veg/nonveg/reserve mix
   let bank: QuestionCard[];
-  if (fullBank.length <= 64) {
+  if (fullBank.length <= 96) {
     bank = fullBank;
   } else {
     const bucketCounts = new Map<string, number>();
     bank = [];
-    for (const c of fullBank) {
-      if (rawLevel !== 'mixed' && c.level !== resolved.effectiveLevel) continue;
-      if (resolved.effectiveMode === 'veg' && c.mode !== 'veg') continue;
-      const key = `${c.level}|${c.mode}|${c.kind}|${c.isReserve ? 'r' : 'a'}`;
-      const count = bucketCounts.get(key) ?? 0;
-      const limit = c.isReserve ? 6 : 16;
-      if (count < limit && bank.length < 64) {
-        bucketCounts.set(key, count + 1);
-        bank.push(c);
+    // Pass 1: prioritize unseen cards in matching level/mode first
+    for (const passUnseenOnly of [true, false]) {
+      for (const c of fullBank) {
+        if (bank.length >= 96) break;
+        if (rawLevel !== 'mixed' && c.level !== resolved.effectiveLevel) continue;
+        if (resolved.effectiveMode === 'veg' && c.mode !== 'veg') continue;
+        const alreadySeen = initialSeen.has(c.id);
+        if (passUnseenOnly && alreadySeen) continue;
+        if (!passUnseenOnly && !alreadySeen) continue;
+        const key = `${c.level}|${c.mode}|${c.kind}|${c.isReserve ? 'r' : 'a'}`;
+        const count = bucketCounts.get(key) ?? 0;
+        const limit = c.isReserve ? 20 : 48;
+        if (count < limit) {
+          bucketCounts.set(key, count + 1);
+          bank.push(c);
+        }
       }
     }
-    if (bank.length === 0) bank = fullBank.slice(0, 48);
+    if (bank.length === 0) bank = fullBank.slice(0, 64);
   }
   return {
     level: rawLevel,
@@ -176,6 +183,24 @@ export function drawNextQuestion(args: {
       seenCardIds: seenCardIds.includes(draw.card.id)
         ? seenCardIds
         : [...seenCardIds, draw.card.id],
+      effectiveLevel: draw.effectiveLevel,
+      effectiveMode: draw.effectiveMode,
+      lowCardWarning: warningMsg,
+    };
+  }
+
+  // Fallback within caller's bank across other levels (respecting veg gate + unseen), then fallbackCards
+  const bankAlt = bank.filter(
+    (c) =>
+      (!kind || c.kind === kind) &&
+      (draw.effectiveMode === 'veg' ? c.mode === 'veg' : true) &&
+      !mergedSeen.has(c.id)
+  );
+  if (bankAlt.length > 0) {
+    const card = bankAlt[rng.int(bankAlt.length)]!;
+    return {
+      card,
+      seenCardIds: seenCardIds.includes(card.id) ? seenCardIds : [...seenCardIds, card.id],
       effectiveLevel: draw.effectiveLevel,
       effectiveMode: draw.effectiveMode,
       lowCardWarning: warningMsg,

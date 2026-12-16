@@ -18,6 +18,14 @@ import { ThisOrThatView } from './this-or-that/view';
 import { HotTakesView } from './hot-takes/view';
 import { HotSeatView } from './hot-seat/view';
 import { ParanoiaView } from './paranoia/view';
+import { HowWellView } from './how-well-do-you-know-me/view';
+import { TwoTruthsView } from './two-truths-one-lie/view';
+import { FibbageView } from './fibbage/view';
+import { HeadsUpView } from './heads-up/view';
+import { LifeboatStoryView } from './lifeboat-story/view';
+import { ComplimentRouletteView } from './compliment-roulette/view';
+import { MemoryLaneView } from './memory-lane/view';
+import { TimeCapsuleView } from './time-capsule/view';
 
 export const GAME_VIEW_REGISTRY: Map<string, ComponentType<GameViewProps>> = new Map();
 
@@ -31,3 +39,11 @@ GAME_VIEW_REGISTRY.set('this-or-that', ThisOrThatView);
 GAME_VIEW_REGISTRY.set('hot-takes', HotTakesView);
 GAME_VIEW_REGISTRY.set('hot-seat', HotSeatView);
 GAME_VIEW_REGISTRY.set('paranoia', ParanoiaView);
+GAME_VIEW_REGISTRY.set('how-well-do-you-know-me', HowWellView);
+GAME_VIEW_REGISTRY.set('two-truths-one-lie', TwoTruthsView);
+GAME_VIEW_REGISTRY.set('fibbage', FibbageView);
+GAME_VIEW_REGISTRY.set('heads-up', HeadsUpView);
+GAME_VIEW_REGISTRY.set('lifeboat-story', LifeboatStoryView);
+GAME_VIEW_REGISTRY.set('compliment-roulette', ComplimentRouletteView);
+GAME_VIEW_REGISTRY.set('memory-lane', MemoryLaneView);
+GAME_VIEW_REGISTRY.set('time-capsule', TimeCapsuleView);

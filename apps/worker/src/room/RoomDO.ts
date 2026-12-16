@@ -720,6 +720,16 @@ export class RoomDO extends DurableObject<Env> {
       typeof nextObj.activeIndex === 'number'
     ) {
       targetPlayerId = nextObj.players[nextObj.activeIndex] as string | undefined;
+    } else if (
+      Array.isArray(nextObj.players) &&
+      typeof nextObj.seatIndex === 'number'
+    ) {
+      targetPlayerId = nextObj.players[nextObj.seatIndex] as string | undefined;
+    } else if (
+      Array.isArray(nextObj.players) &&
+      typeof nextObj.holderIndex === 'number'
+    ) {
+      targetPlayerId = nextObj.players[nextObj.holderIndex] as string | undefined;
     }
 
     if (
@@ -779,15 +789,17 @@ export class RoomDO extends DurableObject<Env> {
       for (const uid of recipients) {
         stmts.push(
           this.env.DB.prepare(
-            'INSERT OR IGNORE INTO card_seen (user_id, card_id, seen_at) VALUES (?, ?, ?)'
-          ).bind(uid, card.id, now)
+            `INSERT OR IGNORE INTO card_seen (user_id, card_id, seen_at)
+             SELECT ?, ?, ? WHERE EXISTS (SELECT 1 FROM cards WHERE id = ?)`
+          ).bind(uid, card.id, now, card.id)
         );
       }
 
       stmts.push(
         this.env.DB.prepare(
-          'INSERT INTO card_history (card_id, match_id, played_at) VALUES (?, ?, ?)'
-        ).bind(card.id, matchId, now)
+          `INSERT INTO card_history (card_id, match_id, played_at)
+           SELECT ?, ?, ? WHERE EXISTS (SELECT 1 FROM cards WHERE id = ?)`
+        ).bind(card.id, matchId, now, card.id)
       );
 
       // Kind-aware reserve release: promote 1 matching reserve card to active bank

@@ -361,7 +361,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 5,
     adaptationMode: 'native',
     isOriginalStar: true,
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'pong',
@@ -444,7 +444,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'two-truths-one-lie',
@@ -454,7 +454,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'compliment-roulette',
@@ -465,7 +465,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 5,
     adaptationMode: 'native',
     isOriginalStar: true,
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'memory-lane',
@@ -476,7 +476,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 5,
     adaptationMode: 'native',
     isOriginalStar: true,
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'time-capsule',
@@ -487,7 +487,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 5,
     adaptationMode: 'native',
     isOriginalStar: true,
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'catan',
@@ -682,7 +682,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'chess',
@@ -1183,7 +1183,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'spin-the-bottle',

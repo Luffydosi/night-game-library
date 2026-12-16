@@ -17,6 +17,14 @@ import { thisOrThatGame } from './this-or-that/rules';
 import { hotTakesGame } from './hot-takes/rules';
 import { hotSeatGame } from './hot-seat/rules';
 import { paranoiaGame } from './paranoia/rules';
+import { howWellDoYouKnowMeGame } from './how-well-do-you-know-me/rules';
+import { twoTruthsOneLieGame } from './two-truths-one-lie/rules';
+import { fibbageGame } from './fibbage/rules';
+import { headsUpGame } from './heads-up/rules';
+import { lifeboatStoryGame } from './lifeboat-story/rules';
+import { complimentRouletteGame } from './compliment-roulette/rules';
+import { memoryLaneGame } from './memory-lane/rules';
+import { timeCapsuleGame } from './time-capsule/rules';
 
 export const DEFAULT_GAME_REGISTRY: GameRegistry = createGameRegistry();
 
@@ -30,6 +38,14 @@ registerGame(DEFAULT_GAME_REGISTRY, 'this-or-that', thisOrThatGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'hot-takes', hotTakesGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'hot-seat', hotSeatGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'paranoia', paranoiaGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'how-well-do-you-know-me', howWellDoYouKnowMeGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'two-truths-one-lie', twoTruthsOneLieGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'fibbage', fibbageGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'heads-up', headsUpGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'lifeboat-story', lifeboatStoryGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'compliment-roulette', complimentRouletteGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'memory-lane', memoryLaneGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'time-capsule', timeCapsuleGame);
 
 export {
   truthOrDareGame,
@@ -42,4 +58,12 @@ export {
   hotTakesGame,
   hotSeatGame,
   paranoiaGame,
+  howWellDoYouKnowMeGame,
+  twoTruthsOneLieGame,
+  fibbageGame,
+  headsUpGame,
+  lifeboatStoryGame,
+  complimentRouletteGame,
+  memoryLaneGame,
+  timeCapsuleGame,
 };

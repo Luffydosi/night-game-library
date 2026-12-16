@@ -234,3 +234,46 @@ export function ActionButton({
     </button>
   );
 }
+
+export interface PromptInputProps {
+  value: string;
+  onChange: (value: string) => void;
+  placeholder?: string;
+  disabled?: boolean;
+  testId?: string;
+}
+
+export function PromptInput({
+  value,
+  onChange,
+  placeholder,
+  disabled,
+  testId,
+}: PromptInputProps): React.ReactElement {
+  return (
+    <input
+      type="text"
+      data-testid={testId}
+      value={value}
+      disabled={disabled}
+      placeholder={placeholder}
+      onChange={(e) => {
+        const tgt = e.target as unknown as { value?: string };
+        onChange(tgt.value ?? '');
+      }}
+      style={{
+        flex: '1 1 180px',
+        minHeight: '44px',
+        fontSize: '16px',
+        padding: '0.45rem 0.7rem',
+        borderRadius: '10px',
+        border: '1px solid rgba(148,163,184,0.4)',
+        background: '#0f172a',
+        color: '#f8fafc',
+        width: '100%',
+        minWidth: 0,
+        boxSizing: 'border-box',
+      }}
+    />
+  );
+}
