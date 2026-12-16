@@ -224,4 +224,24 @@ export const backgammonGame: Game<BackgammonState, BackgammonMove, Record<string
     }
     return buildScoreResult(state.players, scores);
   },
+
+  onTimeout(state, rng) {
+    if (state.done) return state;
+    const player = state.players[state.turnIndex]!;
+    let s = state;
+    if (s.dice.length === 0) {
+      s = backgammonGame.apply(s, player, { type: 'roll' }, rng);
+    }
+    let guard = 0;
+    while (!s.done && s.players[s.turnIndex] === player && s.dice.length > 0 && guard++ < 4) {
+      const legal = getLegalBackgammonMoves(s);
+      if (legal.length === 0) {
+        s = backgammonGame.apply(s, player, { type: 'pass' }, rng);
+        break;
+      }
+      const m = rng.pick(legal);
+      s = backgammonGame.apply(s, player, { type: 'move', from: m.from, to: m.to, die: m.die }, rng);
+    }
+    return s;
+  },
 };

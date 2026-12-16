@@ -243,4 +243,28 @@ export const cardsAgainstHumanityGame: Game<CahState, CahMove, Record<string, un
     };
   },
   result: (state) => (state.done ? buildScoreResult(state.players, state.scores) : null),
+  onTimeout(state, rng) {
+    if (state.done) return state;
+    const czar = state.players[state.czarIndex]!;
+    if (state.phase === 'submit') {
+      let s = state;
+      for (const p of state.players) {
+        if (p === czar || s.submissions.some((sub) => sub.authorId === p)) continue;
+        const pickIds = (s.hands[p] ?? []).slice(0, s.currentBlack.pick).map((c) => c.id);
+        if (pickIds.length === s.currentBlack.pick) {
+          s = cardsAgainstHumanityGame.apply(s, p, { type: 'submit_cards', cardIds: pickIds }, rng);
+        }
+      }
+      return s;
+    }
+    if (state.phase === 'judge' && state.submissions.length > 0) {
+      return cardsAgainstHumanityGame.apply(
+        state,
+        czar,
+        { type: 'judge_winner', submissionIndex: rng.int(state.submissions.length) },
+        rng
+      );
+    }
+    return state;
+  },
 };

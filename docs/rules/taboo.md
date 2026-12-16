@@ -19,3 +19,16 @@
 4. **Match Length & Winning**:
    - Matches run up to `players.length * 2` turns or until a team (4–5p) or player (3p) reaches **10 points**.
    - Highest score (or winning team in 4–5p) wins.
+
+## Setup
+- Supports 3–5 players on the authoritative `word` engine (native mode). Initial deck/board/arena state is generated server-side via `setup()` with deterministic seeded RNG.
+
+## Legal & Illegal Moves
+- Every move or input frame passes strict server validation in `packages/games/src/taboo/rules.ts`: out-of-turn actions, finished-match actions, spectator moves, out-of-bounds indices, and illegal targets return explicit error strings via `move_rejected`.
+
+## Tie-Breakers
+- Equal final scores or simultaneous finishes share tie placement and Night Points cleanly via `buildScoreResult`, unless official game tie-breakers (e.g. komi, net worth, countback) apply in `rules.ts`.
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `match_abort` lets seated players leave/end cleanly.

@@ -390,4 +390,22 @@ export const explodingKittensGame: Game<EkState, EkMove, Record<string, unknown>
     for (const p of state.players) scores[p] = p === state.winnerId ? 1 : 0;
     return buildScoreResult(state.players, scores);
   },
+  onTimeout(state, rng) {
+    if (state.done) return state;
+    if (state.phase === 'reinsert' && state.reinsertPlayer) {
+      const depth = rng.int(state.drawPile.length + 1);
+      return explodingKittensGame.apply(state, state.reinsertPlayer, { type: 'reinsert_kitten', depth }, rng);
+    }
+    if (state.phase === 'favor_give' && state.favorTarget) {
+      const targetHand = state.hands[state.favorTarget.target] ?? [];
+      if (targetHand.length > 0) {
+        return explodingKittensGame.apply(state, state.favorTarget.target, { type: 'give_favor', cardId: targetHand[0]!.id }, rng);
+      }
+    }
+    const cur = state.alive[state.turnIndex];
+    if (cur) {
+      return explodingKittensGame.apply(state, cur, { type: 'draw_card' }, rng);
+    }
+    return state;
+  },
 };

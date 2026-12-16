@@ -48,7 +48,7 @@ describe('M4 Batch A (connect-four, connect-four-way, tic-tac-toe, triple-tac, d
       for (let c = 0; c < state.cols; c++) {
         if (state.board[c] === null) cols.push(c);
       }
-      return { type: 'drop', col: cols[rng.int(cols.length)]! };
+      return { type: 'drop' as const, col: cols[rng.int(cols.length)]! };
     });
   });
 
@@ -59,7 +59,7 @@ describe('M4 Batch A (connect-four, connect-four-way, tic-tac-toe, triple-tac, d
         for (let c = 0; c < state.cols; c++) {
           if (state.board[c] === null) cols.push(c);
         }
-        return { type: 'drop', col: cols[rng.int(cols.length)]! };
+        return { type: 'drop' as const, col: cols[rng.int(cols.length)]! };
       });
     }
   });
@@ -71,7 +71,7 @@ describe('M4 Batch A (connect-four, connect-four-way, tic-tac-toe, triple-tac, d
 
     runSim(ticTacToeGame, 2, 1000, 20, (state, _player, rng) => {
       const cells = state.board.map((v, i) => (v === null ? i : -1)).filter((i) => i >= 0);
-      return { type: 'mark', cell: cells[rng.int(cells.length)]! };
+      return { type: 'mark' as const, cell: cells[rng.int(cells.length)]! };
     });
   });
 
@@ -79,7 +79,7 @@ describe('M4 Batch A (connect-four, connect-four-way, tic-tac-toe, triple-tac, d
     for (const pc of [3, 4, 5]) {
       runSim(tripleTacGame, pc, 1000, 40, (state, _player, rng) => {
         const cells = state.board.map((v, i) => (v === null ? i : -1)).filter((i) => i >= 0);
-        return { type: 'mark', cell: cells[rng.int(cells.length)]! };
+        return { type: 'mark' as const, cell: cells[rng.int(cells.length)]! };
       });
     }
   });
@@ -101,7 +101,7 @@ describe('M4 Batch A (connect-four, connect-four-way, tic-tac-toe, triple-tac, d
         const nonEmpty = state.heaps.map((h, i) => (h > 0 ? i : -1)).filter((i) => i >= 0);
         const heapIndex = nonEmpty[rng.int(nonEmpty.length)]!;
         const count = rng.int(state.heaps[heapIndex]!) + 1;
-        return { type: 'take', heapIndex, count };
+        return { type: 'take' as const, heapIndex, count };
       });
     }
   });

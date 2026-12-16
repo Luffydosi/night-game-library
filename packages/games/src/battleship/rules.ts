@@ -139,4 +139,21 @@ export const battleshipGame: Game<BattleshipState, BattleshipMove, Record<string
     }
     return buildScoreResult(state.players, scores);
   },
+
+  onTimeout(state, rng) {
+    if (state.done) return state;
+    const myShots = state.shots[state.turnIndex]!;
+    const untried: number[] = [];
+    for (let i = 0; i < 100; i++) {
+      if (myShots[i] === null) untried.push(i);
+    }
+    if (untried.length === 0) return { ...state, done: true };
+    const idx = rng.pick(untried);
+    return battleshipGame.apply(
+      state,
+      state.players[state.turnIndex]!,
+      { type: 'fire', row: Math.floor(idx / 10), col: idx % 10 },
+      rng
+    );
+  },
 };

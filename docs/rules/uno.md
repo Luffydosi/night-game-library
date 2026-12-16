@@ -12,3 +12,10 @@
    - `Wild Draw Four` is playable legally only without a matching active-color card and is **challengeable** by the next player (`challenge_wild4`: illegal bluff -> player draws 4; legal -> challenger draws 6 and loses turn).
    - Call `"Uno!"` when down to 1 card; opponents may tap `"Catch Uno!"` before the next play to force a `+2` penalty.
 3. First player to empty their hand scores opponents' remaining cards (`0–9 = face`, `Skip/Reverse/Draw2 = 20`, `Wild/Wild+4 = 50`). First to `500` pts (configurable) wins.
+
+## Setup
+- Supports 2–5 players on the authoritative `cards` engine (native mode). Initial deck/board/arena state is generated server-side via `setup()` with deterministic seeded RNG.
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `match_abort` lets seated players leave/end cleanly.

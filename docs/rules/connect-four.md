@@ -15,3 +15,7 @@ Two players take turns dropping colored discs into a 7-column, 6-row vertical gr
 ## End Condition & Scoring
 - First player to form 4 consecutive discs horizontally, vertically, or diagonally wins (`score: 1` for winner, `0` for loser).
 - If all 42 cells are filled with no 4-in-a-row, the game ends in a draw (`0.5` each).
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `{ type: "forfeit" }` concessions are supported cleanly alongside `match_abort`.

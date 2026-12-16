@@ -43,3 +43,10 @@
   - **Incomplete Monasteries:** **1 point + 1 point per occupied adjacent tile** (orthogonal or diagonal, max 8) to the meeple owner.
   - **Fields (Farmers):** For each connected field component with at least 1 farmer, the player(s) with the most farmers in that field score **3 points per distinct completed City** bordering that field.
   - Highest total score wins (ties share victory).
+
+## Setup
+- Supports 2–5 players on the authoritative `turn` engine (native mode). Initial deck/board/arena state is generated server-side via `setup()` with deterministic seeded RNG.
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `match_abort` lets seated players leave/end cleanly.

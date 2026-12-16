@@ -110,4 +110,16 @@ export const mancalaGame: Game<MancalaState, MancalaMove, Record<string, never>>
     };
     return buildScoreResult(state.players, scores);
   },
+
+  onTimeout(state, rng) {
+    if (state.done) return state;
+    const base = state.turnIndex * 7;
+    const legal: number[] = [];
+    for (let i = 0; i < 6; i++) {
+      if (state.pits[base + i]! > 0) legal.push(i);
+    }
+    if (legal.length === 0) return { ...state, done: true };
+    const pitIndex = rng.pick(legal);
+    return mancalaGame.apply(state, state.players[state.turnIndex]!, { type: 'sow', pitIndex }, rng);
+  },
 };

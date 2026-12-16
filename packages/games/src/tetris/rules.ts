@@ -76,12 +76,16 @@ export interface TetrisBoard {
   readonly active: ActivePiece;
   readonly bag: TetrominoKind[];
   readonly nextKind: TetrominoKind;
+  readonly nextQueue: readonly TetrominoKind[];
+  readonly holdKind: TetrominoKind | null;
+  readonly holdUsed: boolean;
   readonly score: number;
   readonly lines: number;
   readonly level: number;
   readonly pendingGarbage: number;
   readonly gravityCounter: number;
   readonly eliminated: boolean;
+  readonly clearBanner: string | null;
 }
 
 export interface TetrisInput {
@@ -89,13 +93,14 @@ export interface TetrisInput {
   readonly dy: number;
   readonly fire: boolean;
   readonly ability: boolean;
+  readonly hold: boolean;
 }
 
 export interface TetrisState {
   readonly players: string[];
   readonly boards: Record<string, TetrisBoard>;
   readonly inputs: Record<string, TetrisInput>;
-  readonly prevEdges: Record<string, { dx: number; rot: boolean; fire: boolean }>;
+  readonly prevEdges: Record<string, { dx: number; rot: boolean; fire: boolean; hold: boolean }>;
   readonly tickCount: number;
   readonly winnerId: string | null;
   readonly done: boolean;
@@ -108,8 +113,19 @@ export type TetrisMove =
 const KINDS: readonly TetrominoKind[] = ['I', 'O', 'T', 'S', 'Z', 'J', 'L'];
 
 function refillBag(bag: readonly TetrominoKind[], rng: Rng): TetrominoKind[] {
-  if (bag.length >= 2) return [...bag];
-  return [...bag, ...rng.shuffle(KINDS)];
+  let out = [...bag];
+  while (out.length < 4) {
+    out = [...out, ...rng.shuffle(KINDS)];
+  }
+  return out;
+}
+
+export function computeGhostY(grid: readonly (readonly TetrisCell[])[], piece: ActivePiece): number {
+  let y = piece.y;
+  while (!collides(grid, { ...piece, y: y + 1 })) {
+    y += 1;
+  }
+  return y;
 }
 
 export function getPieceBlocks(piece: ActivePiece): Array<{ x: number; y: number }> {
@@ -133,14 +149,16 @@ function spawnPiece(kind: TetrominoKind): ActivePiece {
 
 export const tetrisGame: Game<TetrisState, TetrisMove, Record<string, unknown>> = {
   setup(players, _s, rng) {
-    const startBag = rng.shuffle(KINDS);
+    const startBag = [...rng.shuffle(KINDS), ...rng.shuffle(KINDS)];
     const firstKind = startBag[0]!;
     const secondKind = startBag[1]!;
-    const restBag = startBag.slice(2);
+    const thirdKind = startBag[2]!;
+    const fourthKind = startBag[3]!;
+    const restBag = startBag.slice(4);
 
     const boards: Record<string, TetrisBoard> = {};
     const inputs: Record<string, TetrisInput> = {};
-    const prevEdges: Record<string, { dx: number; rot: boolean; fire: boolean }> = {};
+    const prevEdges: Record<string, { dx: number; rot: boolean; fire: boolean; hold: boolean }> = {};
 
     for (const p of players) {
       boards[p] = {
@@ -148,15 +166,19 @@ export const tetrisGame: Game<TetrisState, TetrisMove, Record<string, unknown>> 
         active: spawnPiece(firstKind),
         bag: [...restBag],
         nextKind: secondKind,
+        nextQueue: [secondKind, thirdKind, fourthKind],
+        holdKind: null,
+        holdUsed: false,
         score: 0,
         lines: 0,
         level: 1,
         pendingGarbage: 0,
         gravityCounter: 0,
         eliminated: false,
+        clearBanner: null,
       };
-      inputs[p] = { dx: 0, dy: 0, fire: false, ability: false };
-      prevEdges[p] = { dx: 0, rot: false, fire: false };
+      inputs[p] = { dx: 0, dy: 0, fire: false, ability: false, hold: false };
+      prevEdges[p] = { dx: 0, rot: false, fire: false, hold: false };
     }
 
     return {
@@ -193,16 +215,23 @@ export const tetrisGame: Game<TetrisState, TetrisMove, Record<string, unknown>> 
         winnerId: alive[0] ?? null,
       };
     }
-    const raw = move.frame.input;
+    const raw = move.frame.input as {
+      dx?: number;
+      dy?: number;
+      fire?: boolean;
+      ability?: boolean;
+      hold?: boolean;
+    };
     return {
       ...state,
       inputs: {
         ...state.inputs,
         [player]: {
-          dx: Number.isFinite(raw.dx) ? Math.max(-1, Math.min(1, raw.dx)) : 0,
-          dy: Number.isFinite(raw.dy) ? Math.max(-1, Math.min(1, raw.dy)) : 0,
+          dx: Number.isFinite(raw.dx) ? Math.max(-1, Math.min(1, raw.dx!)) : 0,
+          dy: Number.isFinite(raw.dy) ? Math.max(-1, Math.min(1, raw.dy!)) : 0,
           fire: Boolean(raw.fire),
           ability: Boolean(raw.ability),
+          hold: Boolean(raw.hold),
         },
       },
     };
@@ -230,12 +259,33 @@ export const tetrisGame: Game<TetrisState, TetrisMove, Record<string, unknown>> 
       let active = { ...b.active };
       let bag = [...b.bag];
       let nextKind = b.nextKind;
+      let nextQueue = [...b.nextQueue];
+      let holdKind = b.holdKind;
+      let holdUsed = b.holdUsed;
       let score = b.score;
       let lines = b.lines;
       let level = b.level;
       let pendingGarbage = b.pendingGarbage;
       let gravityCounter = b.gravityCounter + 1;
       let eliminated = false;
+      let clearBanner = b.clearBanner;
+
+      // Hold piece swap (Shift / Hold button) once per lock
+      if (inp.hold && !prev.hold && !holdUsed) {
+        const curKind = active.kind;
+        if (holdKind) {
+          active = spawnPiece(holdKind);
+        } else {
+          const freshBag = refillBag(bag, rng);
+          const spawnedKind = nextQueue[0] ?? nextKind;
+          nextQueue = [...nextQueue.slice(1), freshBag[0]!];
+          bag = freshBag.slice(1);
+          nextKind = nextQueue[0]!;
+          active = spawnPiece(spawnedKind);
+        }
+        holdKind = curKind;
+        holdUsed = true;
+      }
 
       // Apply horizontal edge shift or tap
       const dxSign = inp.dx > 0.35 ? 1 : inp.dx < -0.35 ? -1 : 0;
@@ -279,9 +329,11 @@ export const tetrisGame: Game<TetrisState, TetrisMove, Record<string, unknown>> 
         }
       }
 
-      prevEdges[p] = { dx: dxSign, rot: wantsRot, fire: inp.fire };
+      prevEdges[p] = { dx: dxSign, rot: wantsRot, fire: inp.fire, hold: inp.hold };
 
       if (locked) {
+        holdUsed = false;
+        clearBanner = null;
         for (const blk of getPieceBlocks(active)) {
           if (blk.y >= 0 && blk.y < TETRIS_ROWS && blk.x >= 0 && blk.x < TETRIS_COLS) {
             grid[blk.y]![blk.x] = active.kind;
@@ -297,6 +349,7 @@ export const tetrisGame: Game<TetrisState, TetrisMove, Record<string, unknown>> 
           level = 1 + Math.floor(lines / 10);
           const ptsTable = [0, 100, 300, 500, 800];
           score += (ptsTable[cleared] ?? 800) * level;
+          clearBanner = cleared === 4 ? 'TETRIS!' : cleared === 3 ? 'TRIPLE!' : cleared === 2 ? 'DOUBLE' : 'SINGLE';
           const garbageSent = cleared === 2 ? 1 : cleared === 3 ? 2 : cleared >= 4 ? 4 : 0;
           if (garbageSent > 0) {
             // Distribute garbage to next active opponent
@@ -322,8 +375,9 @@ export const tetrisGame: Game<TetrisState, TetrisMove, Record<string, unknown>> 
         }
 
         const freshBag = refillBag(bag, rng);
-        const spawn = spawnPiece(nextKind);
-        nextKind = freshBag[0]!;
+        const spawn = spawnPiece(nextQueue[0] ?? nextKind);
+        nextQueue = [...nextQueue.slice(1), freshBag[0]!];
+        nextKind = nextQueue[0]!;
         bag = freshBag.slice(1);
         active = spawn;
         if (collides(grid, active)) {
@@ -336,12 +390,16 @@ export const tetrisGame: Game<TetrisState, TetrisMove, Record<string, unknown>> 
         active,
         bag,
         nextKind,
+        nextQueue,
+        holdKind,
+        holdUsed,
         score,
         lines,
         level,
         pendingGarbage,
         gravityCounter,
         eliminated,
+        clearBanner,
       };
     }
 

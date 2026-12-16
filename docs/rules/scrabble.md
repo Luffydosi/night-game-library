@@ -26,3 +26,13 @@
    - Play ends immediately when a player empties their rack and the tile bag is empty, OR when `consecutivePasses >= players.length * 2` (or `players.length * 3` consecutive scoreless turns).
    - **End-of-Game Tile Deduction**: Every player with remaining tiles loses the sum of their unplayed tile values; if a player went out (`rack.length === 0 && bag.length === 0`), they receive the sum of all opponents' unplayed tile points as a bonus.
    - Highest final score wins.
+
+## Setup
+- Supports 2–4 players on the authoritative `word` engine (winner-stays mode). Initial deck/board/arena state is generated server-side via `setup()` with deterministic seeded RNG.
+
+## Legal & Illegal Moves
+- Every move or input frame passes strict server validation in `packages/games/src/scrabble/rules.ts`: out-of-turn actions, finished-match actions, spectator moves, out-of-bounds indices, and illegal targets return explicit error strings via `move_rejected`.
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `match_abort` lets seated players leave/end cleanly.

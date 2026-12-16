@@ -10,3 +10,13 @@
   - Subtract Floor Line penalties (score never drops below 0).
   - Refill Factories from the bag (reshuffling lid if needed).
 - **End & Bonuses:** Game ends after a round in which at least one player completes a horizontal row of 5 Wall tiles. Add `+2` per complete row, `+7` per complete column, and `+10` per complete color (all 5). Tie-breaker: most complete horizontal rows.
+
+## Setup
+- Supports 2–4 players on the authoritative `turn` engine (winner-stays mode). Initial deck/board/arena state is generated server-side via `setup()` with deterministic seeded RNG.
+
+## Legal & Illegal Moves
+- Every move or input frame passes strict server validation in `packages/games/src/azul/rules.ts`: out-of-turn actions, finished-match actions, spectator moves, out-of-bounds indices, and illegal targets return explicit error strings via `move_rejected`.
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `match_abort` lets seated players leave/end cleanly.

@@ -23,3 +23,16 @@ Each round draws a distinct, previously unused letter from the 22-letter pool:
 3. **Advancing (`next_round`):**
    - After inspecting the reveal table, any player (or `onTimeout`) advances to the next round with a fresh unused letter.
    - After the final round's reveal, advancing finishes the match and declares the highest-scoring player(s) as winner(s).
+
+## Setup
+- Supports 2–5 players on the authoritative `word` engine (native mode). Initial deck/board/arena state is generated server-side via `setup()` with deterministic seeded RNG.
+
+## Turn Structure
+- Players act in server-enforced turn or simultaneous-phase order governed cleanly by `validate()` and `apply()`.
+
+## Legal & Illegal Moves
+- Every move or input frame passes strict server validation in `packages/games/src/name-place-animal-thing/rules.ts`: out-of-turn actions, finished-match actions, spectator moves, out-of-bounds indices, and illegal targets return explicit error strings via `move_rejected`.
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `match_abort` lets seated players leave/end cleanly.

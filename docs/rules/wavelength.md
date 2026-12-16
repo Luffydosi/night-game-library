@@ -22,3 +22,13 @@
    - **Reveal (`reveal`)**: The teal screen opens to reveal the target wedges, dial score, and any side-bet bonus. Any seated player advances (`next_round`).
 4. **Hidden Information**:
    - Before `reveal` (or `finished`), `target` and round scoring breakdowns are visible **only** to the active `psychicId` (`null` for Guessers, Opponents, and Spectators).
+
+## Setup
+- Supports 2–5 players on the authoritative `secret` engine (official-expansion mode). Initial deck/board/arena state is generated server-side via `setup()` with deterministic seeded RNG.
+
+## Legal & Illegal Moves
+- Every move or input frame passes strict server validation in `packages/games/src/wavelength/rules.ts`: out-of-turn actions, finished-match actions, spectator moves, out-of-bounds indices, and illegal targets return explicit error strings via `move_rejected`.
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `match_abort` lets seated players leave/end cleanly.

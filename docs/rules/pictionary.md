@@ -38,3 +38,10 @@ Each round draws a secret prompt from one of the five classic Pictionary categor
 4. **Next Round & Win Condition:**
    - From the Reveal phase, advancing (`next_round` or `onTimeout`) checks whether any team (in 4–5p) or player (in 2–3p) has reached **5 points**, or if the round limit (`maxRounds`) has been reached.
    - If reached, the match finishes and winners are declared; otherwise, the next Picturist takes over and the category advances.
+
+## Legal & Illegal Moves
+- Every move or input frame passes strict server validation in `packages/games/src/pictionary/rules.ts`: out-of-turn actions, finished-match actions, spectator moves, out-of-bounds indices, and illegal targets return explicit error strings via `move_rejected`.
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `match_abort` lets seated players leave/end cleanly.

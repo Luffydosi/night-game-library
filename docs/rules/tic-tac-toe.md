@@ -14,3 +14,7 @@ Classic 3×3 grid game for 2 players.
 ## End Condition & Scoring
 - First player to get 3 in a row (horizontal, vertical, or diagonal) wins.
 - If all 9 cells are filled with no winner, the game is a draw.
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `{ type: "forfeit" }` concessions are supported cleanly alongside `match_abort`.

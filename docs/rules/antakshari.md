@@ -28,3 +28,9 @@ Each turn has two phases:
 ## End of Match & Scoring
 - After `players.length * 2` turns are completed, the match transitions to `finished`.
 - The player(s) with the highest total score win.
+
+## Legal & Illegal Moves
+- Every move or input frame passes strict server validation in `packages/games/src/antakshari/rules.ts`: out-of-turn actions, finished-match actions, spectator moves, out-of-bounds indices, and illegal targets return explicit error strings via `move_rejected`.
+
+## Tie-Breakers
+- Equal final scores or simultaneous finishes share tie placement and Night Points cleanly via `buildScoreResult`, unless official game tie-breakers (e.g. komi, net worth, countback) apply in `rules.ts`.

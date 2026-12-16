@@ -24,3 +24,13 @@
 - **Bust:** If a dart reduces remaining score below `0`, to exactly `1` (in Double-Out mode), or to `0` on a non-Double/non-Inner-Bull, the visit **Busts**: the player's score reverts to what it was at the start of that 3-dart visit and their turn ends immediately.
 - **Straight-Out Option:** When difficulty is `'easy'`, players may check out cleanly on any exact hit reaching `0` (still busting on `< 0`). Medium & Hard enforce official **Double-Out**.
 - **20-Round Safety Cap:** If no player checks out within 20 full rounds (60 darts each), lowest remaining score wins (tiebreaks share win).
+
+## Setup
+- Supports 2–5 players on the authoritative `physics` engine (native mode). Initial deck/board/arena state is generated server-side via `setup()` with deterministic seeded RNG.
+
+## Legal & Illegal Moves
+- Every move or input frame passes strict server validation in `packages/games/src/darts/rules.ts`: out-of-turn actions, finished-match actions, spectator moves, out-of-bounds indices, and illegal targets return explicit error strings via `move_rejected`.
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `{ type: "forfeit" }` concessions are supported cleanly alongside `match_abort`.

@@ -11,6 +11,23 @@ export const TT_BULLET_R = 5;
 export const TT_MAX_BULLETS = 4;
 export const TT_TARGET_ROUNDS = 3;
 
+export type TankWeaponKind = 'normal' | 'laser' | 'gatling' | 'mine' | 'missile' | 'frag';
+
+export interface TankPickup {
+  readonly id: number;
+  readonly x: number;
+  readonly y: number;
+  readonly kind: Exclude<TankWeaponKind, 'normal'>;
+}
+
+export interface TankMine {
+  readonly id: number;
+  readonly ownerId: string;
+  readonly x: number;
+  readonly y: number;
+  readonly armTicks: number;
+}
+
 export interface TankEntity {
   readonly playerId: string;
   readonly x: number;
@@ -19,6 +36,8 @@ export interface TankEntity {
   readonly alive: boolean;
   readonly cooldownTicks: number;
   readonly color: string;
+  readonly weapon?: TankWeaponKind;
+  readonly weaponAmmo?: number;
 }
 
 export interface TankBullet {
@@ -30,6 +49,7 @@ export interface TankBullet {
   readonly vy: number;
   readonly ttlTicks: number;
   readonly graceTicks: number;
+  readonly kind?: 'normal' | 'laser' | 'gatling' | 'missile' | 'frag' | 'shrapnel';
 }
 
 export interface TankInputState {
@@ -47,6 +67,8 @@ export interface TankTroubleState {
   readonly walls: readonly PhysicsWall[];
   readonly tanks: readonly TankEntity[];
   readonly bullets: readonly TankBullet[];
+  readonly pickups: readonly TankPickup[];
+  readonly mines: readonly TankMine[];
   readonly inputs: Record<string, TankInputState>;
   readonly prevFire: Record<string, boolean>;
   readonly roundWins: Record<string, number>;
@@ -121,6 +143,42 @@ function buildMazeWalls(rng: Rng): PhysicsWall[] {
   return walls;
 }
 
+const WEAPON_KINDS: readonly Exclude<TankWeaponKind, 'normal'>[] = [
+  'laser',
+  'gatling',
+  'mine',
+  'missile',
+  'frag',
+];
+
+function spawnPickup(id: number, rng: Rng): TankPickup {
+  const r = rng.int(TT_ROWS);
+  const c = rng.int(TT_COLS);
+  return {
+    id,
+    x: c * TT_CELL + TT_CELL / 2,
+    y: r * TT_CELL + TT_CELL / 2,
+    kind: WEAPON_KINDS[rng.int(WEAPON_KINDS.length)]!,
+  };
+}
+
+function weaponAmmoFor(kind: TankWeaponKind): number {
+  switch (kind) {
+    case 'laser':
+      return 2;
+    case 'gatling':
+      return 10;
+    case 'mine':
+      return 3;
+    case 'missile':
+      return 2;
+    case 'frag':
+      return 2;
+    default:
+      return 0;
+  }
+}
+
 function spawnRoundTanks(players: readonly string[], rng: Rng): TankEntity[] {
   const cells: Array<[number, number]> = [];
   for (let r = 0; r < TT_ROWS; r++) {
@@ -137,6 +195,8 @@ function spawnRoundTanks(players: readonly string[], rng: Rng): TankEntity[] {
       alive: true,
       cooldownTicks: 0,
       color: TANK_COLORS[idx % TANK_COLORS.length]!,
+      weapon: 'normal',
+      weaponAmmo: 0,
     };
   });
 }
@@ -189,10 +249,12 @@ export const tankTroubleGame: Game<TankTroubleState, TankTroubleMove, { difficul
       walls: buildMazeWalls(rng),
       tanks: spawnRoundTanks(players, rng),
       bullets: [],
+      pickups: [spawnPickup(10, rng)],
+      mines: [],
       inputs,
       prevFire,
       roundWins,
-      nextBulletId: 1,
+      nextBulletId: 20,
       roundPauseTicks: 4,
       tickCount: 0,
       winnerId: null,
@@ -259,6 +321,15 @@ export const tankTroubleGame: Game<TankTroubleState, TankTroubleMove, { difficul
     let nextBulletId = state.nextBulletId;
     const bullets = state.bullets.map((b) => ({ ...b }));
     const prevFire = { ...state.prevFire };
+    let pickups = [...(state.pickups ?? [])];
+    if (pickups.length < 2 && state.tickCount % 120 === 0) {
+      pickups.push(spawnPickup(nextBulletId++, rng));
+    }
+    const mines: TankMine[] = (state.mines ?? []).map((m) => ({
+      ...m,
+      armTicks: Math.max(0, m.armTicks - 1),
+    }));
+    const hitTankIds = new Set<string>();
 
     const nextTanks = state.tanks.map((t) => {
       if (!t.alive) return t;
@@ -280,31 +351,82 @@ export const tankTroubleGame: Game<TankTroubleState, TankTroubleMove, { difficul
       const movedY = t.y + Math.sin(angle) * moveForward * driveSpeed * dt;
       const resolved = resolveCircleVsWalls(movedX, movedY, TT_TANK_R, state.walls);
       let cooldownTicks = Math.max(0, t.cooldownTicks - 1);
+      let weapon: TankWeaponKind = t.weapon ?? 'normal';
+      let weaponAmmo = t.weaponAmmo ?? 0;
+
+      // Collect pickup crate
+      const picked = pickups.find((p) => Math.hypot(p.x - resolved.x, p.y - resolved.y) <= TT_TANK_R + 12);
+      if (picked) {
+        pickups = pickups.filter((p) => p.id !== picked.id);
+        weapon = picked.kind;
+        weaponAmmo = weaponAmmoFor(picked.kind);
+      }
 
       const wantsFire = Boolean(inp?.fire);
       const ownedBullets = bullets.filter((b) => b.ownerId === t.playerId).length;
-      if (wantsFire && (!prevFire[t.playerId] || cooldownTicks === 0) && cooldownTicks === 0 && ownedBullets < TT_MAX_BULLETS) {
+      if (wantsFire && (!prevFire[t.playerId] || weapon === 'gatling') && cooldownTicks === 0 && ownedBullets < (weapon === 'gatling' ? 10 : TT_MAX_BULLETS)) {
         const muzzleDist = TT_TANK_R + TT_BULLET_R + 3;
-        bullets.push({
-          id: nextBulletId++,
-          ownerId: t.playerId,
-          x: resolved.x + Math.cos(angle) * muzzleDist,
-          y: resolved.y + Math.sin(angle) * muzzleDist,
-          vx: Math.cos(angle) * 280,
-          vy: Math.sin(angle) * 280,
-          ttlTicks: 140, // 7 seconds at 20 Hz
-          graceTicks: 5,
-        });
-        cooldownTicks = 8;
+        const mx = resolved.x + Math.cos(angle) * muzzleDist;
+        const my = resolved.y + Math.sin(angle) * muzzleDist;
+
+        if (weapon === 'laser') {
+          bullets.push({ id: nextBulletId++, ownerId: t.playerId, x: mx, y: my, vx: Math.cos(angle) * 680, vy: Math.sin(angle) * 680, ttlTicks: 38, graceTicks: 3, kind: 'laser' });
+          cooldownTicks = 10;
+        } else if (weapon === 'gatling') {
+          const jitter = (rng.next() - 0.5) * 0.24;
+          bullets.push({ id: nextBulletId++, ownerId: t.playerId, x: mx, y: my, vx: Math.cos(angle + jitter) * 390, vy: Math.sin(angle + jitter) * 390, ttlTicks: 60, graceTicks: 4, kind: 'gatling' });
+          cooldownTicks = 2;
+        } else if (weapon === 'mine') {
+          mines.push({ id: nextBulletId++, ownerId: t.playerId, x: resolved.x, y: resolved.y, armTicks: 28 });
+          cooldownTicks = 12;
+        } else if (weapon === 'missile') {
+          bullets.push({ id: nextBulletId++, ownerId: t.playerId, x: mx, y: my, vx: Math.cos(angle) * 260, vy: Math.sin(angle) * 260, ttlTicks: 150, graceTicks: 8, kind: 'missile' });
+          cooldownTicks = 12;
+        } else if (weapon === 'frag') {
+          bullets.push({ id: nextBulletId++, ownerId: t.playerId, x: mx, y: my, vx: Math.cos(angle) * 240, vy: Math.sin(angle) * 240, ttlTicks: 45, graceTicks: 6, kind: 'frag' });
+          cooldownTicks = 14;
+        } else {
+          bullets.push({
+            id: nextBulletId++,
+            ownerId: t.playerId,
+            x: mx,
+            y: my,
+            vx: Math.cos(angle) * 280,
+            vy: Math.sin(angle) * 280,
+            ttlTicks: 140,
+            graceTicks: 5,
+            kind: 'normal',
+          });
+          cooldownTicks = 8;
+        }
+
+        if (weapon !== 'normal') {
+          weaponAmmo -= 1;
+          if (weaponAmmo <= 0) weapon = 'normal';
+        }
       }
       prevFire[t.playerId] = wantsFire;
 
-      return { ...t, x: resolved.x, y: resolved.y, angle, cooldownTicks };
+      return { ...t, x: resolved.x, y: resolved.y, angle, cooldownTicks, weapon, weaponAmmo };
     });
 
-    // Advance bullets with 2 substeps for sharp maze wall ricochets
+    // Trigger armed mines
+    const remainingMines: TankMine[] = [];
+    for (const m of mines) {
+      let triggered = false;
+      if (m.armTicks === 0) {
+        for (const t of nextTanks) {
+          if (t.alive && Math.hypot(t.x - m.x, t.y - m.y) <= TT_TANK_R + 12) {
+            hitTankIds.add(t.playerId);
+            triggered = true;
+          }
+        }
+      }
+      if (!triggered) remainingMines.push(m);
+    }
+
+    // Advance bullets with 2 substeps + homing/frag support
     const aliveBullets: TankBullet[] = [];
-    const hitTankIds = new Set<string>();
     const subDt = dt / 2;
 
     for (const b of bullets) {
@@ -315,7 +437,42 @@ export const tankTroubleGame: Game<TankTroubleState, TankTroubleMove, { difficul
       let hitTank = false;
       const ttlTicks = b.ttlTicks - 1;
       const graceTicks = Math.max(0, b.graceTicks - 1);
-      if (ttlTicks <= 0) continue;
+      if (ttlTicks <= 0) {
+        if (b.kind === 'frag') {
+          for (let k = 0; k < 6; k++) {
+            const ang = (Math.PI / 3) * k;
+            aliveBullets.push({
+              id: nextBulletId++,
+              ownerId: b.ownerId,
+              x: bx,
+              y: by,
+              vx: Math.cos(ang) * 320,
+              vy: Math.sin(ang) * 320,
+              ttlTicks: 40,
+              graceTicks: 0,
+              kind: 'shrapnel',
+            });
+          }
+        }
+        continue;
+      }
+
+      if (b.kind === 'missile') {
+        const target = nextTanks
+          .filter((t) => t.alive && t.playerId !== b.ownerId)
+          .sort((a, z) => Math.hypot(a.x - bx, a.y - by) - Math.hypot(z.x - bx, z.y - by))[0];
+        if (target) {
+          const desired = Math.atan2(target.y - by, target.x - bx);
+          const cur = Math.atan2(vy, vx);
+          let diff = desired - cur;
+          while (diff > Math.PI) diff -= Math.PI * 2;
+          while (diff < -Math.PI) diff += Math.PI * 2;
+          const steered = cur + Math.max(-0.08, Math.min(0.08, diff));
+          const spd = Math.hypot(vx, vy) || 260;
+          vx = Math.cos(steered) * spd;
+          vy = Math.sin(steered) * spd;
+        }
+      }
 
       for (let s = 0; s < 2 && !hitTank; s++) {
         bx += vx * subDt;
@@ -388,6 +545,8 @@ export const tankTroubleGame: Game<TankTroubleState, TankTroubleMove, { difficul
         walls: buildMazeWalls(rng),
         tanks: spawnRoundTanks(state.players, rng),
         bullets: [],
+        pickups: [spawnPickup(nextBulletId++, rng)],
+        mines: [],
         prevFire,
         roundWins,
         nextBulletId,
@@ -400,6 +559,8 @@ export const tankTroubleGame: Game<TankTroubleState, TankTroubleMove, { difficul
       ...state,
       tanks: updatedTanks,
       bullets: aliveBullets,
+      pickups,
+      mines: remainingMines,
       prevFire,
       nextBulletId,
       tickCount: state.tickCount + 1,

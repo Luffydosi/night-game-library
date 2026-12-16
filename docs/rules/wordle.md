@@ -39,3 +39,13 @@
     - Base score: **`100 - (k - 1) * 15`** (`100` for 1 guess, `85` for 2, `70` for 3, `55` for 4, `40` for 5, `25` for 6).
     - **Speed / Finish-Order Tiebreak (`rankBonus`):** `Math.max(0, (players.length - 1 - solveRank) * 2)`, where `solveRank` (`0`-indexed) is the player's position in `solveOrder`. Because `rankBonus` is at most `8` points (`< 15`), **fewer guesses always outscores more guesses**, and among players who solve in the **same number of guesses**, the **first finisher wins the tie**.
 - **Timeout:** If a match timer expires (`onTimeout`), any unfinished player automatically fills remaining guesses (with `'CRANE'`, or `'AUDIO'` if the secret word is `'CRANE'`) until every player finishes and the match concludes cleanly.
+
+## Turn Structure
+- Players act in server-enforced turn or simultaneous-phase order governed cleanly by `validate()` and `apply()`.
+
+## Legal & Illegal Moves
+- Every move or input frame passes strict server validation in `packages/games/src/wordle/rules.ts`: out-of-turn actions, finished-match actions, spectator moves, out-of-bounds indices, and illegal targets return explicit error strings via `move_rejected`.
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `match_abort` lets seated players leave/end cleanly.

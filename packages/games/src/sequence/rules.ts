@@ -216,4 +216,29 @@ export const sequenceGame: Game<SequenceState, SequenceMove, Record<string, neve
     }
     return buildScoreResult(state.players, scores);
   },
+
+  onTimeout(state, rng) {
+    if (state.done) return state;
+    const player = state.players[state.turnIndex]!;
+    const hand = state.hands[state.turnIndex]!;
+    for (let ci = 0; ci < hand.length; ci++) {
+      const card = hand[ci]!;
+      if (card === 'JC' || card === 'JD') {
+        const cell = state.chips.findIndex((c, idx) => c === null && SEQUENCE_BOARD[idx] !== 'FREE');
+        if (cell >= 0) return sequenceGame.apply(state, player, { type: 'play', cardIndex: ci, cell }, rng);
+      } else if (card === 'JS' || card === 'JH') {
+        const cell = state.chips.findIndex((c) => c !== null && c !== state.turnIndex);
+        if (cell >= 0) return sequenceGame.apply(state, player, { type: 'play', cardIndex: ci, cell }, rng);
+      } else {
+        const cell = SEQUENCE_BOARD.findIndex((b, idx) => b === card && state.chips[idx] === null);
+        if (cell >= 0) return sequenceGame.apply(state, player, { type: 'play', cardIndex: ci, cell }, rng);
+      }
+    }
+    for (let ci = 0; ci < hand.length; ci++) {
+      if (sequenceGame.validate(state, player, { type: 'discard_dead', cardIndex: ci }) === null) {
+        return sequenceGame.apply(state, player, { type: 'discard_dead', cardIndex: ci }, rng);
+      }
+    }
+    return state;
+  },
 };

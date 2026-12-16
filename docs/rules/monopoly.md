@@ -143,3 +143,13 @@ Both decks are shuffled at setup. Drawn cards return to the bottom of their deck
   - **Bankrupt to a Player:** Remaining buildings are liquidated at `50%` to the creditor, and all properties (retaining mortgages) plus Get Out of Jail Free cards transfer to the creditor.
   - **Bankrupt to the Bank:** Buildings are removed, Get Out of Jail Free cards return to their decks, and all seized properties are unmortgaged and immediately **auctioned** by the Bank to the remaining solvent players.
 - **Victory:** When only one solvent player remains, that player wins immediately. If 350 rounds complete without elimination, the game resolves by **Net Worth** (`cash + unmortgaged property prices + mortgaged property values + building purchase costs`).
+
+## Legal & Illegal Moves
+- Every move or input frame passes strict server validation in `packages/games/src/monopoly/rules.ts`: out-of-turn actions, finished-match actions, spectator moves, out-of-bounds indices, and illegal targets return explicit error strings via `move_rejected`.
+
+## Scoring
+- Final match scores are computed by `result(state)` via `buildScoreResult` and translated into session Night Points (+2 for 1st, +1 for 2nd, shared on ties; non-competitive rounds grant participation points).
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `match_abort` lets seated players leave/end cleanly.

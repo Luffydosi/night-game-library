@@ -129,4 +129,19 @@ export const othelloGame: Game<OthelloState, OthelloMove, Record<string, never>>
     };
     return buildScoreResult(state.players, scores);
   },
+
+  onTimeout(state, rng) {
+    if (state.done) return state;
+    const legal: Array<{ row: number; col: number }> = [];
+    for (let row = 0; row < 8; row++) {
+      for (let col = 0; col < 8; col++) {
+        if (getOthelloFlips(state.board, state.turnIndex, row, col).length > 0) {
+          legal.push({ row, col });
+        }
+      }
+    }
+    if (legal.length === 0) return { ...state, done: true };
+    const pick = rng.pick(legal);
+    return othelloGame.apply(state, state.players[state.turnIndex]!, { type: 'place', row: pick.row, col: pick.col }, rng);
+  },
 };

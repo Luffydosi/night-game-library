@@ -34,10 +34,19 @@ export interface AgarInput {
   readonly eject: boolean;
 }
 
+export interface AgarVirus {
+  readonly id: number;
+  readonly x: number;
+  readonly y: number;
+  readonly radius: number;
+  readonly mass: number;
+}
+
 export interface AgarIoState {
   readonly players: string[];
   readonly cells: readonly AgarCell[];
   readonly foods: readonly AgarFood[];
+  readonly viruses: readonly AgarVirus[];
   readonly inputs: Record<string, AgarInput>;
   readonly prevEdges: Record<string, { split: boolean; eject: boolean }>;
   readonly eliminated: string[];
@@ -65,6 +74,16 @@ function spawnFood(id: number, rng: Rng): AgarFood {
     y: 30 + rng.int(AGAR_H - 60),
     mass: 3,
     color: AGAR_COLORS[rng.int(AGAR_COLORS.length)]!,
+  };
+}
+
+function spawnVirus(id: number, rng: Rng): AgarVirus {
+  return {
+    id,
+    x: 110 + rng.int(AGAR_W - 220),
+    y: 110 + rng.int(AGAR_H - 220),
+    radius: 36,
+    mass: 85,
   };
 }
 
@@ -99,6 +118,8 @@ export const agarIoGame: Game<AgarIoState, AgarIoMove, { difficulty?: string }> 
     }
     const foods: AgarFood[] = [];
     for (let i = 0; i < 70; i++) foods.push(spawnFood(nextId++, rng));
+    const viruses: AgarVirus[] = [];
+    for (let i = 0; i < 5; i++) viruses.push(spawnVirus(nextId++, rng));
     const inputs: Record<string, AgarInput> = {};
     const prevEdges: Record<string, { split: boolean; eject: boolean }> = {};
     for (const p of players) {
@@ -109,6 +130,7 @@ export const agarIoGame: Game<AgarIoState, AgarIoMove, { difficulty?: string }> 
       players: [...players],
       cells,
       foods,
+      viruses,
       inputs,
       prevEdges,
       eliminated: [],
@@ -293,7 +315,44 @@ export const agarIoGame: Game<AgarIoState, AgarIoMove, { difficulty?: string }> 
       }
     }
 
-    const survivingCells = nextCells.filter((c) => !consumed.has(c.id));
+    const survivingBeforeVirus = nextCells.filter((c) => !consumed.has(c.id));
+    // Virus burst check: cells bigger than a virus burst into 4 pieces
+    let viruses = [...(state.viruses ?? [])];
+    const survivingCells: AgarCell[] = [];
+    const poppedVirusIds = new Set<number>();
+    for (const c of survivingBeforeVirus) {
+      const cr = massToRadius(c.mass);
+      const hitVirus = viruses.find(
+        (v) =>
+          !poppedVirusIds.has(v.id) &&
+          c.mass > v.mass * 1.15 &&
+          Math.hypot(c.x - v.x, c.y - v.y) <= cr
+      );
+      if (hitVirus && survivingBeforeVirus.filter((k) => k.ownerId === c.ownerId).length < 5) {
+        poppedVirusIds.add(hitVirus.id);
+        const totalMass = c.mass + 20;
+        const pieceMass = Math.max(18, Math.floor(totalMass / 4));
+        for (let k = 0; k < 4; k++) {
+          const ang = (Math.PI / 2) * k + rng.next() * 0.4;
+          survivingCells.push({
+            id: `c-${nextId++}`,
+            ownerId: c.ownerId,
+            isBot: c.isBot,
+            x: Math.max(20, Math.min(AGAR_W - 20, c.x + Math.cos(ang) * 24)),
+            y: Math.max(20, Math.min(AGAR_H - 20, c.y + Math.sin(ang) * 24)),
+            vx: Math.cos(ang) * 320,
+            vy: Math.sin(ang) * 320,
+            mass: pieceMass,
+            splitCooldown: 140,
+            color: c.color,
+          });
+        }
+      } else {
+        survivingCells.push(c);
+      }
+    }
+    viruses = viruses.filter((v) => !poppedVirusIds.has(v.id));
+    while (viruses.length < 5) viruses.push(spawnVirus(nextId++, rng));
     while (foods.length < 65) foods.push(spawnFood(nextId++, rng));
 
     const eliminated = [...state.eliminated];
@@ -324,6 +383,7 @@ export const agarIoGame: Game<AgarIoState, AgarIoMove, { difficulty?: string }> 
       ...state,
       cells: survivingCells,
       foods,
+      viruses,
       prevEdges,
       eliminated,
       nextId,

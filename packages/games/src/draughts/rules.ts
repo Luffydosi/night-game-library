@@ -152,4 +152,14 @@ export const draughtsGame: Game<DraughtsState, DraughtsMove, Record<string, neve
     }
     return buildScoreResult(state.players, scores);
   },
+
+  onTimeout(state, rng) {
+    if (state.done) return state;
+    const legal = getLegalDraughtsMoves(state.board, state.turnIndex as 0 | 1);
+    if (legal.length === 0) {
+      return { ...state, winnerIndex: 1 - state.turnIndex, done: true };
+    }
+    const m = rng.pick(legal);
+    return draughtsGame.apply(state, state.players[state.turnIndex]!, { type: 'move', from: m.from, to: m.to }, rng);
+  },
 };

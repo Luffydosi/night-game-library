@@ -210,4 +210,12 @@ export const quoridorGame: Game<QuoridorState, QuoridorMove, Record<string, neve
     }
     return buildScoreResult(state.players, scores);
   },
+
+  onTimeout(state, rng) {
+    if (state.done) return state;
+    const moves = getLegalQuoridorPawnMoves(state, state.turnIndex);
+    if (moves.length === 0) return { ...state, done: true };
+    const pick = rng.pick(moves);
+    return quoridorGame.apply(state, state.players[state.turnIndex]!, { type: 'move', r: pick.r, c: pick.c }, rng);
+  },
 };

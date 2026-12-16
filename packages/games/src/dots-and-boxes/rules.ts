@@ -11,11 +11,9 @@ export interface DotsAndBoxesState {
   done: boolean;
 }
 
-export interface DotsAndBoxesMove {
-  type: 'edge';
-  kind: 'h' | 'v';
-  index: number;
-}
+export type DotsAndBoxesMove =
+  | { type: 'edge'; kind: 'h' | 'v'; index: number }
+  | { type: 'forfeit' };
 
 export const dotsAndBoxesGame: Game<DotsAndBoxesState, DotsAndBoxesMove, Record<string, never>> = {
   setup: (players) => ({
@@ -29,6 +27,8 @@ export const dotsAndBoxesGame: Game<DotsAndBoxesState, DotsAndBoxesMove, Record<
   }),
   validate: (state, player, move) => {
     if (state.done) return 'Game is already over';
+    if (!state.players.includes(player)) return 'Not seated';
+    if (move.type === 'forfeit') return null;
     if (state.players[state.turnIndex] !== player) return 'Not your turn';
     if (move.type !== 'edge' || (move.kind !== 'h' && move.kind !== 'v')) return 'Invalid edge';
     if (!Number.isInteger(move.index) || move.index < 0 || move.index >= 20) return 'Invalid index';
@@ -37,6 +37,9 @@ export const dotsAndBoxesGame: Game<DotsAndBoxesState, DotsAndBoxesMove, Record<
     return null;
   },
   apply: (state, player, move) => {
+    if (move.type === 'forfeit') {
+      return { ...state, done: true };
+    }
     const pIdx = state.players.indexOf(player);
     const hEdges = [...state.hEdges];
     const vEdges = [...state.vEdges];
@@ -75,4 +78,14 @@ export const dotsAndBoxesGame: Game<DotsAndBoxesState, DotsAndBoxesMove, Record<
     done: state.done,
   }),
   result: (state) => (state.done ? buildScoreResult(state.players, state.scores) : null),
+  onTimeout: (state, rng) => {
+    if (state.done) return state;
+    const moves: Array<{ type: 'edge'; kind: 'h' | 'v'; index: number }> = [];
+    state.hEdges.forEach((v, i) => { if (v === null) moves.push({ type: 'edge', kind: 'h', index: i }); });
+    state.vEdges.forEach((v, i) => { if (v === null) moves.push({ type: 'edge', kind: 'v', index: i }); });
+    if (moves.length === 0) return { ...state, done: true };
+    const pick = moves[rng.int(moves.length)]!;
+    const player = state.players[state.turnIndex]!;
+    return dotsAndBoxesGame.apply(state, player, pick, rng);
+  },
 };

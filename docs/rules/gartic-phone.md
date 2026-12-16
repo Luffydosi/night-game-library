@@ -26,3 +26,13 @@
 ## Timeouts
 - If the turn timer expires during a playing round (`onTimeout`), any missing prompt, fallback sketch, or caption is auto-submitted and the round advances cleanly.
 - If the timer expires during `showcase`, it advances the showcase toward completion.
+
+## Setup
+- Supports 2–5 players on the authoritative `draw` engine (native mode). Initial deck/board/arena state is generated server-side via `setup()` with deterministic seeded RNG.
+
+## Legal & Illegal Moves
+- Every move or input frame passes strict server validation in `packages/games/src/gartic-phone/rules.ts`: out-of-turn actions, finished-match actions, spectator moves, out-of-bounds indices, and illegal targets return explicit error strings via `move_rejected`.
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `match_abort` lets seated players leave/end cleanly.

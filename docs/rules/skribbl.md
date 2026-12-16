@@ -21,3 +21,13 @@
    - Drawing ends immediately when all guessers have guessed the word, when the drawer passes (`skip_turn`), or when the timer expires (`onTimeout`).
    - Everyone sees the revealed secret word and round points before advancing via `next_turn`.
 7. **Victory**: After all `players.length * 2` turns finish, the player with the highest total score wins (ties share victory).
+
+## Setup
+- Supports 2–5 players on the authoritative `draw` engine (native mode). Initial deck/board/arena state is generated server-side via `setup()` with deterministic seeded RNG.
+
+## Legal & Illegal Moves
+- Every move or input frame passes strict server validation in `packages/games/src/skribbl/rules.ts`: out-of-turn actions, finished-match actions, spectator moves, out-of-bounds indices, and illegal targets return explicit error strings via `move_rejected`.
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `match_abort` lets seated players leave/end cleanly.

@@ -114,4 +114,21 @@ export const chessGame: Game<ChessState, ChessMove, Record<string, never>> = {
     }
     return buildScoreResult(state.players, scores);
   },
+
+  onTimeout(state, rng) {
+    if (state.done) return state;
+    const player = state.players[state.turnIndex]!;
+    const chess = new Chess(state.fen);
+    const moves = chess.moves({ verbose: true });
+    if (moves.length === 0) {
+      return chessGame.apply(state, player, { type: 'resign' }, rng);
+    }
+    const m = rng.pick(moves);
+    return chessGame.apply(
+      state,
+      player,
+      { type: 'move', from: m.from, to: m.to, promotion: m.promotion as 'q' | 'r' | 'b' | 'n' | undefined },
+      rng
+    );
+  },
 };

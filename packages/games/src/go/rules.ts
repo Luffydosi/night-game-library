@@ -229,4 +229,9 @@ export const goGame: Game<GoState, GoMove, Record<string, never>> = {
     };
     return buildScoreResult(state.players, scores);
   },
+
+  onTimeout(state, rng) {
+    if (state.done) return state;
+    return goGame.apply(state, state.players[state.turnIndex]!, { type: 'pass' }, rng);
+  },
 };

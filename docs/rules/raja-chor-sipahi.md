@@ -17,3 +17,15 @@
    - **Correct guess:** Everyone keeps their role points; the **Chor** scores `0`.
    - **Wrong guess:** The **Guesser** forfeits their role points (`800` or `500`) to the **Chor** and scores `0` for the round; everyone else keeps their role points.
 4. Play 6 rounds (configurable via `targetRounds`). Highest cumulative points wins.
+
+## Setup
+- Supports 3–5 players on the authoritative `secret` engine (native mode). Initial deck/board/arena state is generated server-side via `setup()` with deterministic seeded RNG.
+
+## Turn Structure
+- Players act in server-enforced turn or simultaneous-phase order governed cleanly by `validate()` and `apply()`.
+
+## Legal & Illegal Moves
+- Every move or input frame passes strict server validation in `packages/games/src/raja-chor-sipahi/rules.ts`: out-of-turn actions, finished-match actions, spectator moves, out-of-bounds indices, and illegal targets return explicit error strings via `move_rejected`.
+
+## Tie-Breakers
+- Equal final scores or simultaneous finishes share tie placement and Night Points cleanly via `buildScoreResult`, unless official game tie-breakers (e.g. komi, net worth, countback) apply in `rules.ts`.

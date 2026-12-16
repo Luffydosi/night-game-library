@@ -199,4 +199,8 @@ export const tambolaGame: Game<TambolaState, TambolaMove, Record<string, never>>
     }
     return buildScoreResult(state.players, scores);
   },
+  onTimeout: (state, rng) => {
+    if (state.done) return state;
+    return tambolaGame.apply(state, state.players[state.turnIndex]!, { type: 'call' }, rng);
+  },
 };

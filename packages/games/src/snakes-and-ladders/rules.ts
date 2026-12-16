@@ -119,4 +119,8 @@ export const snakesAndLaddersGame: Game<SnakesAndLaddersState, SnakesAndLaddersM
     }
     return buildScoreResult(state.players, scores);
   },
+  onTimeout: (state, rng) => {
+    if (state.done) return state;
+    return snakesAndLaddersGame.apply(state, state.players[state.turnIndex]!, { type: 'roll' }, rng);
+  },
 };

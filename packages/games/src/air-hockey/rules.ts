@@ -18,7 +18,7 @@ export const AH_PUCK_R = 16;
 export const AH_GOAL_HALF_H = 78;
 export const AH_GOAL_TOP = AH_HEIGHT / 2 - AH_GOAL_HALF_H;
 export const AH_GOAL_BOTTOM = AH_HEIGHT / 2 + AH_GOAL_HALF_H;
-export const AH_TARGET_GOALS = 5;
+export const AH_TARGET_GOALS = 7;
 
 const RINK_WALLS: readonly PhysicsWall[] = [
   { id: 'top', x1: 0, y1: 0, x2: AH_WIDTH, y2: 0, restitution: 0.94 },

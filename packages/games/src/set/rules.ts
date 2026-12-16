@@ -156,4 +156,13 @@ export const setGame: Game<SetState, SetMove, Record<string, unknown>> = {
     };
   },
   result: (state) => (state.done ? buildScoreResult(state.players, state.scores) : null),
+  onTimeout(state, rng) {
+    if (state.done) return state;
+    const validIds = findValidSetOnTable(state.table);
+    if (!validIds) {
+      return { ...state, done: true, lastAction: 'Timed out with no remaining Sets.' };
+    }
+    const actor = state.players[rng.int(state.players.length)]!;
+    return setGame.apply(state, actor, { type: 'claim_set', cardIds: validIds }, rng);
+  },
 };

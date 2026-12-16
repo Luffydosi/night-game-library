@@ -95,4 +95,8 @@ export const bookCricketGame: Game<BookCricketState, BookCricketMove, Record<str
     }
     return buildScoreResult(state.players, scores);
   },
+  onTimeout: (state, rng) => {
+    if (state.done) return state;
+    return bookCricketGame.apply(state, state.players[state.turnIndex]!, { type: 'bat' }, rng);
+  },
 };

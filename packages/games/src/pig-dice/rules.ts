@@ -87,4 +87,9 @@ export const pigDiceGame: Game<PigDiceState, PigDiceMove, Record<string, never>>
     }
     return buildScoreResult(state.players, scores);
   },
+  onTimeout: (state, rng) => {
+    if (state.done) return state;
+    const player = state.players[state.turnIndex]!;
+    return pigDiceGame.apply(state, player, { type: state.turnTotal > 0 ? 'hold' : 'roll' }, rng);
+  },
 };

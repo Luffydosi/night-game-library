@@ -13,3 +13,13 @@
 - **10-Token Limit:** If a player ends a take/reserve with more than 10 tokens, they return excess tokens to the supply until holding 10.
 - **Noble Visit:** At the end of a turn, if permanent card bonuses meet or exceed a revealed Noble's requirements, 1 Noble automatically visits (+3 Prestige).
 - **End & Scoring:** When any player reaches **15+ Prestige**, finish the current round so every player has equal turns. Highest Prestige wins; tie-breaker is fewest purchased Development Cards.
+
+## Setup
+- Supports 2–4 players on the authoritative `turn` engine (winner-stays mode). Initial deck/board/arena state is generated server-side via `setup()` with deterministic seeded RNG.
+
+## Legal & Illegal Moves
+- Every move or input frame passes strict server validation in `packages/games/src/splendor/rules.ts`: out-of-turn actions, finished-match actions, spectator moves, out-of-bounds indices, and illegal targets return explicit error strings via `move_rejected`.
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `match_abort` lets seated players leave/end cleanly.

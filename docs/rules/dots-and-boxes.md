@@ -17,3 +17,7 @@ Players take turns drawing horizontal or vertical edges between dots on a 4×4 b
 ## End Condition & Scoring
 - Game ends when all 16 boxes are claimed.
 - Highest score wins; ties are shared.
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `{ type: "forfeit" }` concessions are supported cleanly alongside `match_abort`.

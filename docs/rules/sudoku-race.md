@@ -24,3 +24,6 @@ Any non-forfeited player may submit moves simultaneously at any time while the m
 - **Immediate win**: The first player whose 9×9 board is completely filled (`81/81` cells) and satisfies all Sudoku constraints (`1..9` once per row, column, and 3×3 box) wins immediately (`done = true`, score `100`; other players score their count of correctly filled non-given cells).
 - **All forfeited**: If every player forfeits before anyone completes a valid grid, the match ends (`done = true`) and the highest count of correctly filled non-given cells wins.
 - **Turn timeout**: Unfinished players forfeit cleanly so timeouts always terminate the match.
+
+## Tie-Breakers
+- Equal final scores or simultaneous finishes share tie placement and Night Points cleanly via `buildScoreResult`, unless official game tie-breakers (e.g. komi, net worth, countback) apply in `rules.ts`.

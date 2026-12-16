@@ -120,4 +120,18 @@ export const gomokuGame: Game<GomokuState, GomokuMove, Record<string, never>> = 
     }
     return buildScoreResult(state.players, scores);
   },
+
+  onTimeout(state, rng) {
+    if (state.done) return state;
+    const empty: number[] = [];
+    for (let i = 0; i < state.board.length; i++) if (state.board[i] === null) empty.push(i);
+    if (empty.length === 0) return { ...state, done: true };
+    const idx = rng.pick(empty);
+    return gomokuGame.apply(
+      state,
+      state.players[state.turnIndex]!,
+      { type: 'place', row: Math.floor(idx / 15), col: idx % 15 },
+      rng
+    );
+  },
 };

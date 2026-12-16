@@ -18,3 +18,10 @@
 ## End Condition & Scoring
 - Game ends when all players have completed their innings.
 - Highest total runs wins (tie-break: fewer wickets lost, then fewer balls faced).
+
+## Legal & Illegal Moves
+- Every move or input frame passes strict server validation in `packages/games/src/book-cricket/rules.ts`: out-of-turn actions, finished-match actions, spectator moves, out-of-bounds indices, and illegal targets return explicit error strings via `move_rejected`.
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `match_abort` lets seated players leave/end cleanly.

@@ -8,7 +8,7 @@ export const PONG_PADDLE_H = 88;
 export const PONG_BALL_R = 10;
 export const PONG_LEFT_X = 36;
 export const PONG_RIGHT_X = PONG_WIDTH - 36 - PONG_PADDLE_W;
-export const PONG_TARGET_SCORE = 5;
+export const PONG_TARGET_SCORE = 11;
 
 export interface PongInputState {
   readonly dy: number;

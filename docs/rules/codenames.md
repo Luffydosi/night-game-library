@@ -68,3 +68,13 @@
     - **Innocent Bystander (`neutral`):** A bystander marker tagged with the clue-giver's side (`A` or `B`) is placed on that card (it may still be Green on the other side's key!). The turn ends and **1 Timer token** is spent.
     - **Assassin (`assassin`):** Immediate **Cooperative Loss**!
 - **Timer Limit:** Ending a turn (`end_guessing` or hitting a Bystander) spends **1 Timer token**. If all **9 Timer tokens** are spent before all 15 Green Agents are revealed, the match ends in a **Cooperative Loss**.
+
+## Legal & Illegal Moves
+- Every move or input frame passes strict server validation in `packages/games/src/codenames/rules.ts`: out-of-turn actions, finished-match actions, spectator moves, out-of-bounds indices, and illegal targets return explicit error strings via `move_rejected`.
+
+## Scoring
+- Final match scores are computed by `result(state)` via `buildScoreResult` and translated into session Night Points (+2 for 1st, +1 for 2nd, shared on ties; non-competitive rounds grant participation points).
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `match_abort` lets seated players leave/end cleanly.

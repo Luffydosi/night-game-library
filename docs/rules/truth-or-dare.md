@@ -11,3 +11,9 @@
 4. **Safety & Skips**: Dares involve no nudity, no sexual acts, and no harm. Any player may propose a group skip; if accepted by the room (`skip_accepted`), the server deals a replacement card of the same kind and the player still takes their turn.
 5. Completing a Truth or Dare scores **+1 point**; forfeiting scores **0 points**.
 6. Match lasts a set number of full cycles around the group (default 3 rounds). Highest total points wins.
+
+## Setup
+- Supports 2–5 players on the authoritative `prompts` engine (native mode). Initial deck/board/arena state is generated server-side via `setup()` with deterministic seeded RNG.
+
+## Legal & Illegal Moves
+- Every move or input frame passes strict server validation in `packages/games/src/truth-or-dare/rules.ts`: out-of-turn actions, finished-match actions, spectator moves, out-of-bounds indices, and illegal targets return explicit error strings via `move_rejected`.

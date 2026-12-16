@@ -169,4 +169,16 @@ export const blokusGame: Game<BlokusState, BlokusMove, Record<string, never>> = 
     }
     return buildScoreResult(state.players, scores);
   },
+
+  onTimeout(state, rng) {
+    if (state.done) return state;
+    const pIdx = state.turnIndex;
+    const player = state.players[pIdx]!;
+    if (state.remaining[pIdx]!.length === BLOKUS_PIECES.length) {
+      const corners: Array<[number, number]> = [[0, 0], [19, 19], [0, 19], [19, 0]];
+      const [row, col] = corners[pIdx % corners.length]!;
+      return blokusGame.apply(state, player, { type: 'place', pieceIndex: 0, row, col }, rng);
+    }
+    return blokusGame.apply(state, player, { type: 'pass' }, rng);
+  },
 };

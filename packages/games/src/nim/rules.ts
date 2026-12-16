@@ -9,11 +9,9 @@ export interface NimState {
   done: boolean;
 }
 
-export interface NimMove {
-  type: 'take';
-  heapIndex: number;
-  count: number;
-}
+export type NimMove =
+  | { type: 'take'; heapIndex: number; count: number }
+  | { type: 'forfeit' };
 
 export const nimGame: Game<NimState, NimMove, Record<string, never>> = {
   setup: (players) => ({
@@ -25,6 +23,8 @@ export const nimGame: Game<NimState, NimMove, Record<string, never>> = {
   }),
   validate: (state, player, move) => {
     if (state.done) return 'Game is already over';
+    if (!state.players.includes(player)) return 'Not seated';
+    if (move.type === 'forfeit') return null;
     if (state.players[state.turnIndex] !== player) return 'Not your turn';
     if (move.type !== 'take') return 'Invalid move';
     if (!Number.isInteger(move.heapIndex) || move.heapIndex < 0 || move.heapIndex >= state.heaps.length) {
@@ -37,6 +37,10 @@ export const nimGame: Game<NimState, NimMove, Record<string, never>> = {
     return null;
   },
   apply: (state, player, move) => {
+    if (move.type === 'forfeit') {
+      const opp = state.players.findIndex((p) => p !== player);
+      return { ...state, winnerIndex: opp >= 0 ? opp : null, done: true };
+    }
     const pIdx = state.players.indexOf(player);
     const heaps = [...state.heaps];
     heaps[move.heapIndex] = heaps[move.heapIndex]! - move.count;
@@ -63,5 +67,14 @@ export const nimGame: Game<NimState, NimMove, Record<string, never>> = {
       scores[state.players[i]!] = state.winnerIndex === i ? 1 : 0;
     }
     return buildScoreResult(state.players, scores);
+  },
+  onTimeout: (state, rng) => {
+    if (state.done) return state;
+    const nonEmpty: number[] = [];
+    state.heaps.forEach((h, i) => { if (h > 0) nonEmpty.push(i); });
+    if (nonEmpty.length === 0) return { ...state, done: true };
+    const heapIndex = nonEmpty[rng.int(nonEmpty.length)]!;
+    const player = state.players[state.turnIndex]!;
+    return nimGame.apply(state, player, { type: 'take', heapIndex, count: 1 }, rng);
   },
 };

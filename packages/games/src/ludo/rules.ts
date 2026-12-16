@@ -161,4 +161,25 @@ export const ludoGame: Game<LudoState, LudoMove, Record<string, never>> = {
     }
     return buildScoreResult(state.players, scores);
   },
+  onTimeout: (state, rng) => {
+    if (state.done) return state;
+    const player = state.players[state.turnIndex]!;
+    if (state.phase === 'roll') {
+      const rolled = ludoGame.apply(state, player, { type: 'roll' }, rng);
+      if (!rolled.done && rolled.phase === 'move' && rolled.players[rolled.turnIndex] === player) {
+        for (let i = 0; i < 4; i++) {
+          if (ludoGame.validate(rolled, player, { type: 'move', tokenIndex: i }) === null) {
+            return ludoGame.apply(rolled, player, { type: 'move', tokenIndex: i }, rng);
+          }
+        }
+      }
+      return rolled;
+    }
+    for (let i = 0; i < 4; i++) {
+      if (ludoGame.validate(state, player, { type: 'move', tokenIndex: i }) === null) {
+        return ludoGame.apply(state, player, { type: 'move', tokenIndex: i }, rng);
+      }
+    }
+    return state;
+  },
 };

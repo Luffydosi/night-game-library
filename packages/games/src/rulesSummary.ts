@@ -141,9 +141,9 @@ export const GAME_RULES_SUMMARY: Record<string, GameRuleSummary> = {
     "scoring": "Players: 3–5 (native role sets)"
   },
   "alibi": {
-    "goal": "Cooperate (suspects) to craft an airtight alibi, then bluff past the Detective.",
-    "controls": "Submit shared timeline answers, challenge inconsistencies, and vote on suspicions.",
-    "scoring": "Suspects score if Detective misses holes; Detective scores for catching contradictions."
+    "goal": "Supported players: 2–5 native players.",
+    "controls": "Each round selects a storyteller and draws a scenario topic with six candidate absurd/suspicious details (ALIBI_SCENARIOS), designating one secret target detail (secretIndex) shown only to the storyteller (packages/games/src/alibi/rules.ts).",
+    "scoring": "Phases progress through telling -> voting -> confirm -> reveal -> finished."
   },
   "ktane": {
     "goal": "Slug: ktane",
@@ -161,9 +161,9 @@ export const GAME_RULES_SUMMARY: Record<string, GameRuleSummary> = {
     "scoring": "Engine: secret"
   },
   "blind-architect": {
-    "goal": "Guide the Blind Architect by voice or chat without seeing their cursor to recreate the blueprint.",
-    "controls": "Director describes grid coordinates; Architect taps grid cells to match within the timer.",
-    "scoring": "Points awarded for matching cells minus mismatches across rounds."
+    "goal": "Co-op game for 2–5 players (describer + builder(s)).",
+    "controls": "Grid & difficulty settings from ARCHITECT_LEVELS: easy (4×4, 5 shapes, 180s), normal (5×5, 8 shapes, 150s), hard (6×6, 12 shapes, 120s).",
+    "scoring": "Server places shapeCount (shape, color) blueprint cells (circle, square, triangle, diamond, star; red, blue, gold, green, purple) onto targetGrid; builtGrid starts empty (packages/games/src/blind-architect/rules.ts)."
   },
   "mind-meld": {
     "goal": "Slug: mind-meld",
@@ -176,9 +176,9 @@ export const GAME_RULES_SUMMARY: Record<string, GameRuleSummary> = {
     "scoring": "Players: 2 active players (3–5 supported via Winner Stays rotation in RoomDO)"
   },
   "lifeboat-story": {
-    "goal": "Defend your random passenger persona + survival items when disaster strikes to win seats on the lifeboat.",
-    "controls": "Draw your secret persona/items, make your pitch, and cast group survival votes.",
-    "scoring": "Survivors gain round points; winner has the highest cumulative score."
+    "goal": "Supported players: 2–5.",
+    "controls": "Levels: easy (practical survival items), medium (improvised household items), hard (absurd comedy items).",
+    "scoring": "Server draws an unused scenario from DISASTERS and deals one unique survival item per seated player (packages/games/src/lifeboat-story/rules.ts)."
   },
   "pong": {
     "goal": "Native / Active: 2 players (Left Paddle vs Right Paddle).",
@@ -226,19 +226,19 @@ export const GAME_RULES_SUMMARY: Record<string, GameRuleSummary> = {
     "scoring": "Engine: secret + questionBank"
   },
   "compliment-roulette": {
-    "goal": "Spin the wheel to land on a teammate and share a genuine round compliment or prompt answer.",
-    "controls": "Tap Spin when active and pick or write a wholesome compliment for the chosen friend.",
-    "scoring": "Non-competitive social heart-points plus Night Points for participation."
+    "goal": "Question-card social prompt game for 2–5 players.",
+    "controls": "Resolves group Veg/Non-veg consent (effectiveMode; Non-veg requires 100% opt-in) and avoids repeating previously seen cards (card_seen, packages/games/src/compliment-roulette/rules.ts).",
+    "scoring": "maxTurns defaults to targetRounds * players.length (capped at 12)."
   },
   "memory-lane": {
-    "goal": "Share nostalgic stories from your group’s past and anonymously guess who wrote which memory.",
-    "controls": "Submit answers privately, match authors after reveal, or save favorites to the Memory Album.",
-    "scoring": "Points for accurate author guesses and unanimous album saves."
+    "goal": "Non-competitive nostalgic prompt game for 2–5 players.",
+    "controls": "Resolves group Veg/Non-veg opt-in (effectiveMode) and draws unseen memory prompts via shared question engine (packages/games/src/memory-lane/rules.ts).",
+    "scoring": "1. Share (phase = 'share'): Each player submits { type: 'share_memory', text } privately (nobody sees others' answers until everyone finishes submitting). Group Skip (skip_accepted) draws a replacement prompt."
   },
   "time-capsule": {
-    "goal": "Write locked future letters or group predictions to be unlocked after the target date.",
-    "controls": "Compose letters/predictions, seal the capsule, and judge unlocked predictions together.",
-    "scoring": "2 points awarded when all players judge an unlocked prediction came true."
+    "goal": "Social future-letter & prediction game for 2–5 players (packages/games/src/time-capsule/rules.ts + persistent D1 capsules in /api/capsules).",
+    "controls": "Match starts in phase = 'seal' with CAPSULE_PROMPTS, maxRounds (default 2, up to 4).",
+    "scoring": "1. Seal (phase = 'seal'): Every player seals one private note or prediction via { type: 'seal_message', message, unlockLabel? }."
   },
   "catan": {
     "goal": "Players: 2–5 online (3–4 players standard 19-hex island; 2 players via *Catan for Two* rules; 5 players via *Catan 5–6 Player Extension*).",
@@ -286,9 +286,9 @@ export const GAME_RULES_SUMMARY: Record<string, GameRuleSummary> = {
     "scoring": "Objective: Race opponents on independent gallows boards against the same secret target word to be the first to solve it with as few mistakes as possible."
   },
   "mario-kart": {
-    "goal": "2–5 racers competing across a 3-lap Grand Prix circuit (800 × 520 banked asphalt stadium loop with 4 ordered sector checkpoints).",
-    "controls": "Steer (dx): Left/Right steering.",
-    "scoring": "Accelerate / Brake (dy, fire): Forward throttle (Space or W/Up), grass off-track slowdown outside main asphalt track."
+    "goal": "2–5 racers driving iconic racers (Mario, Luigi, Peach, Yoshi, Toad, Bowser) across 4 circuits (Mario Circuit, Koopa Troopa Beach, Bowser's Castle, Rainbow Road) in 50cc / 100cc / 150cc speed classes (800 × 520 banked loop, 3 laps).",
+    "controls": "Steer (dx): Left/Right steering; sustained hard turns build a Drift Mini-Turbo.",
+    "scoring": "Accelerate / Brake (dy, fire): Forward throttle (Space or W/Up), grass off-track slowdown outside main asphalt track. Collect Track Coins (up to 10) to boost top speed."
   },
   "chrome-dino": {
     "goal": "2–5 players, running side-by-side through the same deterministic endless desert obstacle course (20 Hz server tick).",
@@ -316,9 +316,9 @@ export const GAME_RULES_SUMMARY: Record<string, GameRuleSummary> = {
     "scoring": "Place Bomb (fire, Space): Drops a bomb on your current tile (starts at 1 max concurrent bomb, blast radius 2). Bombs detonate after 36 ticks (1.8s), or chain-detonate when hit by another explosion!"
   },
   "zombie-last-stand": {
-    "goal": "Survive 10 co-op zombie waves together in a top-down arena and revive downed friends.",
-    "controls": "Move with virtual D-pad / WASD / Arrows; tap Fire / Revive near downed teammates.",
-    "scoring": "Co-op victory if all waves cleared; tracked by waves survived and rescues."
+    "goal": "Co-op top-down live survival shooter (800×500 arena, 2–5 players) across ZLS_MAX_WAVES = 10 (packages/games/src/zombie-last-stand/rules.ts).",
+    "controls": "Survivors spawn at fixed defensive positions with full HP, ammo, distinct SURV_COLORS, and walker/runner/brute wave queues scaling cleanly by playerCount.",
+    "scoring": "Real-time 20 Hz server simulation (tick):"
   },
   "would-you-rather": {
     "goal": "Slug: would-you-rather",
@@ -538,7 +538,7 @@ export const GAME_RULES_SUMMARY: Record<string, GameRuleSummary> = {
   "tetris": {
     "goal": "2–5 players, each playing on an official 10 × 20 matrix simultaneously (20 Hz server tick).",
     "controls": "7-Bag Randomizer: Fair shuffled permutations of [I, O, T, S, Z, J, L] so every piece arrives regularly without starvation.",
-    "scoring": "Controls (dx, dy, fire, ability):"
+    "scoring": "Controls (dx, dy, fire, ability, hold):"
   },
   "agar-io": {
     "goal": "2–5 human players plus AI roaming cells inside a 1200 × 900 petri dish stocked with colorful nutrient pellets (20 Hz server tick).",

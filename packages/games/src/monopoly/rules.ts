@@ -1704,4 +1704,26 @@ export const monopolyGame: Game<MonopolyState, MonopolyMove, Record<string, neve
       winnerIds: state.winnerIds ?? undefined,
     });
   },
+
+  onTimeout(state: MonopolyState, rng: Rng) {
+    if (state.done) return state;
+    if (state.phase === 'auction' && state.auction) {
+      return monopolyGame.apply(state, state.auction.bidderTurn, { type: 'pass_bid' }, rng);
+    }
+    if (state.phase === 'debt' && state.debt) {
+      const d = state.debt.debtor;
+      for (const idx of Object.keys(state.owners).map(Number)) {
+        if (canMortgage(state, d, idx) === null) return monopolyGame.apply(state, d, { type: 'mortgage', spaceIdx: idx }, rng);
+      }
+      return monopolyGame.apply(state, d, { type: 'declare_bankruptcy' }, rng);
+    }
+    const player = state.players[state.turnIndex]!;
+    if (state.phase === 'buy_or_auction') {
+      return monopolyGame.apply(state, player, { type: 'auction_property' }, rng);
+    }
+    if (state.phase === 'roll') {
+      return monopolyGame.apply(state, player, { type: 'roll' }, rng);
+    }
+    return monopolyGame.apply(state, player, { type: 'end_turn' }, rng);
+  },
 };

@@ -168,4 +168,10 @@ export const liarsDiceGame: Game<LiarsDiceState, LiarsDiceMove, Record<string, n
     }
     return buildScoreResult(state.players, scores);
   },
+  onTimeout: (state, rng) => {
+    if (state.done) return state;
+    const player = state.players[state.turnIndex]!;
+    const move = state.currentBid ? ({ type: 'liar' } as const) : ({ type: 'bid', quantity: 1, face: 2 } as const);
+    return liarsDiceGame.apply(state, player, move, rng);
+  },
 };

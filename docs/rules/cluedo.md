@@ -11,3 +11,16 @@
   2. **Suggest (when inside a room):** Name the current Room + any Suspect + any Weapon. That Suspect token moves into the room. Clockwise, the first rival holding at least one named card must secretly choose **1 matching card** to reveal **only** to the suggester.
   3. **Accuse (optional):** Name any Suspect, Weapon, and Room against the Case File. If exact match, you **win immediately**! If wrong, you are **eliminated** from moving/winning (you continue refuting clockwise). If only 1 active player remains, they win.
 - **Hidden Information:** `caseFile`, rival `hands`, pending refutation card choices, and `lastRefutation` details are strictly stripped from non-authorized player views.
+
+## Legal & Illegal Moves
+- Every move or input frame passes strict server validation in `packages/games/src/cluedo/rules.ts`: out-of-turn actions, finished-match actions, spectator moves, out-of-bounds indices, and illegal targets return explicit error strings via `move_rejected`.
+
+## Scoring
+- Final match scores are computed by `result(state)` via `buildScoreResult` and translated into session Night Points (+2 for 1st, +1 for 2nd, shared on ties; non-competitive rounds grant participation points).
+
+## Tie-Breakers
+- Equal final scores or simultaneous finishes share tie placement and Night Points cleanly via `buildScoreResult`, unless official game tie-breakers (e.g. komi, net worth, countback) apply in `rules.ts`.
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `match_abort` lets seated players leave/end cleanly.

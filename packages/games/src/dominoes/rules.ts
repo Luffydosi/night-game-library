@@ -192,4 +192,22 @@ export const dominoesGame: Game<DominoesState, DominoesMove, Record<string, neve
     }
     return buildScoreResult(state.players, scores);
   },
+
+  onTimeout(state, rng) {
+    if (state.done) return state;
+    const player = state.players[state.turnIndex]!;
+    const hand = state.hands[state.turnIndex]!;
+    for (let i = 0; i < hand.length; i++) {
+      if (dominoesGame.validate(state, player, { type: 'play', tileIndex: i, end: 'left' }) === null) {
+        return dominoesGame.apply(state, player, { type: 'play', tileIndex: i, end: 'left' }, rng);
+      }
+      if (dominoesGame.validate(state, player, { type: 'play', tileIndex: i, end: 'right' }) === null) {
+        return dominoesGame.apply(state, player, { type: 'play', tileIndex: i, end: 'right' }, rng);
+      }
+    }
+    if (state.boneyard.length > 0) {
+      return dominoesGame.apply(state, player, { type: 'draw' }, rng);
+    }
+    return dominoesGame.apply(state, player, { type: 'pass' }, rng);
+  },
 };

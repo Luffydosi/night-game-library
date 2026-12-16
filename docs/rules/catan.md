@@ -57,3 +57,7 @@
 - **Victory Point Card:** 1 VP each (hidden until win)
 - **Longest Road (`+2 VP`):** First player with a continuous road of length **≥ 5** (not passing through an opponent's building). Stolen only by strictly exceeding the holder's length; if broken by an opponent's Settlement, re-evaluated among all players with ≥ 5 (ties stay with previous holder if tied, otherwise unclaimed).
 - **Largest Army (`+2 VP`):** First player with **≥ 3** played Knights; stolen only by strictly exceeding the holder's count.
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `match_abort` lets seated players leave/end cleanly.

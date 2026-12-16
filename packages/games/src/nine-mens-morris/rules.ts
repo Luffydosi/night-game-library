@@ -203,4 +203,40 @@ export const nineMensMorrisGame: Game<NineMensMorrisState, NineMensMorrisMove, R
     }
     return buildScoreResult(state.players, scores);
   },
+
+  onTimeout(state, rng) {
+    if (state.done) return state;
+    const pIdx = state.turnIndex;
+    const player = state.players[pIdx]!;
+    if (state.mustRemove) {
+      const opp = 1 - pIdx;
+      for (let i = 0; i < 24; i++) {
+        if (state.board[i] === opp && nineMensMorrisGame.validate(state, player, { type: 'remove', point: i }) === null) {
+          return nineMensMorrisGame.apply(state, player, { type: 'remove', point: i }, rng);
+        }
+      }
+    }
+    if (state.toPlace[pIdx]! > 0) {
+      const empty: number[] = [];
+      for (let i = 0; i < 24; i++) if (state.board[i] === null) empty.push(i);
+      if (empty.length > 0) {
+        return nineMensMorrisGame.apply(state, player, { type: 'place', point: rng.pick(empty) }, rng);
+      }
+    }
+    const myPieces = state.board.map((c, i) => (c === pIdx ? i : -1)).filter((i) => i >= 0);
+    const moves: Array<{ from: number; to: number }> = [];
+    if (myPieces.length === 3) {
+      const empty = state.board.map((c, i) => (c === null ? i : -1)).filter((i) => i >= 0);
+      for (const from of myPieces) for (const to of empty) moves.push({ from, to });
+    } else {
+      for (const from of myPieces) {
+        for (const to of NMM_ADJ[from]!) {
+          if (state.board[to] === null) moves.push({ from, to });
+        }
+      }
+    }
+    if (moves.length === 0) return { ...state, winnerIndex: 1 - pIdx, done: true };
+    const pick = rng.pick(moves);
+    return nineMensMorrisGame.apply(state, player, { type: 'move', from: pick.from, to: pick.to }, rng);
+  },
 };

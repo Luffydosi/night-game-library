@@ -447,4 +447,28 @@ export const unoGame: Game<UnoState, UnoMove, Record<string, unknown>> = {
     };
   },
   result: (state) => (state.done ? buildScoreResult(state.players, state.scores) : null),
+  onTimeout(state, rng) {
+    if (state.done) return state;
+    if (state.pendingWild4) {
+      return unoGame.apply(state, state.pendingWild4.targetPlayer, { type: 'accept_wild4' }, rng);
+    }
+    const player = state.players[state.turnIndex]!;
+    if (state.drawnPlayableId) {
+      return unoGame.apply(state, player, { type: 'pass_drawn' }, rng);
+    }
+    const hand = state.hands[player] ?? [];
+    const top = state.discard[state.discard.length - 1];
+    if (top) {
+      const playable = hand.find((c) => isPlayableUnoCard(c, top, state.activeColor));
+      if (playable) {
+        const chosenColor = COLORS[rng.int(COLORS.length)]!;
+        return unoGame.apply(state, player, { type: 'play_card', cardId: playable.id, chosenColor }, rng);
+      }
+    }
+    const afterDraw = unoGame.apply(state, player, { type: 'draw_card' }, rng);
+    if (!afterDraw.done && afterDraw.drawnPlayableId && afterDraw.players[afterDraw.turnIndex] === player) {
+      return unoGame.apply(afterDraw, player, { type: 'pass_drawn' }, rng);
+    }
+    return afterDraw;
+  },
 };

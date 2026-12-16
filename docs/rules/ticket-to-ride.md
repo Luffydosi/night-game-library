@@ -11,3 +11,10 @@
   2. **Claim a Route:** Spend matching colored Train Cards (Locomotives act as wild) equal to route length (grey routes accept any single color + Locomotives). Score route points immediately: `1→1, 2→2, 3→4, 4→7, 5→10, 6→15`. (With 2–3 players, only 1 track of a double-route may be claimed.)
   3. **Draw Destination Tickets:** Draw 3 tickets and keep at least 1.
 - **End & Scoring:** When any player ends a turn with `≤ 2` trains, every player (including the trigger player) gets **1 final turn**. Add points for completed Destination Tickets (connected path between both cities using your claimed routes), subtract points for incomplete tickets, and award **`+10` Longest Continuous Path** bonus. Highest score wins.
+
+## Legal & Illegal Moves
+- Every move or input frame passes strict server validation in `packages/games/src/ticket-to-ride/rules.ts`: out-of-turn actions, finished-match actions, spectator moves, out-of-bounds indices, and illegal targets return explicit error strings via `move_rejected`.
+
+## Disconnects, Timeouts & Edge Cases
+- **Disconnects:** Players hold their seat for 2 minutes on temporary disconnect/screen lock and resync exact view state automatically on reconnect.
+- **Timeouts & Quits:** `onTimeout()` resolves stalled turns automatically without blocking the table. `match_abort` lets seated players leave/end cleanly.

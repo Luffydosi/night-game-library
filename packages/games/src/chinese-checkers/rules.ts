@@ -206,4 +206,19 @@ export const chineseCheckersGame: Game<ChineseCheckersState, ChineseCheckersMove
     }
     return buildScoreResult(state.players, scores);
   },
+
+  onTimeout(state, rng) {
+    if (state.done) return state;
+    const pIdx = state.turnIndex;
+    const candidates: Array<{ from: number; to: number }> = [];
+    for (let i = 0; i < state.board.length; i++) {
+      if (state.board[i] !== pIdx) continue;
+      for (const to of getReachableHoles(state.board, i)) {
+        candidates.push({ from: i, to });
+      }
+    }
+    if (candidates.length === 0) return { ...state, turnIndex: (state.turnIndex + 1) % state.players.length };
+    const m = rng.pick(candidates);
+    return chineseCheckersGame.apply(state, state.players[pIdx]!, { type: 'move', from: m.from, to: m.to }, rng);
+  },
 };
