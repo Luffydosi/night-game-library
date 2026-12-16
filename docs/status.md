@@ -21,9 +21,9 @@ Precedence order: **`AGENTS.md` > later `docs/game-bible.md` > earlier `docs/gam
 
 - **Total bible entries:** 112
 - **Total playable slugs:** 117
-- **ready:** 105
+- **ready:** 111
 - **beta:** 0
-- **todo:** 12
+- **todo:** 6
 - **Last updated:** 2026-12-17
 
 ---
@@ -91,11 +91,11 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 51 | `hangman` | Hangman | 12 | `word` | 2–5 | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-D verified (rules, rotating setter, 2–5p 4k sim, secret leak, SVG gallows, 21-vp E2E `phase-d-m5d.spec.ts`) |
 | 51a | `hangman-duel` | Hangman Duel *(invented variant)* | 12 | `word` | 2–5 | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-D verified (rules, parallel boards, 2–5p 4k sim, secret leak, SVG gallows, 21-vp E2E `phase-d-m5d.spec.ts`) |
 | 52 | `mario-kart` | Mario Kart | 12 | `live` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
-| 53 | `chrome-dino` | Chrome Dino | 12 | `live` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
+| 53 | `chrome-dino` | Chrome Dino | 12 | `live` | 2–5 | M6 (e) | pass | pass | pass | pass | pass | pass | `ready` | M6-C verified (rules, cacti/ptero physics, 2–5p 4k sim, 21-vp E2E `phase-e-m6c.spec.ts`) |
 | 54 | `splatoon` | Splatoon | 12 | `live` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
-| 55 | `worms` | Worms | 12 | `physics` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
-| 56 | `asteroids` | Asteroids | 12 | `live` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
-| 57 | `bomberman` | Bomberman | 12 | `live` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
+| 55 | `worms` | Worms | 12 | `physics` | 2–5 | M6 (e) | pass | pass | pass | pass | pass | pass | `ready` | M6-C verified (rules, destructible terrain+wind, 2–5p 4k sim, 21-vp E2E & reconnect `phase-e-m6c.spec.ts`) |
+| 56 | `asteroids` | Asteroids | 12 | `live` | 2–5 | M6 (e) | pass | pass | pass | pass | pass | pass | `ready` | M6-C verified (rules, toroidal rocks+splits, 2–5p 4k sim, 21-vp E2E `phase-e-m6c.spec.ts`) |
+| 57 | `bomberman` | Bomberman | 12 | `live` | 2–5 | M6 (e) | pass | pass | pass | pass | pass | pass | `ready` | M6-C verified (rules, blast chains+powerups, 2–5p 4k sim, 21-vp E2E `phase-e-m6c.spec.ts`) |
 | 58 | `zombie-last-stand` | ★ Zombie Last Stand | 12 | `live` | 2–5 (co-op) | M6 (e) | Sec 22 | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 59 | `would-you-rather` | Would You Rather *(Question Cards)* | 12/21 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
 | 60 | `hot-seat` | Hot Seat *(Question Cards)* | 12 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
@@ -118,7 +118,7 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 77 | `atlas` | Atlas | 15 | `word` | 2–5 | M5 (d) | pass | pass | pass | n/a | pass | pass | `ready` | M5-B verified (rules, 250+ A–Z places, 2–5p 4k sim, view, 21-vp E2E `phase-d-m5b.spec.ts`) |
 | 78 | `book-cricket` | Book Cricket | 15 | `turn` | 2–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4 Batch B unit+sim1000+E2E verified (`phase-c-m4b.spec.ts`) |
 | 79 | `air-hockey` | Air Hockey | 15 | `physics` | 2 (winner-stays 3–5) | M6 (e) | pass | pass | pass | pass | pass | pass | `ready` | M6-A verified (rules, physics rink, 1k sim, 21-vp E2E `phase-e-m6a.spec.ts`) |
-| 80 | `puzzle-bobble` | Puzzle Bobble | 15 | `physics` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
+| 80 | `puzzle-bobble` | Puzzle Bobble | 15 | `physics` | 2–5 | M6 (e) | pass | pass | pass | pass | pass | pass | `ready` | M6-C verified (rules, hex pop+floating drop, 2–5p 4k sim, 21-vp E2E `phase-e-m6c.spec.ts`) |
 | 81 | `backgammon` | Backgammon | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-C verified (rules, 1k sim, view, 21-vp E2E `phase-c-m4c.spec.ts`) |
 | 82 | `mancala` | Mancala | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-C verified (rules, 1k sim, view, 21-vp E2E `phase-c-m4c.spec.ts`) |
 | 83 | `go` | Go (9×9, 13×13, 19×19) | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-C verified (rules, 1k sim, view, 21-vp E2E `phase-c-m4c.spec.ts`) |
@@ -140,7 +140,7 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 99 | `wordle` | Wordle | 18 | `word` | 2–5 | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-D verified (rules, official 5-letter eval, 2–5p 4k sim, target leak, 21-vp E2E & reconnect `phase-d-m5d.spec.ts`) |
 | 100 | `minesweeper-race` | Minesweeper Race *(invented variant)* | 18 | `turn` | 2–5 | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-D verified (rules, 9×9 minefield+flood+chord, 2–5p 4k sim, mine leak, 21-vp E2E `phase-d-m5d.spec.ts`) |
 | 101 | `sudoku-race` | Sudoku Race *(invented variant)* | 18 | `turn` | 2–5 | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-D verified (rules, 9×9 generator, 2–5p 4k sim, solution leak, SVG grid, 21-vp E2E `phase-d-m5d.spec.ts`) |
-| 102 | `tetris` | Tetris | 18 | `live` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
+| 102 | `tetris` | Tetris | 18 | `live` | 2–5 | M6 (e) | pass | pass | pass | pass | pass | pass | `ready` | M6-C verified (rules, 7-bag+wall-kicks+garbage, 2–5p 4k sim, 21-vp E2E `phase-e-m6c.spec.ts`) |
 | 103 | `agar-io` | Agar.io | 18 | `live` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 104 | `among-us` | Among Us | 18 | `live` | 4–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 105 | `yes-or-no` | Yes or No *(Question Cards)* | 21 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |

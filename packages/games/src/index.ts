@@ -121,6 +121,12 @@ import { carromGame } from './carrom/rules';
 import { eightBallPoolGame } from './8-ball-pool/rules';
 import { miniGolfGame } from './mini-golf/rules';
 import { jengaGame } from './jenga/rules';
+import { wormsGame } from './worms/rules';
+import { puzzleBobbleGame } from './puzzle-bobble/rules';
+import { tetrisGame } from './tetris/rules';
+import { chromeDinoGame } from './chrome-dino/rules';
+import { asteroidsGame } from './asteroids/rules';
+import { bombermanGame } from './bomberman/rules';
 
 export const DEFAULT_GAME_REGISTRY: GameRegistry = createGameRegistry();
 
@@ -229,6 +235,12 @@ registerGame(DEFAULT_GAME_REGISTRY, 'carrom', carromGame);
 registerGame(DEFAULT_GAME_REGISTRY, '8-ball-pool', eightBallPoolGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'mini-golf', miniGolfGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'jenga', jengaGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'worms', wormsGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'puzzle-bobble', puzzleBobbleGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'tetris', tetrisGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'chrome-dino', chromeDinoGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'asteroids', asteroidsGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'bomberman', bombermanGame);
 
 export {
   truthOrDareGame,
@@ -353,4 +365,10 @@ export {
   eightBallPoolGame,
   miniGolfGame,
   jengaGame,
+  wormsGame,
+  puzzleBobbleGame,
+  tetrisGame,
+  chromeDinoGame,
+  asteroidsGame,
+  bombermanGame,
 };

@@ -111,6 +111,12 @@ import { CarromView } from './carrom/view';
 import { EightBallPoolView } from './8-ball-pool/view';
 import { MiniGolfView } from './mini-golf/view';
 import { JengaView } from './jenga/view';
+import { WormsView } from './worms/view';
+import { PuzzleBobbleView } from './puzzle-bobble/view';
+import { TetrisView } from './tetris/view';
+import { ChromeDinoView } from './chrome-dino/view';
+import { AsteroidsView } from './asteroids/view';
+import { BombermanView } from './bomberman/view';
 
 export const GAME_VIEW_REGISTRY: Map<string, ComponentType<GameViewProps>> = new Map();
 
@@ -219,3 +225,9 @@ GAME_VIEW_REGISTRY.set('carrom', CarromView);
 GAME_VIEW_REGISTRY.set('8-ball-pool', EightBallPoolView);
 GAME_VIEW_REGISTRY.set('mini-golf', MiniGolfView);
 GAME_VIEW_REGISTRY.set('jenga', JengaView);
+GAME_VIEW_REGISTRY.set('worms', WormsView);
+GAME_VIEW_REGISTRY.set('puzzle-bobble', PuzzleBobbleView);
+GAME_VIEW_REGISTRY.set('tetris', TetrisView);
+GAME_VIEW_REGISTRY.set('chrome-dino', ChromeDinoView);
+GAME_VIEW_REGISTRY.set('asteroids', AsteroidsView);
+GAME_VIEW_REGISTRY.set('bomberman', BombermanView);

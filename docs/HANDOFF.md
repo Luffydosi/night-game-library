@@ -1,7 +1,7 @@
 # Night Game Library — Session Handoff
 
 **Last updated:** 2026-12-17
-**Progress:** **105 `ready`** / **0 `beta`** / **12 `todo`** (out of 117 playable slugs / 112 canonical bible entries)
+**Progress:** **111 `ready`** / **0 `beta`** / **6 `todo`** (out of 117 playable slugs / 112 canonical bible entries)
 
 ## Done
 - **M0 (`cd94590`)**: Monorepo scaffolding, D1 schema, `cards.json` 418-card import, `docs/status.md`.
@@ -10,16 +10,15 @@
 - **M4 / Phase (c) (`d345f27`)**: 35/35 slugs `ready`.
 - **M5 / Phase (d) (`daadf0b`)**: 24/24 slugs `ready`.
 - **M6 / Phase (e) Batch A (`66bd73a`, 5 slugs)**: `pong`, `three-sided-pong`, `air-hockey`, `darts`, `bowling`.
-- **M6 / Phase (e) Batch B (verified & ready, 5 slugs)**: `tank-trouble`, `carrom`, `8-ball-pool`, `mini-golf`, `jenga`. Passing `m6b.test.ts` (5/5, 1k sims), `m6b.leaks.test.ts`, and `phase-e-m6b.spec.ts` (3 sessions + 21-viewport matrix + reload/reconnect).
+- **M6 / Phase (e) Batch B (`7e2feca`, 5 slugs)**: `tank-trouble`, `carrom`, `8-ball-pool`, `mini-golf`, `jenga`.
+- **M6 / Phase (e) Batch C (verified & ready, 6 slugs)**: `worms`, `puzzle-bobble`, `tetris`, `chrome-dino`, `asteroids`, `bomberman`. Passing `m6c.test.ts` (6/6, 1k sims), `m6c.leaks.test.ts`, and `phase-e-m6c.spec.ts` (3 sessions + 21-viewport matrix + reload/reconnect).
 
 ## In Progress
-- Wiring & verifying **Batch M6-C (6 slugs)**: `worms`, `puzzle-bobble`, `tetris`, `chrome-dino`, `asteroids`, `bomberman` (implementations & rules docs written).
-- Writing tests for **Batch M6-D (6 slugs)**: `slither-io`, `agar-io`, `mario-kart`, `splatoon`, `zombie-last-stand` (`★`), `among-us` (implementations & rules docs written).
+- Wiring & verifying the final **Batch M6-D (6 slugs)**: `slither-io`, `agar-io`, `mario-kart`, `splatoon`, `zombie-last-stand` (`★`), `among-us` (implementations, rules docs, and test suites already written).
 
 ## Next Step
-1. Verify and commit **Batch M6-C** (`worms`, `puzzle-bobble`, `tetris`, `chrome-dino`, `asteroids`, `bomberman`).
-2. Verify and commit **Batch M6-D** (`slither-io`, `agar-io`, `mario-kart`, `splatoon`, `zombie-last-stand`, `among-us`) -> **117/117 `ready`**!
-3. Run final full-repo verification gate (`pnpm typecheck`, `pnpm test:cards`, `pnpm test:unit`, `pnpm test:leaks`, `pnpm test:sim`, `pnpm test:worker`, `pnpm build`, and full Playwright suite).
+1. Wire, verify, and commit **Batch M6-D** (`slither-io`, `agar-io`, `mario-kart`, `splatoon`, `zombie-last-stand`, `among-us`) -> **117/117 `ready`**!
+2. Run final full-repo verification gate (`pnpm typecheck`, `pnpm test:cards`, `pnpm test:unit`, `pnpm test:leaks`, `pnpm test:sim`, `pnpm test:worker`, `pnpm build`, and full Playwright suite).
 
 ## Commands to Run
 ```bash

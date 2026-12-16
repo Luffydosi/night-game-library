@@ -625,7 +625,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-C verified (rules, cacti/ptero physics, 2-5p 4k sim, 21-vp E2E `phase-e-m6c.spec.ts`)',
   },
   {
     slug: 'splatoon',
@@ -645,7 +646,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-C verified (rules, destructible terrain+wind, 2-5p 4k sim, 21-vp E2E & reconnect `phase-e-m6c.spec.ts`)',
   },
   {
     slug: 'asteroids',
@@ -655,7 +657,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-C verified (rules, toroidal rocks+splits, 2-5p 4k sim, 21-vp E2E `phase-e-m6c.spec.ts`)',
   },
   {
     slug: 'bomberman',
@@ -665,7 +668,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-C verified (rules, blast chains+powerups, 2-5p 4k sim, 21-vp E2E `phase-e-m6c.spec.ts`)',
   },
   {
     slug: 'zombie-last-stand',
@@ -916,7 +920,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-C verified (rules, hex pop+floating drop, 2-5p 4k sim, 21-vp E2E `phase-e-m6c.spec.ts`)',
   },
   {
     slug: 'backgammon',
@@ -1170,7 +1175,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-C verified (rules, 7-bag+wall-kicks+garbage, 2-5p 4k sim, 21-vp E2E `phase-e-m6c.spec.ts`)',
   },
   {
     slug: 'agar-io',
