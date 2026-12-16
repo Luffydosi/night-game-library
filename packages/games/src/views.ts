@@ -101,6 +101,11 @@ import { HangmanDuelView } from './hangman-duel/view';
 import { WordleView } from './wordle/view';
 import { MinesweeperRaceView } from './minesweeper-race/view';
 import { SudokuRaceView } from './sudoku-race/view';
+import { PongView } from './pong/view';
+import { ThreeSidedPongView } from './three-sided-pong/view';
+import { AirHockeyView } from './air-hockey/view';
+import { DartsView } from './darts/view';
+import { BowlingView } from './bowling/view';
 
 export const GAME_VIEW_REGISTRY: Map<string, ComponentType<GameViewProps>> = new Map();
 
@@ -199,3 +204,8 @@ GAME_VIEW_REGISTRY.set('hangman-duel', HangmanDuelView);
 GAME_VIEW_REGISTRY.set('wordle', WordleView);
 GAME_VIEW_REGISTRY.set('minesweeper-race', MinesweeperRaceView);
 GAME_VIEW_REGISTRY.set('sudoku-race', SudokuRaceView);
+GAME_VIEW_REGISTRY.set('pong', PongView);
+GAME_VIEW_REGISTRY.set('three-sided-pong', ThreeSidedPongView);
+GAME_VIEW_REGISTRY.set('air-hockey', AirHockeyView);
+GAME_VIEW_REGISTRY.set('darts', DartsView);
+GAME_VIEW_REGISTRY.set('bowling', BowlingView);

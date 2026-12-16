@@ -1,28 +1,22 @@
 # Night Game Library — Session Handoff
 
 **Last updated:** 2026-12-17
-**Progress:** **95 `ready`** / **0 `beta`** / **22 `todo`** (out of 117 playable slugs / 112 canonical bible entries)
+**Progress:** **100 `ready`** / **0 `beta`** / **17 `todo`** (out of 117 playable slugs / 112 canonical bible entries)
 
 ## Done
 - **M0 (`cd94590`)**: Monorepo scaffolding (`apps/web`, `apps/worker`, `packages/{content,engines,games}`, `migrations/`), D1 schema (`0001_init.sql`), `cards.json` 418-card import & seed (`0002_seed_cards.sql`), `docs/status.md`.
 - **M1 & M2 / Phase (a) (`1f5786f`)**: 8 shared engines (`turn`, `cards`, `prompts`, `secret`, `draw`, `word`, `physics`, `live`), Cloudflare Worker passphrase auth, `RoomDO` SQLite + WebSocket Hibernation, responsive PWA shell, Lobby, Chat, Card Editor, Custom Games, Physical Score Pad, Time Capsules, Report a Problem, and 21-viewport `phase-a.spec.ts`.
-- **M3 / Phase (b) (`b26b82b`..`be3a5bf`) — 36/36 slugs `ready`**:
-  - Expanded 17 question-card banks to 11,900 cards (`0003_sync_cards.sql`).
-  - All 36 card, prompt, and secret-choice games implemented, leak-checked, 1,000-match simulated, and Playwright 21-viewport + reconnect verified.
-- **M4 / Phase (c) (`d345f27`) COMPLETE — 35/35 slugs `ready`**
-- **M5 / Phase (d) COMPLETE — 24/24 slugs `ready`**:
-  - Batch M5-A (`218b21c`, 6): `pictionary`, `skribbl`, `gartic-phone`, `fake-artist`, `blind-architect` (`★`), `alibi` (`★`).
-  - Batch M5-B (`ba88b14`, 8): `name-place-animal-thing`, `word-chain`, `antakshari`, `emoji-riddle`, `mind-meld`, `dumb-charades`, `20-questions`, `atlas`.
-  - Batch M5-C (`9548f27`, 5): `ktane`, `codenames` (Classic + Duet), `wavelength`, `scrabble`, `taboo`.
-  - Batch M5-D (verified & ready, 5): `hangman`, `hangman-duel`, `wordle`, `minesweeper-race`, `sudoku-race`. Passing `m5d.test.ts` (5/5, 1k sims at 2–5p), `m5d.leaks.test.ts` (4/4), and `phase-d-m5d.spec.ts` (3 sessions + 21-viewport matrix + reload/reconnect).
+- **M3 / Phase (b) (`b26b82b`..`be3a5bf`) — 36/36 slugs `ready`**
+- **M4 / Phase (c) (`d345f27`) — 35/35 slugs `ready`**
+- **M5 / Phase (d) (`daadf0b`) — 24/24 slugs `ready`**
+- **M6 / Phase (e) Batch A (verified & ready, 5 slugs)**: `pong`, `three-sided-pong`, `air-hockey`, `darts`, `bowling`. Passing `m6a.test.ts` (5/5, 1k sims), `m6a.leaks.test.ts`, `test:worker`, and `phase-e-m6a.spec.ts` (3 sessions + 21-viewport matrix + reload/reconnect).
 
 ## In Progress
-- Starting **Milestone M6 / Phase (e)** (22 physics & live real-time slugs) with **Batch M6-A (5 slugs)**:
-  - `pong`, `three-sided-pong`, `air-hockey`, `darts`, `bowling`.
+- Building **Batch M6-B (5 slugs)**: `tank-trouble`, `carrom`, `8-ball-pool`, `mini-golf`, `jenga` (rules docs + `tank-trouble` & `jenga` written; writing `carrom`, `8-ball-pool`, `mini-golf` next).
 
 ## Next Step
-1. Build, verify, and commit **Batch M6-A** (`pong`, `three-sided-pong`, `air-hockey`, `darts`, `bowling`).
-2. Build, verify, and commit **Batches M6-B..D** (17 remaining physics & live slugs).
+1. Complete, verify, and commit **Batch M6-B** (`tank-trouble`, `carrom`, `8-ball-pool`, `mini-golf`, `jenga`).
+2. Build, verify, and commit **Batches M6-C & M6-D** (12 remaining slugs).
 3. Final full-repo verification gate (`pnpm typecheck`, `pnpm test:cards`, `pnpm test:unit`, `pnpm test:leaks`, `pnpm test:sim`, `pnpm test:worker`, `pnpm build`, and `node scripts/run-e2e.mjs`).
 
 ## Commands to Run

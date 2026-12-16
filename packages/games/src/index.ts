@@ -111,6 +111,11 @@ import { hangmanDuelGame } from './hangman-duel/rules';
 import { wordleGame } from './wordle/rules';
 import { minesweeperRaceGame } from './minesweeper-race/rules';
 import { sudokuRaceGame } from './sudoku-race/rules';
+import { pongGame } from './pong/rules';
+import { threeSidedPongGame } from './three-sided-pong/rules';
+import { airHockeyGame } from './air-hockey/rules';
+import { dartsGame } from './darts/rules';
+import { bowlingGame } from './bowling/rules';
 
 export const DEFAULT_GAME_REGISTRY: GameRegistry = createGameRegistry();
 
@@ -209,6 +214,11 @@ registerGame(DEFAULT_GAME_REGISTRY, 'hangman-duel', hangmanDuelGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'wordle', wordleGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'minesweeper-race', minesweeperRaceGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'sudoku-race', sudokuRaceGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'pong', pongGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'three-sided-pong', threeSidedPongGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'air-hockey', airHockeyGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'darts', dartsGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'bowling', bowlingGame);
 
 export {
   truthOrDareGame,
@@ -323,4 +333,9 @@ export {
   wordleGame,
   minesweeperRaceGame,
   sudokuRaceGame,
+  pongGame,
+  threeSidedPongGame,
+  airHockeyGame,
+  dartsGame,
+  bowlingGame,
 };

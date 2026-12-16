@@ -387,7 +387,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 2,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 2,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-A verified (rules, 20 Hz live tick, 1k sim, 21-vp E2E & reconnect `phase-e-m6a.spec.ts`)',
   },
   {
     slug: 'three-sided-pong',
@@ -399,7 +400,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     adaptationMode: 'winner-stays',
     winnerStaysCap: 3,
     isInventedVariant: true,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-A verified (rules, 3p triangle arena, 1k sim, 21-vp E2E `phase-e-m6a.spec.ts`)',
   },
   {
     slug: 'tank-trouble',
@@ -900,7 +902,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 2,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 2,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-A verified (rules, Matter/rigid physics rink, 1k sim, 21-vp E2E `phase-e-m6a.spec.ts`)',
   },
   {
     slug: 'puzzle-bobble',
@@ -1105,7 +1108,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-A verified (rules, 501 Double-Out+scatter, 2-5p 4k sim, SVG board, 21-vp E2E `phase-e-m6a.spec.ts`)',
   },
   {
     slug: 'bowling',
@@ -1115,7 +1119,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-A verified (rules, 10-pin physics + 10-frame scoring, 2-5p 4k sim, 21-vp E2E `phase-e-m6a.spec.ts`)',
   },
   {
     slug: 'wordle',

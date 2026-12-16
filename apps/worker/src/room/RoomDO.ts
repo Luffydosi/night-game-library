@@ -1151,6 +1151,10 @@ export class RoomDO extends DurableObject<Env> {
     this.ctx.acceptWebSocket(server, [userId]);
     server.serializeAttachment(attachment);
 
+    if (this.liveMatchId && this.liveGameImpl && this.liveState && !this.liveTimer) {
+      this.startLiveLoop();
+    }
+
     await this.scheduleNextAlarm();
     this.broadcastLobbyUpdate();
 
@@ -1617,6 +1621,64 @@ export class RoomDO extends DurableObject<Env> {
 
       case 'move': {
         const activeMatch = this.getActiveMatchRow();
+        if (
+          activeMatch &&
+          activeMatch.status === 'live_active' &&
+          this.liveGameImpl &&
+          this.liveState &&
+          typeof msg.move === 'object' &&
+          msg.move !== null &&
+          (msg.move as { type?: unknown }).type === 'forfeit'
+        ) {
+          const liveErr = this.liveGameImpl.validate(
+            this.liveState,
+            userId,
+            msg.move
+          );
+          if (liveErr !== null) {
+            this.sendWs(ws, {
+              type: 'move_rejected',
+              moveId: msg.moveId,
+              reason: liveErr,
+              seq: this.liveSeq,
+            });
+            return;
+          }
+          const now = Date.now();
+          this.liveState = this.liveGameImpl.apply(
+            this.liveState,
+            userId,
+            msg.move,
+            createCryptoRng()
+          );
+          this.liveSeq += 1;
+          this.ctx.storage.sql.exec(
+            'UPDATE match_state SET state_json = ?, seq = ?, updated_at = ? WHERE match_id = ?',
+            JSON.stringify(this.liveState),
+            this.liveSeq,
+            now,
+            activeMatch.match_id
+          );
+          await this.broadcastMatchState(
+            activeMatch.match_id,
+            activeMatch.game,
+            this.liveGameImpl,
+            this.liveState,
+            this.liveSeq,
+            null
+          );
+          const liveRes = this.liveGameImpl.result(this.liveState);
+          if (liveRes !== null) {
+            await this.finalizeMatch(
+              activeMatch.match_id,
+              activeMatch.game,
+              this.liveSettings,
+              this.livePlayers,
+              liveRes
+            );
+          }
+          return;
+        }
         if (!activeMatch || activeMatch.status !== 'active') {
           this.sendWs(ws, {
             type: 'move_rejected',
