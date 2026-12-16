@@ -411,7 +411,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-B verified (rules, maze ricochet, 2-5p 4k sim, 21-vp E2E & reconnect `phase-e-m6b.spec.ts`)',
   },
   {
     slug: 'slither-io',
@@ -547,7 +548,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 4,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 4,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-B verified (rules, 19-coin+Queen physics, 2-4p 3k sim, 21-vp E2E `phase-e-m6b.spec.ts`)',
   },
   {
     slug: 'battleship',
@@ -786,7 +788,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-B verified (rules, 18-layer CoM stability, 2-5p 4k sim, SVG tower, 21-vp E2E `phase-e-m6b.spec.ts`)',
   },
   {
     slug: 'exploding-kittens',
@@ -1088,7 +1091,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 2,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 2,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-B verified (rules, 16-ball rack+fouls physics, 1k sim, 21-vp E2E `phase-e-m6b.spec.ts`)',
   },
   {
     slug: 'mini-golf',
@@ -1098,7 +1102,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-B verified (rules, 6 holes+hazards physics, 2-5p 4k sim, 21-vp E2E `phase-e-m6b.spec.ts`)',
   },
   {
     slug: 'darts',

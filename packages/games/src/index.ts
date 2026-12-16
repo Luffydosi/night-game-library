@@ -116,6 +116,11 @@ import { threeSidedPongGame } from './three-sided-pong/rules';
 import { airHockeyGame } from './air-hockey/rules';
 import { dartsGame } from './darts/rules';
 import { bowlingGame } from './bowling/rules';
+import { tankTroubleGame } from './tank-trouble/rules';
+import { carromGame } from './carrom/rules';
+import { eightBallPoolGame } from './8-ball-pool/rules';
+import { miniGolfGame } from './mini-golf/rules';
+import { jengaGame } from './jenga/rules';
 
 export const DEFAULT_GAME_REGISTRY: GameRegistry = createGameRegistry();
 
@@ -219,6 +224,11 @@ registerGame(DEFAULT_GAME_REGISTRY, 'three-sided-pong', threeSidedPongGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'air-hockey', airHockeyGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'darts', dartsGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'bowling', bowlingGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'tank-trouble', tankTroubleGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'carrom', carromGame);
+registerGame(DEFAULT_GAME_REGISTRY, '8-ball-pool', eightBallPoolGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'mini-golf', miniGolfGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'jenga', jengaGame);
 
 export {
   truthOrDareGame,
@@ -338,4 +348,9 @@ export {
   airHockeyGame,
   dartsGame,
   bowlingGame,
+  tankTroubleGame,
+  carromGame,
+  eightBallPoolGame,
+  miniGolfGame,
+  jengaGame,
 };

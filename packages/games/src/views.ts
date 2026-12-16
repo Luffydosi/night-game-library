@@ -106,6 +106,11 @@ import { ThreeSidedPongView } from './three-sided-pong/view';
 import { AirHockeyView } from './air-hockey/view';
 import { DartsView } from './darts/view';
 import { BowlingView } from './bowling/view';
+import { TankTroubleView } from './tank-trouble/view';
+import { CarromView } from './carrom/view';
+import { EightBallPoolView } from './8-ball-pool/view';
+import { MiniGolfView } from './mini-golf/view';
+import { JengaView } from './jenga/view';
 
 export const GAME_VIEW_REGISTRY: Map<string, ComponentType<GameViewProps>> = new Map();
 
@@ -209,3 +214,8 @@ GAME_VIEW_REGISTRY.set('three-sided-pong', ThreeSidedPongView);
 GAME_VIEW_REGISTRY.set('air-hockey', AirHockeyView);
 GAME_VIEW_REGISTRY.set('darts', DartsView);
 GAME_VIEW_REGISTRY.set('bowling', BowlingView);
+GAME_VIEW_REGISTRY.set('tank-trouble', TankTroubleView);
+GAME_VIEW_REGISTRY.set('carrom', CarromView);
+GAME_VIEW_REGISTRY.set('8-ball-pool', EightBallPoolView);
+GAME_VIEW_REGISTRY.set('mini-golf', MiniGolfView);
+GAME_VIEW_REGISTRY.set('jenga', JengaView);

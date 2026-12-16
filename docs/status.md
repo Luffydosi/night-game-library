@@ -21,9 +21,9 @@ Precedence order: **`AGENTS.md` > later `docs/game-bible.md` > earlier `docs/gam
 
 - **Total bible entries:** 112
 - **Total playable slugs:** 117
-- **ready:** 100
+- **ready:** 105
 - **beta:** 0
-- **todo:** 17
+- **todo:** 12
 - **Last updated:** 2026-12-17
 
 ---
@@ -71,7 +71,7 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 32 | `lifeboat-story` | ★ Lifeboat Story | 8 | `prompts` | 2–5 | M3 (b) | Sec 22 | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
 | 33 | `pong` | Pong | 8 | `live` | 2 (winner-stays 3–5) | M6 (e) | pass | pass | pass | pass | pass | pass | `ready` | M6-A verified (rules, 20 Hz live tick, 1k sim, 21-vp E2E & reconnect `phase-e-m6a.spec.ts`) |
 | 33a | `three-sided-pong` | Three-sided Pong *(invented variant)* | 8 | `live` | 3 (winner-stays 4–5) | M6 (e) | pass | pass | pass | pass | pass | pass | `ready` | M6-A verified (rules, 3p triangle arena, 1k sim, 21-vp E2E `phase-e-m6a.spec.ts`) |
-| 34 | `tank-trouble` | Tank Trouble | 8 | `physics` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
+| 34 | `tank-trouble` | Tank Trouble | 8 | `physics` | 2–5 | M6 (e) | pass | pass | pass | pass | pass | pass | `ready` | M6-B verified (rules, maze ricochet, 2–5p 4k sim, 21-vp E2E & reconnect `phase-e-m6b.spec.ts`) |
 | 35 | `slither-io` | Slither.io | 8 | `live` | 2–5 (+ arena AI snakes) | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 36 | `truth-or-dare` | Truth or Dare *(Question Cards)* | 9 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
 | 37 | `never-have-i-ever` | Never Have I Ever *(Question Cards)* | 9 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
@@ -84,7 +84,7 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 44 | `catan` | Catan | 12 | `turn` | 2–5 (2p Catan for Two; 3–4 base; 5p 5–6 Ext) | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-E2 verified (unit, 2–5p 4k sim, deck/hand leak, SVG hex, 21-vp E2E & reconnect `phase-c-m4e2.spec.ts`) |
 | 45 | `uno` | Uno | 12 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D3 complete (unit, 1k sim 2–5p, leak, UI) |
 | 46 | `monopoly` | Monopoly | 12 | `turn` | 2–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-E2 verified (unit, 2–5p 4k sim, Chance/Chest leak, SVG board, 21-vp E2E `phase-c-m4e2.spec.ts`) |
-| 47 | `carrom` | Carrom | 12 | `physics` | 2 or 4 (winner-stays 3/5) | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
+| 47 | `carrom` | Carrom | 12 | `physics` | 2 or 4 (winner-stays 3/5) | M6 (e) | pass | pass | pass | pass | pass | pass | `ready` | M6-B verified (rules, 19-coin+Queen physics, 2–4p 3k sim, 21-vp E2E `phase-e-m6b.spec.ts`) |
 | 48 | `battleship` | Battleship | 12 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-C verified (rules, 1k sim, ship leak check, view, 21-vp E2E `phase-c-m4c.spec.ts`) |
 | 49 | `hand-cricket` | Hand Cricket | 12 | `secret` | 2 active (innings rotation 3–5) | M3 (b) | pass | pass | pass | pass (2p) | pass | pass | `ready` | Toss + 1–6 fingers + chase + RoomDO winner-stays across 5p |
 | 50 | `tambola` | Tambola | 12 | `turn` | 2–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4 Batch B unit+sim1000+E2E verified (`phase-c-m4b.spec.ts`) |
@@ -106,7 +106,7 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 65 | `sequence` | Sequence | 15 | `cards` | 2–4 (winner-stays 5) | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-D verified (unit, 1k sim 2–4p, hand leak check, SVG view, 21-vp E2E `phase-c-m4d.spec.ts`) |
 | 66 | `scrabble` | Scrabble | 15 | `word` | 2–4 (winner-stays 5) | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-C verified (rules, 15×15 bonus grid, 2–4p 3k sim, rack/bag leak, 21-vp E2E `phase-d-m5c.spec.ts`) |
 | 67 | `dominoes` | Dominoes | 15 | `turn` | 2–4 (winner-stays 5) | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-D verified (unit, 1k sim 2–4p, hand leak check, view, 21-vp E2E `phase-c-m4d.spec.ts`) |
-| 68 | `jenga` | Jenga | 15 | `physics` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
+| 68 | `jenga` | Jenga | 15 | `physics` | 2–5 | M6 (e) | pass | pass | pass | pass | pass | pass | `ready` | M6-B verified (rules, 18-layer CoM stability, 2–5p 4k sim, 21-vp E2E `phase-e-m6b.spec.ts`) |
 | 69 | `exploding-kittens` | Exploding Kittens | 15 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D3 complete (unit, 1k sim 2–5p, leak, UI) |
 | 70 | `teen-patti` | Teen Patti | 15 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D2 complete (unit, 1k sim 2–5p, leak, UI) |
 | 71 | `satte-pe-satta` | Satte pe Satta | 15 | `cards` | 3–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D2 complete (unit, 1k sim 3–5p, leak, UI) |
@@ -133,8 +133,8 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 92 | `azul` | Azul | 18 | `turn` | 2–4 (winner-stays 5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-E1 verified (unit, 3k sim 2–4p, SVG wall/boards, 21-vp E2E `phase-c-m4e1.spec.ts`) |
 | 93 | `cluedo` | Cluedo | 18 | `secret` | 3–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-E1 verified (unit, 3k sim 3–5p, CaseFile/hand leak, SVG mansion, 21-vp E2E `phase-c-m4e1.spec.ts`) |
 | 94 | `risk` | Risk | 18 | `turn` | 2–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-E2 verified (unit, 42-territory 2–5p 4k sim, card leak, SVG map, 21-vp E2E `phase-c-m4e2.spec.ts`) |
-| 95 | `8-ball-pool` | 8-Ball Pool | 18 | `physics` | 2 (winner-stays 3–5) | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
-| 96 | `mini-golf` | Mini Golf | 18 | `physics` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
+| 95 | `8-ball-pool` | 8-Ball Pool | 18 | `physics` | 2 (winner-stays 3–5) | M6 (e) | pass | pass | pass | pass | pass | pass | `ready` | M6-B verified (rules, 16-ball rack+fouls physics, 1k sim, 21-vp E2E `phase-e-m6b.spec.ts`) |
+| 96 | `mini-golf` | Mini Golf | 18 | `physics` | 2–5 | M6 (e) | pass | pass | pass | pass | pass | pass | `ready` | M6-B verified (rules, 6 holes+hazards physics, 2–5p 4k sim, 21-vp E2E `phase-e-m6b.spec.ts`) |
 | 97 | `darts` | Darts | 18 | `physics` | 2–5 | M6 (e) | pass | pass | pass | pass | pass | pass | `ready` | M6-A verified (rules, 501 Double-Out, 2–5p 4k sim, SVG board, 21-vp E2E `phase-e-m6a.spec.ts`) |
 | 98 | `bowling` | Bowling | 18 | `physics` | 2–5 | M6 (e) | pass | pass | pass | pass | pass | pass | `ready` | M6-A verified (rules, 10-pin physics + 10-frame scoring, 2–5p 4k sim, 21-vp E2E `phase-e-m6a.spec.ts`) |
 | 99 | `wordle` | Wordle | 18 | `word` | 2–5 | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-D verified (rules, official 5-letter eval, 2–5p 4k sim, target leak, 21-vp E2E & reconnect `phase-d-m5d.spec.ts`) |
