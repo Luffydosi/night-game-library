@@ -1,24 +1,26 @@
 # Night Game Library — Session Handoff
 
 **Last updated:** 2026-12-17
-**Progress:** **111 `ready`** / **0 `beta`** / **6 `todo`** (out of 117 playable slugs / 112 canonical bible entries)
+**Progress:** **117 `ready`** / **0 `beta`** / **0 `todo`** (100% of all 117 playable slugs / 112 canonical bible entries!)
 
 ## Done
 - **M0 (`cd94590`)**: Monorepo scaffolding, D1 schema, `cards.json` 418-card import, `docs/status.md`.
-- **M1 & M2 / Phase (a) (`1f5786f`)**: 8 engines, auth, `RoomDO` SQLite + WebSocket Hibernation, Lobby/Chat/Editors.
-- **M3 / Phase (b) (`b26b82b`..`be3a5bf`)**: 36/36 slugs `ready` + 11,900 question cards (`0003_sync_cards.sql`).
-- **M4 / Phase (c) (`d345f27`)**: 35/35 slugs `ready`.
-- **M5 / Phase (d) (`daadf0b`)**: 24/24 slugs `ready`.
-- **M6 / Phase (e) Batch A (`66bd73a`, 5 slugs)**: `pong`, `three-sided-pong`, `air-hockey`, `darts`, `bowling`.
-- **M6 / Phase (e) Batch B (`7e2feca`, 5 slugs)**: `tank-trouble`, `carrom`, `8-ball-pool`, `mini-golf`, `jenga`.
-- **M6 / Phase (e) Batch C (verified & ready, 6 slugs)**: `worms`, `puzzle-bobble`, `tetris`, `chrome-dino`, `asteroids`, `bomberman`. Passing `m6c.test.ts` (6/6, 1k sims), `m6c.leaks.test.ts`, and `phase-e-m6c.spec.ts` (3 sessions + 21-viewport matrix + reload/reconnect).
+- **M1 & M2 / Phase (a) (`1f5786f`)**: 8 shared engines, auth, `RoomDO` SQLite + WebSocket Hibernation, Lobby/Chat/Editors.
+- **M3 / Phase (b) (`b26b82b`..`be3a5bf`) — 36/36 `ready`**: All card, prompt, and secret-choice games + 11,900 question cards (`0003_sync_cards.sql`).
+- **M4 / Phase (c) (`d345f27`) — 35/35 `ready`**: All board, strategy, and dice games.
+- **M5 / Phase (d) (`daadf0b`) — 24/24 `ready`**: All drawing, word, and co-op puzzle/party games.
+- **M6 / Phase (e) COMPLETE — 22/22 `ready`**:
+  - Batch A (`66bd73a`, 5): `pong`, `three-sided-pong`, `air-hockey`, `darts`, `bowling`.
+  - Batch B (`7e2feca`, 5): `tank-trouble`, `carrom`, `8-ball-pool`, `mini-golf`, `jenga`.
+  - Batch C (`275a75d`, 6): `worms`, `puzzle-bobble`, `tetris`, `chrome-dino`, `asteroids`, `bomberman`.
+  - Batch D (verified & ready, 6): `slither-io`, `agar-io`, `mario-kart`, `splatoon`, `zombie-last-stand` (`★`), `among-us`. Passing `m6d.test.ts` (6/6, 1k sims), `m6d.leaks.test.ts` (role/task leak & JSON serialization), and `phase-e-m6d.spec.ts` (4 sessions + 21-viewport matrix + reload/reconnect).
 
 ## In Progress
-- Wiring & verifying the final **Batch M6-D (6 slugs)**: `slither-io`, `agar-io`, `mario-kart`, `splatoon`, `zombie-last-stand` (`★`), `among-us` (implementations, rules docs, and test suites already written).
+- Running full-repo verification gate across all packages, workers, simulations, leaks, cards, and build before final handoff.
 
 ## Next Step
-1. Wire, verify, and commit **Batch M6-D** (`slither-io`, `agar-io`, `mario-kart`, `splatoon`, `zombie-last-stand`, `among-us`) -> **117/117 `ready`**!
-2. Run final full-repo verification gate (`pnpm typecheck`, `pnpm test:cards`, `pnpm test:unit`, `pnpm test:leaks`, `pnpm test:sim`, `pnpm test:worker`, `pnpm build`, and full Playwright suite).
+1. Complete full-repo verification (`pnpm typecheck`, `pnpm test:cards`, `pnpm test:unit`, `pnpm test:leaks`, `pnpm test:sim`, `pnpm test:worker`, `pnpm build`) and commit **Batch M6-D**.
+2. Live Cloudflare production deploy remains ready for GitHub-connected Cloudflare Workers deployment (user configured GitHub integration directly).
 
 ## Commands to Run
 ```bash

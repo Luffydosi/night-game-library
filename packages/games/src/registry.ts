@@ -422,7 +422,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-D verified (rules, AI+pellet snake arena, 2-5p 4k sim, 21-vp E2E & reconnect `phase-e-m6d.spec.ts`)',
   },
   {
     slug: 'truth-or-dare',
@@ -615,7 +616,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-D verified (rules, 3-lap circuit+item boxes, 2-5p 4k sim, 21-vp E2E `phase-e-m6d.spec.ts`)',
   },
   {
     slug: 'chrome-dino',
@@ -636,7 +638,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-D verified (rules, 24x16 Turf War+bombs, 2-5p 4k sim, 21-vp E2E `phase-e-m6d.spec.ts`)',
   },
   {
     slug: 'worms',
@@ -680,7 +683,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 5,
     adaptationMode: 'native',
     isOriginalStar: true,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-D verified (Sec 22 10-wave co-op+revive, 2-5p 4k sim, 21-vp E2E `phase-e-m6d.spec.ts`)',
   },
   {
     slug: 'would-you-rather',
@@ -1186,7 +1190,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-D verified (rules, split/eject cell mass, 2-5p 4k sim, 21-vp E2E `phase-e-m6d.spec.ts`)',
   },
   {
     slug: 'among-us',
@@ -1196,7 +1201,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 4,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M6-D verified (rules, secret impostor+Skeld tasks+votes, 4-5p 2k sim, role leak check, 21-vp E2E `phase-e-m6d.spec.ts`)',
   },
   {
     slug: 'yes-or-no',

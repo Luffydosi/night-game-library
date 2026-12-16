@@ -117,6 +117,12 @@ import { TetrisView } from './tetris/view';
 import { ChromeDinoView } from './chrome-dino/view';
 import { AsteroidsView } from './asteroids/view';
 import { BombermanView } from './bomberman/view';
+import { SlitherIoView } from './slither-io/view';
+import { AgarIoView } from './agar-io/view';
+import { MarioKartView } from './mario-kart/view';
+import { SplatoonView } from './splatoon/view';
+import { ZombieLastStandView } from './zombie-last-stand/view';
+import { AmongUsView } from './among-us/view';
 
 export const GAME_VIEW_REGISTRY: Map<string, ComponentType<GameViewProps>> = new Map();
 
@@ -231,3 +237,9 @@ GAME_VIEW_REGISTRY.set('tetris', TetrisView);
 GAME_VIEW_REGISTRY.set('chrome-dino', ChromeDinoView);
 GAME_VIEW_REGISTRY.set('asteroids', AsteroidsView);
 GAME_VIEW_REGISTRY.set('bomberman', BombermanView);
+GAME_VIEW_REGISTRY.set('slither-io', SlitherIoView);
+GAME_VIEW_REGISTRY.set('agar-io', AgarIoView);
+GAME_VIEW_REGISTRY.set('mario-kart', MarioKartView);
+GAME_VIEW_REGISTRY.set('splatoon', SplatoonView);
+GAME_VIEW_REGISTRY.set('zombie-last-stand', ZombieLastStandView);
+GAME_VIEW_REGISTRY.set('among-us', AmongUsView);

@@ -127,6 +127,12 @@ import { tetrisGame } from './tetris/rules';
 import { chromeDinoGame } from './chrome-dino/rules';
 import { asteroidsGame } from './asteroids/rules';
 import { bombermanGame } from './bomberman/rules';
+import { slitherIoGame } from './slither-io/rules';
+import { agarIoGame } from './agar-io/rules';
+import { marioKartGame } from './mario-kart/rules';
+import { splatoonGame } from './splatoon/rules';
+import { zombieLastStandGame } from './zombie-last-stand/rules';
+import { amongUsGame } from './among-us/rules';
 
 export const DEFAULT_GAME_REGISTRY: GameRegistry = createGameRegistry();
 
@@ -241,6 +247,12 @@ registerGame(DEFAULT_GAME_REGISTRY, 'tetris', tetrisGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'chrome-dino', chromeDinoGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'asteroids', asteroidsGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'bomberman', bombermanGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'slither-io', slitherIoGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'agar-io', agarIoGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'mario-kart', marioKartGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'splatoon', splatoonGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'zombie-last-stand', zombieLastStandGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'among-us', amongUsGame);
 
 export {
   truthOrDareGame,
@@ -371,4 +383,10 @@ export {
   chromeDinoGame,
   asteroidsGame,
   bombermanGame,
+  slitherIoGame,
+  agarIoGame,
+  marioKartGame,
+  splatoonGame,
+  zombieLastStandGame,
+  amongUsGame,
 };
