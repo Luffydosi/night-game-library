@@ -26,6 +26,10 @@ import { LifeboatStoryView } from './lifeboat-story/view';
 import { ComplimentRouletteView } from './compliment-roulette/view';
 import { MemoryLaneView } from './memory-lane/view';
 import { TimeCapsuleView } from './time-capsule/view';
+import { RajaChorSipahiView } from './raja-chor-sipahi/view';
+import { SplitOrStealView } from './split-or-steal/view';
+import { HandCricketView } from './hand-cricket/view';
+import { MafiaView } from './mafia/view';
 
 export const GAME_VIEW_REGISTRY: Map<string, ComponentType<GameViewProps>> = new Map();
 
@@ -47,3 +51,7 @@ GAME_VIEW_REGISTRY.set('lifeboat-story', LifeboatStoryView);
 GAME_VIEW_REGISTRY.set('compliment-roulette', ComplimentRouletteView);
 GAME_VIEW_REGISTRY.set('memory-lane', MemoryLaneView);
 GAME_VIEW_REGISTRY.set('time-capsule', TimeCapsuleView);
+GAME_VIEW_REGISTRY.set('raja-chor-sipahi', RajaChorSipahiView);
+GAME_VIEW_REGISTRY.set('split-or-steal', SplitOrStealView);
+GAME_VIEW_REGISTRY.set('hand-cricket', HandCricketView);
+GAME_VIEW_REGISTRY.set('mafia', MafiaView);

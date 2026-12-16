@@ -25,6 +25,10 @@ import { lifeboatStoryGame } from './lifeboat-story/rules';
 import { complimentRouletteGame } from './compliment-roulette/rules';
 import { memoryLaneGame } from './memory-lane/rules';
 import { timeCapsuleGame } from './time-capsule/rules';
+import { rajaChorSipahiGame } from './raja-chor-sipahi/rules';
+import { splitOrStealGame } from './split-or-steal/rules';
+import { handCricketGame } from './hand-cricket/rules';
+import { mafiaGame } from './mafia/rules';
 
 export const DEFAULT_GAME_REGISTRY: GameRegistry = createGameRegistry();
 
@@ -46,6 +50,10 @@ registerGame(DEFAULT_GAME_REGISTRY, 'lifeboat-story', lifeboatStoryGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'compliment-roulette', complimentRouletteGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'memory-lane', memoryLaneGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'time-capsule', timeCapsuleGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'raja-chor-sipahi', rajaChorSipahiGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'split-or-steal', splitOrStealGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'hand-cricket', handCricketGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'mafia', mafiaGame);
 
 export {
   truthOrDareGame,
@@ -66,4 +74,8 @@ export {
   complimentRouletteGame,
   memoryLaneGame,
   timeCapsuleGame,
+  rajaChorSipahiGame,
+  splitOrStealGame,
+  handCricketGame,
+  mafiaGame,
 };
