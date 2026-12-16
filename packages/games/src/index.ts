@@ -79,6 +79,10 @@ import { quoridorGame } from './quoridor/rules';
 import { blokusGame } from './blokus/rules';
 import { dominoesGame } from './dominoes/rules';
 import { sequenceGame } from './sequence/rules';
+import { splendorGame } from './splendor/rules';
+import { azulGame } from './azul/rules';
+import { cluedoGame } from './cluedo/rules';
+import { ticketToRideGame } from './ticket-to-ride/rules';
 
 export const DEFAULT_GAME_REGISTRY: GameRegistry = createGameRegistry();
 
@@ -145,6 +149,10 @@ registerGame(DEFAULT_GAME_REGISTRY, 'quoridor', quoridorGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'blokus', blokusGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'dominoes', dominoesGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'sequence', sequenceGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'splendor', splendorGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'azul', azulGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'cluedo', cluedoGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'ticket-to-ride', ticketToRideGame);
 
 export {
   truthOrDareGame,
@@ -227,4 +235,8 @@ export {
   blokusGame,
   dominoesGame,
   sequenceGame,
+  splendorGame,
+  azulGame,
+  cluedoGame,
+  ticketToRideGame,
 };

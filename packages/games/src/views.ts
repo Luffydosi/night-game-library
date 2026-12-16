@@ -69,6 +69,10 @@ import { QuoridorView } from './quoridor/View';
 import { BlokusView } from './blokus/View';
 import { DominoesView } from './dominoes/View';
 import { SequenceView } from './sequence/View';
+import { SplendorView } from './splendor/view';
+import { AzulView } from './azul/view';
+import { CluedoView } from './cluedo/view';
+import { TicketToRideView } from './ticket-to-ride/view';
 
 export const GAME_VIEW_REGISTRY: Map<string, ComponentType<GameViewProps>> = new Map();
 
@@ -135,3 +139,7 @@ GAME_VIEW_REGISTRY.set('quoridor', QuoridorView);
 GAME_VIEW_REGISTRY.set('blokus', BlokusView);
 GAME_VIEW_REGISTRY.set('dominoes', DominoesView);
 GAME_VIEW_REGISTRY.set('sequence', SequenceView);
+GAME_VIEW_REGISTRY.set('splendor', SplendorView);
+GAME_VIEW_REGISTRY.set('azul', AzulView);
+GAME_VIEW_REGISTRY.set('cluedo', CluedoView);
+GAME_VIEW_REGISTRY.set('ticket-to-ride', TicketToRideView);

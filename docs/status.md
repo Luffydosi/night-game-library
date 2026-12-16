@@ -21,9 +21,9 @@ Precedence order: **`AGENTS.md` > later `docs/game-bible.md` > earlier `docs/gam
 
 - **Total bible entries:** 112
 - **Total playable slugs:** 117
-- **ready:** 63
+- **ready:** 67
 - **beta:** 0
-- **todo:** 54
+- **todo:** 50
 - **Last updated:** 2026-12-16
 
 ---
@@ -127,11 +127,11 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 86 | `hex` | Hex | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-D verified (unit, 1k sim, SVG view, 21-vp E2E `phase-c-m4d.spec.ts`) |
 | 87 | `quoridor` | Quoridor | 18 | `turn` | 2 or 4 (winner-stays 3/5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-D verified (unit, 1k sim 2/4p, SVG view, 21-vp E2E `phase-c-m4d.spec.ts`) |
 | 88 | `blokus` | Blokus | 18 | `turn` | 2–4 (winner-stays 5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-D verified (unit, 1k sim 2–4p, SVG view, 21-vp E2E `phase-c-m4d.spec.ts`) |
-| 89 | `ticket-to-ride` | Ticket to Ride | 18 | `turn` | 2–5 | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
+| 89 | `ticket-to-ride` | Ticket to Ride | 18 | `turn` | 2–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-E1 verified (unit, 4k sim 2–5p, ticket leak, SVG map, 21-vp E2E `phase-c-m4e1.spec.ts`) |
 | 90 | `carcassonne` | Carcassonne | 18 | `turn` | 2–5 | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
-| 91 | `splendor` | Splendor | 18 | `turn` | 2–4 (winner-stays 5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
-| 92 | `azul` | Azul | 18 | `turn` | 2–4 (winner-stays 5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
-| 93 | `cluedo` | Cluedo | 18 | `secret` | 3–5 | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
+| 91 | `splendor` | Splendor | 18 | `turn` | 2–4 (winner-stays 5) | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-E1 verified (unit, 3k sim 2–4p, reserved leak, SVG, 21-vp E2E & reconnect `phase-c-m4e1.spec.ts`) |
+| 92 | `azul` | Azul | 18 | `turn` | 2–4 (winner-stays 5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-E1 verified (unit, 3k sim 2–4p, SVG wall/boards, 21-vp E2E `phase-c-m4e1.spec.ts`) |
+| 93 | `cluedo` | Cluedo | 18 | `secret` | 3–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-E1 verified (unit, 3k sim 3–5p, CaseFile/hand leak, SVG mansion, 21-vp E2E `phase-c-m4e1.spec.ts`) |
 | 94 | `risk` | Risk | 18 | `turn` | 2–5 | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
 | 95 | `8-ball-pool` | 8-Ball Pool | 18 | `physics` | 2 (winner-stays 3–5) | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 96 | `mini-golf` | Mini Golf | 18 | `physics` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |

@@ -993,7 +993,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-E1 verified (rules, 4k sim, secret ticket leak, SVG map, 21-vp E2E `phase-c-m4e1.spec.ts`)',
   },
   {
     slug: 'carcassonne',
@@ -1014,7 +1015,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 4,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 4,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-E1 verified (rules, 3k sim, hidden card leak, SVG view, 21-vp E2E & reconnect `phase-c-m4e1.spec.ts`)',
   },
   {
     slug: 'azul',
@@ -1025,7 +1027,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 4,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 4,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-E1 verified (rules, 3k sim, SVG wall/boards, 21-vp E2E `phase-c-m4e1.spec.ts`)',
   },
   {
     slug: 'cluedo',
@@ -1035,7 +1038,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 3,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M4-E1 verified (rules, 3k sim, CaseFile/hand leak, SVG mansion, 21-vp E2E `phase-c-m4e1.spec.ts`)',
   },
   {
     slug: 'risk',
