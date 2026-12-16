@@ -74,7 +74,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'ludo',
@@ -85,7 +85,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 4,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 4,
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'pig-dice',
@@ -95,7 +95,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'liars-dice',
@@ -105,7 +105,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'nim',
@@ -560,7 +560,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'hangman',
@@ -859,7 +859,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'air-hockey',

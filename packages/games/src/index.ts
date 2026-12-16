@@ -58,6 +58,12 @@ import { ticTacToeGame } from './tic-tac-toe/rules';
 import { tripleTacGame } from './triple-tac/rules';
 import { dotsAndBoxesGame } from './dots-and-boxes/rules';
 import { nimGame } from './nim/rules';
+import { snakesAndLaddersGame } from './snakes-and-ladders/rules';
+import { ludoGame } from './ludo/rules';
+import { pigDiceGame } from './pig-dice/rules';
+import { liarsDiceGame } from './liars-dice/rules';
+import { tambolaGame } from './tambola/rules';
+import { bookCricketGame } from './book-cricket/rules';
 
 export const DEFAULT_GAME_REGISTRY: GameRegistry = createGameRegistry();
 
@@ -103,6 +109,12 @@ registerGame(DEFAULT_GAME_REGISTRY, 'tic-tac-toe', ticTacToeGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'triple-tac', tripleTacGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'dots-and-boxes', dotsAndBoxesGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'nim', nimGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'snakes-and-ladders', snakesAndLaddersGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'ludo', ludoGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'pig-dice', pigDiceGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'liars-dice', liarsDiceGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'tambola', tambolaGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'book-cricket', bookCricketGame);
 
 export {
   truthOrDareGame,
@@ -159,4 +171,10 @@ export {
   tripleTacGame,
   dotsAndBoxesGame,
   nimGame,
+  snakesAndLaddersGame,
+  ludoGame,
+  pigDiceGame,
+  liarsDiceGame,
+  tambolaGame,
+  bookCricketGame,
 };

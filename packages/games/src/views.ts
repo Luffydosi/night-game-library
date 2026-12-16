@@ -48,6 +48,12 @@ import { ConnectFourView } from './connect-four/view';
 import { TicTacToeView } from './tic-tac-toe/view';
 import { DotsAndBoxesView } from './dots-and-boxes/view';
 import { NimView } from './nim/view';
+import { SnakesAndLaddersView } from './snakes-and-ladders/view';
+import { LudoView } from './ludo/view';
+import { PigDiceView } from './pig-dice/view';
+import { LiarsDiceView } from './liars-dice/view';
+import { TambolaView } from './tambola/view';
+import { BookCricketView } from './book-cricket/view';
 
 export const GAME_VIEW_REGISTRY: Map<string, ComponentType<GameViewProps>> = new Map();
 
@@ -93,3 +99,9 @@ GAME_VIEW_REGISTRY.set('tic-tac-toe', TicTacToeView);
 GAME_VIEW_REGISTRY.set('triple-tac', TicTacToeView);
 GAME_VIEW_REGISTRY.set('dots-and-boxes', DotsAndBoxesView);
 GAME_VIEW_REGISTRY.set('nim', NimView);
+GAME_VIEW_REGISTRY.set('snakes-and-ladders', SnakesAndLaddersView);
+GAME_VIEW_REGISTRY.set('ludo', LudoView);
+GAME_VIEW_REGISTRY.set('pig-dice', PigDiceView);
+GAME_VIEW_REGISTRY.set('liars-dice', LiarsDiceView);
+GAME_VIEW_REGISTRY.set('tambola', TambolaView);
+GAME_VIEW_REGISTRY.set('book-cricket', BookCricketView);
