@@ -27,6 +27,7 @@ export function GoView({ view, userId, onSendMove }: GameViewProps) {
             <button
               key={idx}
               type="button"
+              data-cell={idx}
               disabled={!isMyTurn || cell !== null}
               onClick={() => onSendMove({ type: 'place', row: r, col: c } satisfies GoMove)}
               className="flex h-7 w-7 items-center justify-center rounded-sm bg-amber-600/80 hover:bg-amber-500/80"

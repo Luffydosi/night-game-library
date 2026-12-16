@@ -26,6 +26,7 @@ export function BattleshipView({ view, userId, onSendMove }: GameViewProps) {
               <button
                 key={i}
                 type="button"
+                data-cell={i}
                 disabled={!isMyTurn || shot !== null}
                 onClick={() =>
                   onSendMove({ type: 'fire', row: Math.floor(i / 10), col: i % 10 } satisfies BattleshipMove)

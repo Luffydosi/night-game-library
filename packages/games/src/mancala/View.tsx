@@ -26,6 +26,7 @@ export function MancalaView({ view, userId, onSendMove }: GameViewProps) {
               <button
                 key={idx}
                 type="button"
+                data-pit={idx}
                 disabled={!isMyTurn || myIdx !== 1 || v.pits[idx] === 0}
                 onClick={() => onSendMove({ type: 'sow', pitIndex: idx - 7 } satisfies MancalaMove)}
                 className="flex h-10 w-10 items-center justify-center rounded-full bg-amber-800 text-sm font-bold disabled:opacity-50"
@@ -39,6 +40,7 @@ export function MancalaView({ view, userId, onSendMove }: GameViewProps) {
               <button
                 key={idx}
                 type="button"
+                data-pit={idx}
                 disabled={!isMyTurn || myIdx !== 0 || v.pits[idx] === 0}
                 onClick={() => onSendMove({ type: 'sow', pitIndex: idx } satisfies MancalaMove)}
                 className="flex h-10 w-10 items-center justify-center rounded-full bg-amber-800 text-sm font-bold disabled:opacity-50"

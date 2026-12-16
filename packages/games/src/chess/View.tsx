@@ -47,6 +47,7 @@ export function ChessView({ view, userId, onSendMove }: GameViewProps) {
               <button
                 key={square}
                 type="button"
+                data-square={square}
                 onClick={() => {
                   if (!isMyTurn) return;
                   if (!selected) {

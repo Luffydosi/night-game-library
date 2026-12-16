@@ -12,11 +12,15 @@ export interface ChineseCheckersState {
   done: boolean;
 }
 
-export interface ChineseCheckersMove {
-  type: 'move';
-  from: number;
-  to: number;
-}
+export type ChineseCheckersMove =
+  | {
+      type: 'move';
+      from: number;
+      to: number;
+    }
+  | {
+      type: 'resign';
+    };
 
 // Build 121-hole hexagram star coordinates (q, r) in axial coords
 // Standard 4-pointed-per-edge star: 121 holes
@@ -26,12 +30,12 @@ function buildStarCoords(): { q: number; r: number }[] {
     for (let q = -8; q <= 8; q++) {
       const s = -q - r;
       const inHex = Math.abs(q) <= 4 && Math.abs(r) <= 4 && Math.abs(s) <= 4;
-      const inTop = r < -4 && q >= 0 && s >= 0 && r >= -8;
-      const inBottom = r > 4 && q <= 0 && s <= 0 && r <= 8;
-      const inTopRight = q > 4 && r <= 0 && s <= 0 && q <= 8;
-      const inBottomLeft = q < -4 && r >= 0 && s >= 0 && q >= -8;
-      const inTopLeft = s > 4 && q <= 0 && r <= 0 && s <= 8;
-      const inBottomRight = s < -4 && q >= 0 && r >= 0 && s >= -8;
+      const inTop = r < -4 && r >= -8 && q <= 4 && s <= 4;
+      const inBottom = r > 4 && r <= 8 && q >= -4 && s >= -4;
+      const inTopRight = q > 4 && q <= 8 && r >= -4 && s >= -4;
+      const inBottomLeft = q < -4 && q >= -8 && r <= 4 && s <= 4;
+      const inTopLeft = s > 4 && s <= 8 && q >= -4 && r >= -4;
+      const inBottomRight = s < -4 && s >= -8 && q <= 4 && r <= 4;
       if (inHex || inTop || inBottom || inTopRight || inBottomLeft || inTopLeft || inBottomRight) {
         coords.push({ q, r });
       }
@@ -135,6 +139,7 @@ export const chineseCheckersGame: Game<ChineseCheckersState, ChineseCheckersMove
   validate(state, player, move) {
     if (state.done) return 'Game is already over';
     if (state.players[state.turnIndex] !== player) return 'Not your turn';
+    if (move.type === 'resign') return null;
     if (move.type !== 'move') return 'Invalid move type';
     if (
       !Number.isInteger(move.from) ||
@@ -154,6 +159,14 @@ export const chineseCheckersGame: Game<ChineseCheckersState, ChineseCheckersMove
   },
 
   apply(state, _player, move) {
+    if (move.type === 'resign') {
+      const winnerIndex = (state.turnIndex + 1) % state.players.length;
+      return {
+        ...state,
+        winnerIndex,
+        done: true,
+      };
+    }
     const board = [...state.board];
     board[move.to] = state.turnIndex;
     board[move.from] = null;

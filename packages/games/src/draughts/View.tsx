@@ -29,6 +29,8 @@ export function DraughtsView({ view, userId, onSendMove }: GameViewProps) {
             <button
               key={idx}
               type="button"
+              data-square={idx}
+              data-owner={piece ? piece.owner : ''}
               onClick={() => {
                 if (!isMyTurn) return;
                 if (piece && piece.owner === myIdx) {

@@ -29,6 +29,7 @@ export function OthelloView({ view, userId, onSendMove }: GameViewProps) {
             <button
               key={idx}
               type="button"
+              data-cell={idx}
               disabled={!canPlay}
               onClick={() => onSendMove({ type: 'place', row: r, col: c } satisfies OthelloMove)}
               className={`flex h-8 w-8 items-center justify-center rounded-sm bg-emerald-700 sm:h-9 sm:w-9 ${

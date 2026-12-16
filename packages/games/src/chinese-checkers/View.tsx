@@ -33,6 +33,9 @@ export function ChineseCheckersView({ view, userId, onSendMove }: GameViewProps)
           return (
             <circle
               key={idx}
+              data-hole={idx}
+              data-owner={owner !== null && owner !== undefined ? owner : ''}
+              data-reachable={isReach ? 'true' : undefined}
               cx={x}
               cy={y}
               r={isSel ? 6.5 : 5.5}
@@ -53,6 +56,15 @@ export function ChineseCheckersView({ view, userId, onSendMove }: GameViewProps)
           );
         })}
       </svg>
+      {isMyTurn && (
+        <button
+          type="button"
+          onClick={() => onSendMove({ type: 'resign' } satisfies ChineseCheckersMove)}
+          className="rounded bg-rose-700 px-3 py-1 text-xs font-semibold hover:bg-rose-600"
+        >
+          Resign
+        </button>
+      )}
     </div>
   );
 }
