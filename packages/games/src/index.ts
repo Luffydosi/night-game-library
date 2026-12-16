@@ -48,6 +48,10 @@ import {
 } from './teen-patti/rules';
 import { sattePeSattaGame, isLegalSatteCard } from './satte-pe-satta/rules';
 import { mendicotGame, isLegalMendicotCard } from './mendicot/rules';
+import { setGame, isValidSet, findValidSetOnTable } from './set/rules';
+import { unoGame, isPlayableUnoCard } from './uno/rules';
+import { explodingKittensGame } from './exploding-kittens/rules';
+import { cardsAgainstHumanityGame } from './cards-against-humanity/rules';
 
 export const DEFAULT_GAME_REGISTRY: GameRegistry = createGameRegistry();
 
@@ -83,6 +87,10 @@ registerGame(DEFAULT_GAME_REGISTRY, 'rummy', rummyGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'teen-patti', teenPattiGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'satte-pe-satta', sattePeSattaGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'mendicot', mendicotGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'set', setGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'uno', unoGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'exploding-kittens', explodingKittensGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'cards-against-humanity', cardsAgainstHumanityGame);
 
 export {
   truthOrDareGame,
@@ -126,4 +134,11 @@ export {
   isLegalSatteCard,
   mendicotGame,
   isLegalMendicotCard,
+  setGame,
+  isValidSet,
+  findValidSetOnTable,
+  unoGame,
+  isPlayableUnoCard,
+  explodingKittensGame,
+  cardsAgainstHumanityGame,
 };

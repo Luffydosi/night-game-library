@@ -21,9 +21,9 @@ Precedence order: **`AGENTS.md` > later `docs/game-bible.md` > earlier `docs/gam
 
 - **Total bible entries:** 112
 - **Total playable slugs:** 117
-- **ready:** 32
+- **ready:** 36
 - **beta:** 0
-- **todo:** 85
+- **todo:** 81
 - **Last updated:** 2026-12-16
 
 ---
@@ -49,7 +49,7 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 11 | `cheat` | Cheat | 6 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | 52-card deal, rank cycle, Challenge window, hidden pile leaks/4k sim & E2E pass |
 | 12 | `hearts` | Hearts | 6 | `cards` | 3–5 (drop 2♦ at 3p; 2♦+2♣ at 5p) | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D2 complete (unit, 1k sim 3–5p, leak, UI) |
 | 13 | `memory-match` | Memory Match | 6 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | 8/15/24 rank-color pairs, null-masked face-down leaks, 4k sim & 21-vp E2E pass |
-| 14 | `set` | Set | 6 | `cards` | 2–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
+| 14 | `set` | Set | 6 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D3 complete (unit, 1k sim 2–5p, leak, UI) |
 | 15 | `war` | War | 6 | `cards` | 2 (winner-stays 3–5) | M3 (b) | pass | pass | pass | pass (2p) | pass | pass | `ready` | 26/26 Ace-high, War burns, winner-stays across 3p+, hidden stack leaks & E2E pass |
 | 16 | `rummy` | Rummy (Indian 13-card) | 6 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D2 complete (unit, 1k sim 2–5p, leak, UI) |
 | 17a | `pictionary` | Pictionary *(shared row 17)* | 7 | `draw` | 2–5 (2 teams; 2p co-op) | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
@@ -82,7 +82,7 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 42 | `memory-lane` | ★ Memory Lane | 9 | `prompts` | 2–5 | M3 (b) | Sec 22 | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
 | 43 | `time-capsule` | ★ Time Capsule | 9 | `prompts` | 2–5 | M3 (b) | Sec 22 | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
 | 44 | `catan` | Catan | 12 | `turn` | 2–5 (2p Catan for Two; 3–4 base; 5p 5–6 Ext) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
-| 45 | `uno` | Uno | 12 | `cards` | 2–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
+| 45 | `uno` | Uno | 12 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D3 complete (unit, 1k sim 2–5p, leak, UI) |
 | 46 | `monopoly` | Monopoly | 12 | `turn` | 2–5 | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
 | 47 | `carrom` | Carrom | 12 | `physics` | 2 or 4 (winner-stays 3/5) | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 48 | `battleship` | Battleship | 12 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
@@ -107,7 +107,7 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 66 | `scrabble` | Scrabble | 15 | `word` | 2–4 (winner-stays 5) | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
 | 67 | `dominoes` | Dominoes | 15 | `turn` | 2–4 (winner-stays 5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
 | 68 | `jenga` | Jenga | 15 | `physics` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
-| 69 | `exploding-kittens` | Exploding Kittens | 15 | `cards` | 2–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
+| 69 | `exploding-kittens` | Exploding Kittens | 15 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D3 complete (unit, 1k sim 2–5p, leak, UI) |
 | 70 | `teen-patti` | Teen Patti | 15 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D2 complete (unit, 1k sim 2–5p, leak, UI) |
 | 71 | `satte-pe-satta` | Satte pe Satta | 15 | `cards` | 3–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D2 complete (unit, 1k sim 3–5p, leak, UI) |
 | 72 | `mendicot` | Mendicot | 15 | `cards` | 4 (2v2; winner-stays 5) | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D2 complete (unit, 1k sim 4p, leak, UI) |
@@ -146,7 +146,7 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 105 | `yes-or-no` | Yes or No *(Question Cards)* | 21 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
 | 106 | `this-or-that` | This or That *(Question Cards)* | 21 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
 | 107 | `paranoia` | Paranoia *(Question Cards)* | 21 | `prompts` | 3–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
-| 108 | `cards-against-humanity` | Cards Against Humanity | 21 | `cards` | 3–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
+| 108 | `cards-against-humanity` | Cards Against Humanity | 21 | `cards` | 3–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D3 complete (unit, 1k sim 3–5p, leak, UI) |
 | 109 | `heads-up` | Heads Up! *(Question Cards)* | 21 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
 | 110 | `spin-the-bottle` | Spin the Bottle *(uses Truth or Dare)* | 21 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
 | 111 | `kings-cup` | King’s Cup, without drinks | 21 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | 52-card SVG ring + KINGS_CUP_RULES_PACK, 4th King end, hidden ring leaks & E2E pass |

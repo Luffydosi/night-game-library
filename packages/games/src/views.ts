@@ -40,6 +40,10 @@ import { RummyView } from './rummy/view';
 import { TeenPattiView } from './teen-patti/view';
 import { SattePeSattaView } from './satte-pe-satta/view';
 import { MendicotView } from './mendicot/view';
+import { SetView } from './set/view';
+import { UnoView } from './uno/view';
+import { ExplodingKittensView } from './exploding-kittens/view';
+import { CardsAgainstHumanityView } from './cards-against-humanity/view';
 
 export const GAME_VIEW_REGISTRY: Map<string, ComponentType<GameViewProps>> = new Map();
 
@@ -75,3 +79,7 @@ GAME_VIEW_REGISTRY.set('rummy', RummyView);
 GAME_VIEW_REGISTRY.set('teen-patti', TeenPattiView);
 GAME_VIEW_REGISTRY.set('satte-pe-satta', SattePeSattaView);
 GAME_VIEW_REGISTRY.set('mendicot', MendicotView);
+GAME_VIEW_REGISTRY.set('set', SetView);
+GAME_VIEW_REGISTRY.set('uno', UnoView);
+GAME_VIEW_REGISTRY.set('exploding-kittens', ExplodingKittensView);
+GAME_VIEW_REGISTRY.set('cards-against-humanity', CardsAgainstHumanityView);
