@@ -91,6 +91,11 @@ import { MindMeldView } from './mind-meld/view';
 import { DumbCharadesView } from './dumb-charades/view';
 import { TwentyQuestionsView } from './20-questions/view';
 import { AtlasView } from './atlas/view';
+import { KtaneView } from './ktane/view';
+import { CodenamesView } from './codenames/view';
+import { WavelengthView } from './wavelength/view';
+import { ScrabbleView } from './scrabble/view';
+import { TabooView } from './taboo/view';
 
 export const GAME_VIEW_REGISTRY: Map<string, ComponentType<GameViewProps>> = new Map();
 
@@ -179,3 +184,8 @@ GAME_VIEW_REGISTRY.set('mind-meld', MindMeldView);
 GAME_VIEW_REGISTRY.set('dumb-charades', DumbCharadesView);
 GAME_VIEW_REGISTRY.set('20-questions', TwentyQuestionsView);
 GAME_VIEW_REGISTRY.set('atlas', AtlasView);
+GAME_VIEW_REGISTRY.set('ktane', KtaneView);
+GAME_VIEW_REGISTRY.set('codenames', CodenamesView);
+GAME_VIEW_REGISTRY.set('wavelength', WavelengthView);
+GAME_VIEW_REGISTRY.set('scrabble', ScrabbleView);
+GAME_VIEW_REGISTRY.set('taboo', TabooView);

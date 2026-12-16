@@ -101,6 +101,11 @@ import { mindMeldGame } from './mind-meld/rules';
 import { dumbCharadesGame } from './dumb-charades/rules';
 import { twentyQuestionsGame } from './20-questions/rules';
 import { atlasGame } from './atlas/rules';
+import { ktaneGame } from './ktane/rules';
+import { codenamesGame } from './codenames/rules';
+import { wavelengthGame } from './wavelength/rules';
+import { scrabbleGame } from './scrabble/rules';
+import { tabooGame } from './taboo/rules';
 
 export const DEFAULT_GAME_REGISTRY: GameRegistry = createGameRegistry();
 
@@ -189,6 +194,11 @@ registerGame(DEFAULT_GAME_REGISTRY, 'mind-meld', mindMeldGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'dumb-charades', dumbCharadesGame);
 registerGame(DEFAULT_GAME_REGISTRY, '20-questions', twentyQuestionsGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'atlas', atlasGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'ktane', ktaneGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'codenames', codenamesGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'wavelength', wavelengthGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'scrabble', scrabbleGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'taboo', tabooGame);
 
 export {
   truthOrDareGame,
@@ -293,4 +303,9 @@ export {
   dumbCharadesGame,
   twentyQuestionsGame,
   atlasGame,
+  ktaneGame,
+  codenamesGame,
+  wavelengthGame,
+  scrabbleGame,
+  tabooGame,
 };

@@ -308,7 +308,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-C verified (rules+manual, 5 modules, 2-5p guided+1k sims, bomb/expert leak, 21-vp E2E `phase-d-m5c.spec.ts`)',
   },
   {
     slug: 'codenames',
@@ -318,7 +319,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'official-expansion',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-C verified (rules, Classic+Duet, 2-5p 4k sim, key/side leak, 21-vp E2E & reconnect `phase-d-m5c.spec.ts`)',
   },
   {
     slug: 'wavelength',
@@ -328,7 +330,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'official-expansion',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-C verified (rules, Teams+Co-op, 2-5p 4k sim, target leak, SVG dial, 21-vp E2E `phase-d-m5c.spec.ts`)',
   },
   {
     slug: 'blind-architect',
@@ -756,7 +759,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 4,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 4,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-C verified (rules, 15x15 bonus grid, 2-4p 3k sim, rack/bag leak, 21-vp E2E `phase-d-m5c.spec.ts`)',
   },
   {
     slug: 'dominoes',
@@ -850,7 +854,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 3,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-C verified (rules, 128 cards+buzzer, 3-5p 3k sim, card leak, 21-vp E2E `phase-d-m5c.spec.ts`)',
   },
   {
     slug: '20-questions',

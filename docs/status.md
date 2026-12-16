@@ -21,9 +21,9 @@ Precedence order: **`AGENTS.md` > later `docs/game-bible.md` > earlier `docs/gam
 
 - **Total bible entries:** 112
 - **Total playable slugs:** 117
-- **ready:** 85
+- **ready:** 90
 - **beta:** 0
-- **todo:** 32
+- **todo:** 27
 - **Last updated:** 2026-12-16
 
 ---
@@ -62,9 +62,9 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 23 | `emoji-riddle` | Emoji Riddle | 7 | `word` | 2–5 | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-B verified (rules, 64 riddles, 2–5p 4k sim, answer leak, view, 21-vp E2E `phase-d-m5b.spec.ts`) |
 | 24 | `raja-chor-sipahi` | Raja, Chor, Sipahi | 7 | `secret` | 3–5 (3/4/5 role sets) | M3 (b) | pass | pass | pass | pass (3p-5p) | pass | pass | `ready` | Official 3/4/5 chit rules; Chor-stealth leaks/3p-5p 1000-sim/5p E2E pass |
 | 25 | `alibi` | ★ Alibi | 7 | `prompts` | 2–5 | M5 (d) | Sec 22 | pass | pass | pass | pass | pass | `ready` | M5-A verified (Sec 22, 2–5p 4k sim, detail/guess leak, view, 21-vp E2E `phase-d-m5a.spec.ts`) |
-| 26 | `ktane` | Keep Talking and Nobody Explodes | 8 | `secret` | 2–5 (co-op: 1 Defuser, 1–4 Experts) | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
-| 27 | `codenames` | Codenames | 8 | `word` | 4–5 teams (2–3 via Codenames: Duet) | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
-| 28 | `wavelength` | Wavelength | 8 | `secret` | 4–5 teams (2–3 co-op mode) | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
+| 26 | `ktane` | Keep Talking and Nobody Explodes | 8 | `secret` | 2–5 (co-op: 1 Defuser, 1–4 Experts) | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-C verified (rules+manual, 5 modules, 2–5p 4k sim, bomb leak, 21-vp E2E `phase-d-m5c.spec.ts`) |
+| 27 | `codenames` | Codenames | 8 | `word` | 4–5 teams (2–3 via Codenames: Duet) | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-C verified (rules, Classic+Duet, 2–5p 4k sim, key/side leak, 21-vp E2E & reconnect `phase-d-m5c.spec.ts`) |
+| 28 | `wavelength` | Wavelength | 8 | `secret` | 4–5 teams (2–3 co-op mode) | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-C verified (rules, Teams+Co-op, 2–5p 4k sim, target leak, SVG dial, 21-vp E2E `phase-d-m5c.spec.ts`) |
 | 29 | `blind-architect` | ★ Blind Architect | 8 | `draw` | 2–5 (co-op) | M5 (d) | Sec 22 | pass | pass | pass | pass | pass | `ready` | M5-A verified (Sec 22, 2–5p 4k sim, dual-grid leak, SVG blueprint, 21-vp E2E `phase-d-m5a.spec.ts`) |
 | 30 | `mind-meld` | Mind Meld | 8 | `word` | 2–5 (pair/rotate 3–5) | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-B verified (rules, 2–5p 4k sim, submission leak, view, 21-vp E2E `phase-d-m5b.spec.ts`) |
 | 31 | `split-or-steal` | Split or Steal | 8 | `secret` | 2 active (rotate 3–5) | M3 (b) | pass | pass | pass | pass (2p) | pass | pass | `ready` | Golden Balls 3-pot split/steal + RoomDO winner-stays rotation across 5p |
@@ -104,7 +104,7 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 63 | `draughts` | Draughts | 15 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-C verified (rules, 1k sim, view, 21-vp E2E `phase-c-m4c.spec.ts`) |
 | 64 | `othello` | Othello | 15 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-C verified (rules, 1k sim, view, 21-vp E2E `phase-c-m4c.spec.ts`) |
 | 65 | `sequence` | Sequence | 15 | `cards` | 2–4 (winner-stays 5) | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-D verified (unit, 1k sim 2–4p, hand leak check, SVG view, 21-vp E2E `phase-c-m4d.spec.ts`) |
-| 66 | `scrabble` | Scrabble | 15 | `word` | 2–4 (winner-stays 5) | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
+| 66 | `scrabble` | Scrabble | 15 | `word` | 2–4 (winner-stays 5) | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-C verified (rules, 15×15 bonus grid, 2–4p 3k sim, rack/bag leak, 21-vp E2E `phase-d-m5c.spec.ts`) |
 | 67 | `dominoes` | Dominoes | 15 | `turn` | 2–4 (winner-stays 5) | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-D verified (unit, 1k sim 2–4p, hand leak check, view, 21-vp E2E `phase-c-m4d.spec.ts`) |
 | 68 | `jenga` | Jenga | 15 | `physics` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 69 | `exploding-kittens` | Exploding Kittens | 15 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D3 complete (unit, 1k sim 2–5p, leak, UI) |
@@ -113,7 +113,7 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 72 | `mendicot` | Mendicot | 15 | `cards` | 4 (2v2; winner-stays 5) | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D2 complete (unit, 1k sim 4p, leak, UI) |
 | 73 | `mafia` | Mafia | 15 | `secret` | 5 | M3 (b) | pass | pass | pass | pass (5p) | pass | pass | `ready` | 5p Mafia/Doctor/Detective/Villagers Night/Day, indistinguishability leaks & E2E pass |
 | 74 | `dumb-charades` | Dumb Charades | 15 | `prompts` | 3–5 | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-B verified (rules, 120 prompts, 3–5p 3k sim, prompt leak, view, 21-vp E2E `phase-d-m5b.spec.ts`) |
-| 75 | `taboo` | Taboo | 15 | `word` | 3–5 | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
+| 75 | `taboo` | Taboo | 15 | `word` | 3–5 | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-C verified (rules, 128 cards+buzzer, 3–5p 3k sim, card leak, 21-vp E2E `phase-d-m5c.spec.ts`) |
 | 76 | `20-questions` | 20 Questions *(Question Cards)* | 15 | `prompts` | 2–5 | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-B verified (rules, Question Cards bank, 2–5p 4k sim, secret leak, view, 21-vp E2E `phase-d-m5b.spec.ts`) |
 | 77 | `atlas` | Atlas | 15 | `word` | 2–5 | M5 (d) | pass | pass | pass | n/a | pass | pass | `ready` | M5-B verified (rules, 250+ A–Z places, 2–5p 4k sim, view, 21-vp E2E `phase-d-m5b.spec.ts`) |
 | 78 | `book-cricket` | Book Cricket | 15 | `turn` | 2–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4 Batch B unit+sim1000+E2E verified (`phase-c-m4b.spec.ts`) |
