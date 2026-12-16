@@ -34,6 +34,20 @@ import { memoryMatchGame } from './memory-match/rules';
 import { crazyEightsGame, isPlayableCrazyEight } from './crazy-eights/rules';
 import { cheatGame } from './cheat/rules';
 import { kingsCupGame } from './kings-cup/rules';
+import { heartsGame, isLegalHeartsCard } from './hearts/rules';
+import {
+  rummyGame,
+  findWinningRummyGroups,
+  validateRummyGroups,
+  scoreRummyDeadwood,
+} from './rummy/rules';
+import {
+  teenPattiGame,
+  evaluateTeenPattiHand,
+  compareTeenPattiHands,
+} from './teen-patti/rules';
+import { sattePeSattaGame, isLegalSatteCard } from './satte-pe-satta/rules';
+import { mendicotGame, isLegalMendicotCard } from './mendicot/rules';
 
 export const DEFAULT_GAME_REGISTRY: GameRegistry = createGameRegistry();
 
@@ -64,6 +78,11 @@ registerGame(DEFAULT_GAME_REGISTRY, 'memory-match', memoryMatchGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'crazy-eights', crazyEightsGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'cheat', cheatGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'kings-cup', kingsCupGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'hearts', heartsGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'rummy', rummyGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'teen-patti', teenPattiGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'satte-pe-satta', sattePeSattaGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'mendicot', mendicotGame);
 
 export {
   truthOrDareGame,
@@ -94,4 +113,17 @@ export {
   isPlayableCrazyEight,
   cheatGame,
   kingsCupGame,
+  heartsGame,
+  isLegalHeartsCard,
+  rummyGame,
+  findWinningRummyGroups,
+  validateRummyGroups,
+  scoreRummyDeadwood,
+  teenPattiGame,
+  evaluateTeenPattiHand,
+  compareTeenPattiHands,
+  sattePeSattaGame,
+  isLegalSatteCard,
+  mendicotGame,
+  isLegalMendicotCard,
 };

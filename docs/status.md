@@ -21,9 +21,9 @@ Precedence order: **`AGENTS.md` > later `docs/game-bible.md` > earlier `docs/gam
 
 - **Total bible entries:** 112
 - **Total playable slugs:** 117
-- **ready:** 27
+- **ready:** 32
 - **beta:** 0
-- **todo:** 90
+- **todo:** 85
 - **Last updated:** 2026-12-16
 
 ---
@@ -47,11 +47,11 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 9 | `nim` | Nim | 5 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
 | 10 | `crazy-eights` | Crazy Eights | 6 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Official 5/7 deal, wild 8s, reshuffle draw, scoring, 4k sim & E2E pass |
 | 11 | `cheat` | Cheat | 6 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | 52-card deal, rank cycle, Challenge window, hidden pile leaks/4k sim & E2E pass |
-| 12 | `hearts` | Hearts | 6 | `cards` | 3–5 (drop 2♦ at 3p; 2♦+2♣ at 5p) | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
+| 12 | `hearts` | Hearts | 6 | `cards` | 3–5 (drop 2♦ at 3p; 2♦+2♣ at 5p) | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D2 complete (unit, 1k sim 3–5p, leak, UI) |
 | 13 | `memory-match` | Memory Match | 6 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | 8/15/24 rank-color pairs, null-masked face-down leaks, 4k sim & 21-vp E2E pass |
 | 14 | `set` | Set | 6 | `cards` | 2–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
 | 15 | `war` | War | 6 | `cards` | 2 (winner-stays 3–5) | M3 (b) | pass | pass | pass | pass (2p) | pass | pass | `ready` | 26/26 Ace-high, War burns, winner-stays across 3p+, hidden stack leaks & E2E pass |
-| 16 | `rummy` | Rummy (Indian 13-card) | 6 | `cards` | 2–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
+| 16 | `rummy` | Rummy (Indian 13-card) | 6 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D2 complete (unit, 1k sim 2–5p, leak, UI) |
 | 17a | `pictionary` | Pictionary *(shared row 17)* | 7 | `draw` | 2–5 (2 teams; 2p co-op) | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
 | 17b | `skribbl` | skribbl.io *(shared row 17)* | 7 | `draw` | 2–5 | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
 | 18 | `gartic-phone` | Gartic Phone | 7 | `draw` | 2–5 | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
@@ -108,9 +108,9 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 67 | `dominoes` | Dominoes | 15 | `turn` | 2–4 (winner-stays 5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
 | 68 | `jenga` | Jenga | 15 | `physics` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 69 | `exploding-kittens` | Exploding Kittens | 15 | `cards` | 2–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
-| 70 | `teen-patti` | Teen Patti | 15 | `cards` | 2–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
-| 71 | `satte-pe-satta` | Satte pe Satta | 15 | `cards` | 3–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
-| 72 | `mendicot` | Mendicot | 15 | `cards` | 4 (2v2; winner-stays 5) | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
+| 70 | `teen-patti` | Teen Patti | 15 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D2 complete (unit, 1k sim 2–5p, leak, UI) |
+| 71 | `satte-pe-satta` | Satte pe Satta | 15 | `cards` | 3–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D2 complete (unit, 1k sim 3–5p, leak, UI) |
+| 72 | `mendicot` | Mendicot | 15 | `cards` | 4 (2v2; winner-stays 5) | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D2 complete (unit, 1k sim 4p, leak, UI) |
 | 73 | `mafia` | Mafia | 15 | `secret` | 5 | M3 (b) | pass | pass | pass | pass (5p) | pass | pass | `ready` | 5p Mafia/Doctor/Detective/Villagers Night/Day, indistinguishability leaks & E2E pass |
 | 74 | `dumb-charades` | Dumb Charades | 15 | `prompts` | 3–5 | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
 | 75 | `taboo` | Taboo | 15 | `word` | 3–5 | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |

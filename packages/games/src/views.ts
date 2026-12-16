@@ -35,6 +35,11 @@ import { MemoryMatchView } from './memory-match/view';
 import { CrazyEightsView } from './crazy-eights/view';
 import { CheatView } from './cheat/view';
 import { KingsCupView } from './kings-cup/view';
+import { HeartsView } from './hearts/view';
+import { RummyView } from './rummy/view';
+import { TeenPattiView } from './teen-patti/view';
+import { SattePeSattaView } from './satte-pe-satta/view';
+import { MendicotView } from './mendicot/view';
 
 export const GAME_VIEW_REGISTRY: Map<string, ComponentType<GameViewProps>> = new Map();
 
@@ -65,3 +70,8 @@ GAME_VIEW_REGISTRY.set('memory-match', MemoryMatchView);
 GAME_VIEW_REGISTRY.set('crazy-eights', CrazyEightsView);
 GAME_VIEW_REGISTRY.set('cheat', CheatView);
 GAME_VIEW_REGISTRY.set('kings-cup', KingsCupView);
+GAME_VIEW_REGISTRY.set('hearts', HeartsView);
+GAME_VIEW_REGISTRY.set('rummy', RummyView);
+GAME_VIEW_REGISTRY.set('teen-patti', TeenPattiView);
+GAME_VIEW_REGISTRY.set('satte-pe-satta', SattePeSattaView);
+GAME_VIEW_REGISTRY.set('mendicot', MendicotView);
