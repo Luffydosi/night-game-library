@@ -106,6 +106,11 @@ import { codenamesGame } from './codenames/rules';
 import { wavelengthGame } from './wavelength/rules';
 import { scrabbleGame } from './scrabble/rules';
 import { tabooGame } from './taboo/rules';
+import { hangmanGame } from './hangman/rules';
+import { hangmanDuelGame } from './hangman-duel/rules';
+import { wordleGame } from './wordle/rules';
+import { minesweeperRaceGame } from './minesweeper-race/rules';
+import { sudokuRaceGame } from './sudoku-race/rules';
 
 export const DEFAULT_GAME_REGISTRY: GameRegistry = createGameRegistry();
 
@@ -199,6 +204,11 @@ registerGame(DEFAULT_GAME_REGISTRY, 'codenames', codenamesGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'wavelength', wavelengthGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'scrabble', scrabbleGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'taboo', tabooGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'hangman', hangmanGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'hangman-duel', hangmanDuelGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'wordle', wordleGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'minesweeper-race', minesweeperRaceGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'sudoku-race', sudokuRaceGame);
 
 export {
   truthOrDareGame,
@@ -308,4 +318,9 @@ export {
   wavelengthGame,
   scrabbleGame,
   tabooGame,
+  hangmanGame,
+  hangmanDuelGame,
+  wordleGame,
+  minesweeperRaceGame,
+  sudokuRaceGame,
 };

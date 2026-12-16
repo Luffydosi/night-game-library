@@ -588,7 +588,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-D verified (rules, rotating setter, 2-5p 4k sim, secret leak, SVG gallows, 21-vp E2E `phase-d-m5d.spec.ts`)',
   },
   {
     slug: 'hangman-duel',
@@ -599,7 +600,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 5,
     adaptationMode: 'native',
     isInventedVariant: true,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-D verified (rules, parallel boards, 2-5p 4k sim, secret leak, SVG gallows, 21-vp E2E `phase-d-m5d.spec.ts`)',
   },
   {
     slug: 'mario-kart',
@@ -1123,7 +1125,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-D verified (rules, official 5-letter target+eval, 2-5p 4k sim, secret leak, 21-vp E2E & reconnect `phase-d-m5d.spec.ts`)',
   },
   {
     slug: 'minesweeper-race',
@@ -1134,7 +1137,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 5,
     adaptationMode: 'native',
     isInventedVariant: true,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-D verified (rules, 9x9 minefield+flood+chord, 2-5p 4k sim, mine leak, 21-vp E2E `phase-d-m5d.spec.ts`)',
   },
   {
     slug: 'sudoku-race',
@@ -1145,7 +1149,8 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 5,
     adaptationMode: 'native',
     isInventedVariant: true,
-    status: 'todo',
+    status: 'ready',
+    reason: 'M5-D verified (rules, 9x9 valid generator, 2-5p 4k sim, solution leak, SVG grid, 21-vp E2E `phase-d-m5d.spec.ts`)',
   },
   {
     slug: 'tetris',

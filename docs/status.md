@@ -21,10 +21,10 @@ Precedence order: **`AGENTS.md` > later `docs/game-bible.md` > earlier `docs/gam
 
 - **Total bible entries:** 112
 - **Total playable slugs:** 117
-- **ready:** 90
+- **ready:** 95
 - **beta:** 0
-- **todo:** 27
-- **Last updated:** 2026-12-16
+- **todo:** 22
+- **Last updated:** 2026-12-17
 
 ---
 
@@ -88,8 +88,8 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 48 | `battleship` | Battleship | 12 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-C verified (rules, 1k sim, ship leak check, view, 21-vp E2E `phase-c-m4c.spec.ts`) |
 | 49 | `hand-cricket` | Hand Cricket | 12 | `secret` | 2 active (innings rotation 3–5) | M3 (b) | pass | pass | pass | pass (2p) | pass | pass | `ready` | Toss + 1–6 fingers + chase + RoomDO winner-stays across 5p |
 | 50 | `tambola` | Tambola | 12 | `turn` | 2–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4 Batch B unit+sim1000+E2E verified (`phase-c-m4b.spec.ts`) |
-| 51 | `hangman` | Hangman | 12 | `word` | 2–5 | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
-| 51a | `hangman-duel` | Hangman Duel *(invented variant)* | 12 | `word` | 2–5 | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
+| 51 | `hangman` | Hangman | 12 | `word` | 2–5 | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-D verified (rules, rotating setter, 2–5p 4k sim, secret leak, SVG gallows, 21-vp E2E `phase-d-m5d.spec.ts`) |
+| 51a | `hangman-duel` | Hangman Duel *(invented variant)* | 12 | `word` | 2–5 | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-D verified (rules, parallel boards, 2–5p 4k sim, secret leak, SVG gallows, 21-vp E2E `phase-d-m5d.spec.ts`) |
 | 52 | `mario-kart` | Mario Kart | 12 | `live` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 53 | `chrome-dino` | Chrome Dino | 12 | `live` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 54 | `splatoon` | Splatoon | 12 | `live` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
@@ -137,9 +137,9 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 96 | `mini-golf` | Mini Golf | 18 | `physics` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 97 | `darts` | Darts | 18 | `physics` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 98 | `bowling` | Bowling | 18 | `physics` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
-| 99 | `wordle` | Wordle | 18 | `word` | 2–5 | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
-| 100 | `minesweeper-race` | Minesweeper Race *(invented variant)* | 18 | `turn` | 2–5 | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
-| 101 | `sudoku-race` | Sudoku Race *(invented variant)* | 18 | `turn` | 2–5 | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
+| 99 | `wordle` | Wordle | 18 | `word` | 2–5 | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-D verified (rules, official 5-letter eval, 2–5p 4k sim, target leak, 21-vp E2E & reconnect `phase-d-m5d.spec.ts`) |
+| 100 | `minesweeper-race` | Minesweeper Race *(invented variant)* | 18 | `turn` | 2–5 | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-D verified (rules, 9×9 minefield+flood+chord, 2–5p 4k sim, mine leak, 21-vp E2E `phase-d-m5d.spec.ts`) |
+| 101 | `sudoku-race` | Sudoku Race *(invented variant)* | 18 | `turn` | 2–5 | M5 (d) | pass | pass | pass | pass | pass | pass | `ready` | M5-D verified (rules, 9×9 generator, 2–5p 4k sim, solution leak, SVG grid, 21-vp E2E `phase-d-m5d.spec.ts`) |
 | 102 | `tetris` | Tetris | 18 | `live` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 103 | `agar-io` | Agar.io | 18 | `live` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 104 | `among-us` | Among Us | 18 | `live` | 4–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |

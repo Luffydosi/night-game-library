@@ -96,6 +96,11 @@ import { CodenamesView } from './codenames/view';
 import { WavelengthView } from './wavelength/view';
 import { ScrabbleView } from './scrabble/view';
 import { TabooView } from './taboo/view';
+import { HangmanView } from './hangman/view';
+import { HangmanDuelView } from './hangman-duel/view';
+import { WordleView } from './wordle/view';
+import { MinesweeperRaceView } from './minesweeper-race/view';
+import { SudokuRaceView } from './sudoku-race/view';
 
 export const GAME_VIEW_REGISTRY: Map<string, ComponentType<GameViewProps>> = new Map();
 
@@ -189,3 +194,8 @@ GAME_VIEW_REGISTRY.set('codenames', CodenamesView);
 GAME_VIEW_REGISTRY.set('wavelength', WavelengthView);
 GAME_VIEW_REGISTRY.set('scrabble', ScrabbleView);
 GAME_VIEW_REGISTRY.set('taboo', TabooView);
+GAME_VIEW_REGISTRY.set('hangman', HangmanView);
+GAME_VIEW_REGISTRY.set('hangman-duel', HangmanDuelView);
+GAME_VIEW_REGISTRY.set('wordle', WordleView);
+GAME_VIEW_REGISTRY.set('minesweeper-race', MinesweeperRaceView);
+GAME_VIEW_REGISTRY.set('sudoku-race', SudokuRaceView);
