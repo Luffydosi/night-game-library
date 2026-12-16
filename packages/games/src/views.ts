@@ -44,6 +44,10 @@ import { SetView } from './set/view';
 import { UnoView } from './uno/view';
 import { ExplodingKittensView } from './exploding-kittens/view';
 import { CardsAgainstHumanityView } from './cards-against-humanity/view';
+import { ConnectFourView } from './connect-four/view';
+import { TicTacToeView } from './tic-tac-toe/view';
+import { DotsAndBoxesView } from './dots-and-boxes/view';
+import { NimView } from './nim/view';
 
 export const GAME_VIEW_REGISTRY: Map<string, ComponentType<GameViewProps>> = new Map();
 
@@ -83,3 +87,9 @@ GAME_VIEW_REGISTRY.set('set', SetView);
 GAME_VIEW_REGISTRY.set('uno', UnoView);
 GAME_VIEW_REGISTRY.set('exploding-kittens', ExplodingKittensView);
 GAME_VIEW_REGISTRY.set('cards-against-humanity', CardsAgainstHumanityView);
+GAME_VIEW_REGISTRY.set('connect-four', ConnectFourView);
+GAME_VIEW_REGISTRY.set('connect-four-way', ConnectFourView);
+GAME_VIEW_REGISTRY.set('tic-tac-toe', TicTacToeView);
+GAME_VIEW_REGISTRY.set('triple-tac', TicTacToeView);
+GAME_VIEW_REGISTRY.set('dots-and-boxes', DotsAndBoxesView);
+GAME_VIEW_REGISTRY.set('nim', NimView);

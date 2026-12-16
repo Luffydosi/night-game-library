@@ -52,6 +52,12 @@ import { setGame, isValidSet, findValidSetOnTable } from './set/rules';
 import { unoGame, isPlayableUnoCard } from './uno/rules';
 import { explodingKittensGame } from './exploding-kittens/rules';
 import { cardsAgainstHumanityGame } from './cards-against-humanity/rules';
+import { connectFourGame } from './connect-four/rules';
+import { connectFourWayGame } from './connect-four-way/rules';
+import { ticTacToeGame } from './tic-tac-toe/rules';
+import { tripleTacGame } from './triple-tac/rules';
+import { dotsAndBoxesGame } from './dots-and-boxes/rules';
+import { nimGame } from './nim/rules';
 
 export const DEFAULT_GAME_REGISTRY: GameRegistry = createGameRegistry();
 
@@ -91,6 +97,12 @@ registerGame(DEFAULT_GAME_REGISTRY, 'set', setGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'uno', unoGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'exploding-kittens', explodingKittensGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'cards-against-humanity', cardsAgainstHumanityGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'connect-four', connectFourGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'connect-four-way', connectFourWayGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'tic-tac-toe', ticTacToeGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'triple-tac', tripleTacGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'dots-and-boxes', dotsAndBoxesGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'nim', nimGame);
 
 export {
   truthOrDareGame,
@@ -141,4 +153,10 @@ export {
   isPlayableUnoCard,
   explodingKittensGame,
   cardsAgainstHumanityGame,
+  connectFourGame,
+  connectFourWayGame,
+  ticTacToeGame,
+  tripleTacGame,
+  dotsAndBoxesGame,
+  nimGame,
 };
