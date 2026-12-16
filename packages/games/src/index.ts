@@ -29,6 +29,11 @@ import { rajaChorSipahiGame } from './raja-chor-sipahi/rules';
 import { splitOrStealGame } from './split-or-steal/rules';
 import { handCricketGame } from './hand-cricket/rules';
 import { mafiaGame } from './mafia/rules';
+import { warGame } from './war/rules';
+import { memoryMatchGame } from './memory-match/rules';
+import { crazyEightsGame, isPlayableCrazyEight } from './crazy-eights/rules';
+import { cheatGame } from './cheat/rules';
+import { kingsCupGame } from './kings-cup/rules';
 
 export const DEFAULT_GAME_REGISTRY: GameRegistry = createGameRegistry();
 
@@ -54,6 +59,11 @@ registerGame(DEFAULT_GAME_REGISTRY, 'raja-chor-sipahi', rajaChorSipahiGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'split-or-steal', splitOrStealGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'hand-cricket', handCricketGame);
 registerGame(DEFAULT_GAME_REGISTRY, 'mafia', mafiaGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'war', warGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'memory-match', memoryMatchGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'crazy-eights', crazyEightsGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'cheat', cheatGame);
+registerGame(DEFAULT_GAME_REGISTRY, 'kings-cup', kingsCupGame);
 
 export {
   truthOrDareGame,
@@ -78,4 +88,10 @@ export {
   splitOrStealGame,
   handCricketGame,
   mafiaGame,
+  warGame,
+  memoryMatchGame,
+  crazyEightsGame,
+  isPlayableCrazyEight,
+  cheatGame,
+  kingsCupGame,
 };

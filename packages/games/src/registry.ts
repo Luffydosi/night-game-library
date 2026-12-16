@@ -126,7 +126,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'cheat',
@@ -136,7 +136,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'hearts',
@@ -156,7 +156,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'set',
@@ -177,7 +177,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 2,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 2,
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'rummy',
@@ -1203,7 +1203,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'hot-takes',

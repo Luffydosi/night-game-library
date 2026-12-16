@@ -30,6 +30,11 @@ import { RajaChorSipahiView } from './raja-chor-sipahi/view';
 import { SplitOrStealView } from './split-or-steal/view';
 import { HandCricketView } from './hand-cricket/view';
 import { MafiaView } from './mafia/view';
+import { WarView } from './war/view';
+import { MemoryMatchView } from './memory-match/view';
+import { CrazyEightsView } from './crazy-eights/view';
+import { CheatView } from './cheat/view';
+import { KingsCupView } from './kings-cup/view';
 
 export const GAME_VIEW_REGISTRY: Map<string, ComponentType<GameViewProps>> = new Map();
 
@@ -55,3 +60,8 @@ GAME_VIEW_REGISTRY.set('raja-chor-sipahi', RajaChorSipahiView);
 GAME_VIEW_REGISTRY.set('split-or-steal', SplitOrStealView);
 GAME_VIEW_REGISTRY.set('hand-cricket', HandCricketView);
 GAME_VIEW_REGISTRY.set('mafia', MafiaView);
+GAME_VIEW_REGISTRY.set('war', WarView);
+GAME_VIEW_REGISTRY.set('memory-match', MemoryMatchView);
+GAME_VIEW_REGISTRY.set('crazy-eights', CrazyEightsView);
+GAME_VIEW_REGISTRY.set('cheat', CheatView);
+GAME_VIEW_REGISTRY.set('kings-cup', KingsCupView);
