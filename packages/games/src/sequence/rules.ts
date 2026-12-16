@@ -126,7 +126,12 @@ export const sequenceGame: Game<SequenceState, SequenceMove, Record<string, neve
     const card = hand[move.cardIndex]!;
 
     if (move.type === 'discard_dead') {
-      if (isTwoEyedJack(card) || isOneEyedJack(card)) return 'Jacks are never dead';
+      if (isTwoEyedJack(card)) return 'Two-eyed Jacks are never dead';
+      if (isOneEyedJack(card)) {
+        const hasOpp = state.chips.some((c) => c !== null && c !== state.turnIndex);
+        if (hasOpp) return 'One-eyed Jack can remove an opponent chip';
+        return null;
+      }
       const hasEmpty = SEQUENCE_BOARD.some((b, idx) => b === card && state.chips[idx] === null);
       if (hasEmpty) return 'Card is not dead';
       return null;
@@ -173,8 +178,13 @@ export const sequenceGame: Game<SequenceState, SequenceMove, Record<string, neve
       return { ...state, chips, hands, deck, winnerIndex: state.turnIndex, done: true };
     }
 
-    if (hands.every((h) => h.length === 0)) {
+    if (hands.every((h) => h.length === 0) || chips.every((c, idx) => c !== null || SEQUENCE_BOARD[idx] === 'FREE')) {
       return { ...state, chips, hands, deck, winnerIndex: state.turnIndex, done: true };
+    }
+
+    let nextTurn = (state.turnIndex + 1) % state.players.length;
+    while (hands[nextTurn]!.length === 0) {
+      nextTurn = (nextTurn + 1) % state.players.length;
     }
 
     return {
@@ -182,7 +192,7 @@ export const sequenceGame: Game<SequenceState, SequenceMove, Record<string, neve
       chips,
       hands,
       deck,
-      turnIndex: (state.turnIndex + 1) % state.players.length,
+      turnIndex: nextTurn,
     };
   },
 

@@ -24,26 +24,62 @@ export function DominoesView({ view, userId, onSendMove }: GameViewProps) {
   );
 
   return (
-    <div className="flex flex-col items-center gap-3 p-2 text-slate-100">
-      <div className="text-xs text-slate-300">
+    <div
+      style={{
+        width: '100%',
+        height: '100%',
+        minHeight: 0,
+        display: 'flex',
+        flexDirection: 'column',
+        alignItems: 'center',
+        justifyContent: 'center',
+        gap: '0.65rem',
+        overflowY: 'auto',
+        padding: '0.25rem',
+      }}
+    >
+      <div style={{ fontSize: 'var(--text-xs)', color: 'var(--text-secondary)' }}>
         {v.done
           ? `Winner: ${v.winner}`
           : isMyTurn
             ? `Your turn (Ends: ${v.leftEnd ?? '—'} | ${v.rightEnd ?? '—'})`
             : `Waiting for ${v.currentPlayer}`}
       </div>
-      <div className="flex max-w-md flex-wrap justify-center gap-1 rounded-lg bg-slate-900 p-2">
+      <div
+        style={{
+          display: 'flex',
+          flexWrap: 'wrap',
+          justifyContent: 'center',
+          gap: '0.35rem',
+          maxWidth: '100%',
+          background: 'var(--bg-elevated)',
+          border: '1px solid var(--border-subtle)',
+          borderRadius: 'var(--radius-sm)',
+          padding: '0.5rem',
+        }}
+      >
         {v.chain.length === 0 ? (
-          <span className="text-xs text-slate-500">Empty table</span>
+          <span style={{ fontSize: 'var(--text-xs)', color: 'var(--text-muted)' }}>Empty table</span>
         ) : (
           v.chain.map((t, i) => (
-            <span key={i} className="rounded border border-slate-600 bg-slate-800 px-1.5 py-0.5 text-xs font-mono">
+            <span
+              key={i}
+              style={{
+                borderRadius: 4,
+                border: '1px solid var(--border-strong)',
+                background: 'var(--bg-card)',
+                padding: '0.2rem 0.45rem',
+                fontSize: 'var(--text-xs)',
+                fontFamily: 'monospace',
+                fontWeight: 700,
+              }}
+            >
               {t[0]}|{t[1]}
             </span>
           ))
         )}
       </div>
-      <div className="flex flex-wrap justify-center gap-1.5">
+      <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0.4rem' }}>
         {v.myHand.map((t, idx) => {
           const canLeft = isMyTurn && (v.leftEnd === null || t[0] === v.leftEnd || t[1] === v.leftEnd);
           const canRight = isMyTurn && (v.rightEnd === null || t[0] === v.rightEnd || t[1] === v.rightEnd);
@@ -55,7 +91,6 @@ export function DominoesView({ view, userId, onSendMove }: GameViewProps) {
               onClick={() =>
                 onSendMove({ type: 'play', tileIndex: idx, end: canLeft ? 'left' : 'right' } satisfies DominoesMove)
               }
-              className="rounded border border-amber-500/50 bg-amber-950 px-2.5 py-1 text-xs font-bold disabled:opacity-40"
             >
               {t[0]}|{t[1]}
             </button>
@@ -63,12 +98,12 @@ export function DominoesView({ view, userId, onSendMove }: GameViewProps) {
         })}
       </div>
       {isMyTurn && !canPlayAny && (
-        <div className="flex gap-2">
+        <div style={{ display: 'flex', gap: '0.45rem' }}>
           {v.boneyardCount > 0 ? (
             <button
               type="button"
+              className="btn-primary"
               onClick={() => onSendMove({ type: 'draw' } satisfies DominoesMove)}
-              className="rounded bg-sky-700 px-3 py-1 text-xs font-semibold hover:bg-sky-600"
             >
               Draw ({v.boneyardCount})
             </button>
@@ -76,7 +111,6 @@ export function DominoesView({ view, userId, onSendMove }: GameViewProps) {
             <button
               type="button"
               onClick={() => onSendMove({ type: 'pass' } satisfies DominoesMove)}
-              className="rounded bg-slate-700 px-3 py-1 text-xs font-semibold hover:bg-slate-600"
             >
               Pass
             </button>

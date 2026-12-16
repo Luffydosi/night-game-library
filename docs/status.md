@@ -21,9 +21,9 @@ Precedence order: **`AGENTS.md` > later `docs/game-bible.md` > earlier `docs/gam
 
 - **Total bible entries:** 112
 - **Total playable slugs:** 117
-- **ready:** 56
+- **ready:** 63
 - **beta:** 0
-- **todo:** 61
+- **todo:** 54
 - **Last updated:** 2026-12-16
 
 ---
@@ -39,7 +39,7 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 2 | `tic-tac-toe` | Tic-Tac-Toe | 5 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pass | pass | n/a | pass | pass | pass | `ready` | M4 Batch A unit+sim+21-viewport E2E verified (`phase-c-m4a.spec.ts`) |
 | 2a | `triple-tac` | Triple Tac *(invented variant)* | 14 | `turn` | 3–5 | M4 (c) | pass | pass | n/a | pass | pass | pass | `ready` | M4 Batch A unit+sim+21-viewport E2E verified (`phase-c-m4a.spec.ts`) |
 | 3 | `dots-and-boxes` | Dots and Boxes | 5 | `turn` | 2–5 | M4 (c) | pass | pass | n/a | pass | pass | pass | `ready` | M4 Batch A unit+sim+21-viewport E2E verified (`phase-c-m4a.spec.ts`) |
-| 4 | `chinese-checkers` | Chinese Checkers | 5 | `turn` | 2–5 (native 2,3,4; 5 on star or rotate) | M4 (c) | pending | pending | pending | pending | pending | pending | `ready` | M4-C verified (rules, 1000-match sim, view, E2E pending) |
+| 4 | `chinese-checkers` | Chinese Checkers | 5 | `turn` | 2–5 (native 2,3,4; 5 on star or rotate) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-C verified (rules, 1k sim 2–5p, SVG view, 21-vp E2E `phase-c-m4c.spec.ts`) |
 | 5 | `snakes-and-ladders` | Snakes and Ladders | 5 | `turn` | 2–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4 Batch B unit+sim1000+21-viewport E2E+reconnect verified (`phase-c-m4b.spec.ts`) |
 | 6 | `ludo` | Ludo | 5 | `turn` | 2–4 (winner-stays 5 / 6p board option) | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4 Batch B unit+sim1000+21-viewport E2E verified (`phase-c-m4b.spec.ts`) |
 | 7 | `pig-dice` | Pig Dice | 5 | `turn` | 2–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4 Batch B unit+sim1000+E2E verified (`phase-c-m4b.spec.ts`) |
@@ -85,7 +85,7 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 45 | `uno` | Uno | 12 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D3 complete (unit, 1k sim 2–5p, leak, UI) |
 | 46 | `monopoly` | Monopoly | 12 | `turn` | 2–5 | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
 | 47 | `carrom` | Carrom | 12 | `physics` | 2 or 4 (winner-stays 3/5) | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
-| 48 | `battleship` | Battleship | 12 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `ready` | M4-C verified (rules, 1000-match sim, view, E2E pending) |
+| 48 | `battleship` | Battleship | 12 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-C verified (rules, 1k sim, ship leak check, view, 21-vp E2E `phase-c-m4c.spec.ts`) |
 | 49 | `hand-cricket` | Hand Cricket | 12 | `secret` | 2 active (innings rotation 3–5) | M3 (b) | pass | pass | pass | pass (2p) | pass | pass | `ready` | Toss + 1–6 fingers + chase + RoomDO winner-stays across 5p |
 | 50 | `tambola` | Tambola | 12 | `turn` | 2–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4 Batch B unit+sim1000+E2E verified (`phase-c-m4b.spec.ts`) |
 | 51 | `hangman` | Hangman | 12 | `word` | 2–5 | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
@@ -100,12 +100,12 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 59 | `would-you-rather` | Would You Rather *(Question Cards)* | 12/21 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
 | 60 | `hot-seat` | Hot Seat *(Question Cards)* | 12 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
 | 61 | `fibbage` | Fibbage *(Question Cards)* | 12 | `secret` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
-| 62 | `chess` | Chess | 15 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `ready` | M4-C verified (rules, 1000-match sim, view, E2E pending) |
-| 63 | `draughts` | Draughts | 15 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `ready` | M4-C verified (rules, 1000-match sim, view, E2E pending) |
-| 64 | `othello` | Othello | 15 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `ready` | M4-C verified (rules, 1000-match sim, view, E2E pending) |
-| 65 | `sequence` | Sequence | 15 | `cards` | 2–4 (winner-stays 5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
+| 62 | `chess` | Chess | 15 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-C verified (`chess.js`, 1k sim, view, 21-vp E2E `phase-c-m4c.spec.ts`) |
+| 63 | `draughts` | Draughts | 15 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-C verified (rules, 1k sim, view, 21-vp E2E `phase-c-m4c.spec.ts`) |
+| 64 | `othello` | Othello | 15 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-C verified (rules, 1k sim, view, 21-vp E2E `phase-c-m4c.spec.ts`) |
+| 65 | `sequence` | Sequence | 15 | `cards` | 2–4 (winner-stays 5) | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-D verified (unit, 1k sim 2–4p, hand leak check, SVG view, 21-vp E2E `phase-c-m4d.spec.ts`) |
 | 66 | `scrabble` | Scrabble | 15 | `word` | 2–4 (winner-stays 5) | M5 (d) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M5 (Phase d) |
-| 67 | `dominoes` | Dominoes | 15 | `turn` | 2–4 (winner-stays 5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
+| 67 | `dominoes` | Dominoes | 15 | `turn` | 2–4 (winner-stays 5) | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4-D verified (unit, 1k sim 2–4p, hand leak check, view, 21-vp E2E `phase-c-m4d.spec.ts`) |
 | 68 | `jenga` | Jenga | 15 | `physics` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 69 | `exploding-kittens` | Exploding Kittens | 15 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D3 complete (unit, 1k sim 2–5p, leak, UI) |
 | 70 | `teen-patti` | Teen Patti | 15 | `cards` | 2–5 | M3 (b) | pass | pass | pass | pass | pass | pass | `ready` | Batch M3-D2 complete (unit, 1k sim 2–5p, leak, UI) |
@@ -119,14 +119,14 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 78 | `book-cricket` | Book Cricket | 15 | `turn` | 2–5 | M4 (c) | pass | pass | pass | pass | pass | pass | `ready` | M4 Batch B unit+sim1000+E2E verified (`phase-c-m4b.spec.ts`) |
 | 79 | `air-hockey` | Air Hockey | 15 | `physics` | 2 (winner-stays 3–5) | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 80 | `puzzle-bobble` | Puzzle Bobble | 15 | `physics` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
-| 81 | `backgammon` | Backgammon | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `ready` | M4-C verified (rules, 1000-match sim, view, E2E pending) |
-| 82 | `mancala` | Mancala | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `ready` | M4-C verified (rules, 1000-match sim, view, E2E pending) |
-| 83 | `go` | Go (9×9, 13×13, 19×19) | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `ready` | M4-C verified (rules, 1000-match sim, view, E2E pending) |
-| 84 | `gomoku` | Gomoku | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
-| 85 | `nine-mens-morris` | Nine Men’s Morris | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
-| 86 | `hex` | Hex | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
-| 87 | `quoridor` | Quoridor | 18 | `turn` | 2 or 4 (winner-stays 3/5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
-| 88 | `blokus` | Blokus | 18 | `turn` | 2–4 (winner-stays 5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
+| 81 | `backgammon` | Backgammon | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-C verified (rules, 1k sim, view, 21-vp E2E `phase-c-m4c.spec.ts`) |
+| 82 | `mancala` | Mancala | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-C verified (rules, 1k sim, view, 21-vp E2E `phase-c-m4c.spec.ts`) |
+| 83 | `go` | Go (9×9, 13×13, 19×19) | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-C verified (rules, 1k sim, view, 21-vp E2E `phase-c-m4c.spec.ts`) |
+| 84 | `gomoku` | Gomoku | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-D verified (unit, 1k sim, SVG view, 21-vp E2E & reconnect `phase-c-m4d.spec.ts`) |
+| 85 | `nine-mens-morris` | Nine Men’s Morris | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-D verified (unit, 1k sim, SVG view, 21-vp E2E `phase-c-m4d.spec.ts`) |
+| 86 | `hex` | Hex | 18 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-D verified (unit, 1k sim, SVG view, 21-vp E2E `phase-c-m4d.spec.ts`) |
+| 87 | `quoridor` | Quoridor | 18 | `turn` | 2 or 4 (winner-stays 3/5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-D verified (unit, 1k sim 2/4p, SVG view, 21-vp E2E `phase-c-m4d.spec.ts`) |
+| 88 | `blokus` | Blokus | 18 | `turn` | 2–4 (winner-stays 5) | M4 (c) | pass | pass | pass | n/a | pass | pass | `ready` | M4-D verified (unit, 1k sim 2–4p, SVG view, 21-vp E2E `phase-c-m4d.spec.ts`) |
 | 89 | `ticket-to-ride` | Ticket to Ride | 18 | `turn` | 2–5 | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
 | 90 | `carcassonne` | Carcassonne | 18 | `turn` | 2–5 | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
 | 91 | `splendor` | Splendor | 18 | `turn` | 2–4 (winner-stays 5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
@@ -154,25 +154,4 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 
 ---
 
-## Session Handoff (2026-12-16)
-- **Completed:**
-  - Verified `pnpm typecheck` and `pnpm test:unit` (25 files, 109 tests) pass.
-  - Added and passed `tests/e2e/phase-b-m3d2.spec.ts` (Hearts, Rummy, Teen Patti, Satte Pe Satta, Mendicot — full-match E2E, 21-viewport audit, disconnect/reconnect) and committed (`060655a`).
-  - Created `tests/e2e/phase-b-m3d3.spec.ts` (Set, UNO, Exploding Kittens, Cards Against Humanity).
-- **Exact Next Step:**
-  1. In `tests/e2e/phase-b-m3d3.spec.ts`, replace the brute-force `C(12,3)` click loop for `Set` with an `evaluateAll` DOM reader on `.grid.grid-cols-3 button` that reads the 4 Set attributes from `<svg>` and clicks the exact valid triple, then run `pnpm test:e2e tests/e2e/phase-b-m3d3.spec.ts` and commit.
-  2. Begin **Milestone M4 / Phase (c)** (35 board & dice slugs): write `docs/rules/<slug>.md` for short-rule games, implement rules + SVG/Canvas views, run unit/leak/1,000-match sim/Playwright 21-viewport E2E tests, update `docs/status.md` and `packages/games/src/registry.ts`, and commit after each verified batch.
-
----
-
-## Latest Handoff Summary (2026-12-16)
-- **M3-D3 E2E (`tests/e2e/phase-b-m3d3.spec.ts`)**:
-  - Updated UNO loop in `tests/e2e/phase-b-m3d3.spec.ts` to click `Pass` when `drawnPlayableId` is active, prefer non-wild matching cards, and click `UNO!`.
-  - `Set` passes; `UNO` still did not finish Round 1 within 2000 steps (uncommitted in `tests/e2e/phase-b-m3d3.spec.ts`). `Exploding Kittens` and `Cards Against Humanity` E2E remain unverified in that spec.
-- **M4 / Phase (c) Batch A (Committed in `71dbc06`)**:
-  - Implemented `docs/rules/<slug>.md`, `rules.ts`, `view.tsx`, and registered in `packages/games/src/index.ts` & `packages/games/src/views.ts` for: `connect-four`, `connect-four-way`, `tic-tac-toe`, `triple-tac`, `dots-and-boxes`, `nim`.
-  - `packages/games/src/m4a.test.ts` passes all 6 unit + 1,000-match simulation tests across all supported player counts.
-- **Exact Next Step**:
-  1. Run Playwright 21-viewport E2E + reconnect for M4 Batch A (`connect-four`, `connect-four-way`, `tic-tac-toe`, `triple-tac`, `dots-and-boxes`, `nim`) and promote them to `ready` in `packages/games/src/registry.ts` and `docs/status.md`.
-  2. Fix `tests/e2e/phase-b-m3d3.spec.ts` (debug why `UNO` stays in Round 1 and verify `Exploding Kittens` + `Cards Against Humanity`), then commit.
-  3. Continue M4 / Phase (c) remaining 29 board & dice slugs (`snakes-and-ladders`, `ludo`, `pig-dice`, `liars-dice`, `chinese-checkers`, `catan`, `monopoly`, `battleship`, `tambola`, `chess`, `draughts`, `othello`, `sequence`, `dominoes`, `book-cricket`, `backgammon`, `mancala`, `go`, `gomoku`, `nine-mens-morris`, `hex`, `quoridor`, `blokus`, `ticket-to-ride`, `carcassonne`, `splendor`, `azul`, `cluedo`, `risk`), then M5 / Phase (d) and M6 / Phase (e).
+> See [docs/HANDOFF.md](./HANDOFF.md) for live progress tracking, exact resume steps, verification commands, and known issues.
