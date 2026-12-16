@@ -19,16 +19,16 @@ function runSim<S, M>(
   const players = Array.from({ length: playerCount }, (_, i) => `p${i + 1}`);
   for (let m = 0; m < matches; m++) {
     const rng = createSeededRng(`${game.slug}-${playerCount}-${m}`);
-    let state = game.init(players, rng);
+    let state = game.setup(players, {}, rng);
     let steps = 0;
     let res: GameResult | null = game.result(state);
     while (!res && steps < maxSteps) {
-      const view = game.viewFor(state, players[0]!) as { currentPlayer: string };
+      const view = game.view(state, players[0]!) as { currentPlayer: string };
       const player = view.currentPlayer;
       const move = pickMove(state, player, rng);
       const err = game.validate(state, player, move);
       expect(err).toBeNull();
-      state = game.apply(state, player, move, rng).state;
+      state = game.apply(state, player, move, rng);
       res = game.result(state);
       steps++;
     }
@@ -38,7 +38,7 @@ function runSim<S, M>(
 
 describe('M4 Batch A (connect-four, connect-four-way, tic-tac-toe, triple-tac, dots-and-boxes, nim)', () => {
   it('connect-four: legal/illegal moves, 1000-sim', () => {
-    const s0 = connectFourGame.init(['p1', 'p2'], createSeededRng('cf-1'));
+    const s0 = connectFourGame.setup(['p1', 'p2'], {}, createSeededRng('cf-1'));
     expect(connectFourGame.validate(s0, 'p2', { type: 'drop', col: 0 })).not.toBeNull();
     expect(connectFourGame.validate(s0, 'p1', { type: 'drop', col: 7 })).not.toBeNull();
     expect(connectFourGame.validate(s0, 'p1', { type: 'drop', col: 0 })).toBeNull();
@@ -65,7 +65,7 @@ describe('M4 Batch A (connect-four, connect-four-way, tic-tac-toe, triple-tac, d
   });
 
   it('tic-tac-toe: legal/illegal moves, 1000-sim', () => {
-    const s0 = ticTacToeGame.init(['p1', 'p2'], createSeededRng('ttt-1'));
+    const s0 = ticTacToeGame.setup(['p1', 'p2'], {}, createSeededRng('ttt-1'));
     expect(ticTacToeGame.validate(s0, 'p2', { type: 'mark', cell: 0 })).not.toBeNull();
     expect(ticTacToeGame.validate(s0, 'p1', { type: 'mark', cell: 9 })).not.toBeNull();
 

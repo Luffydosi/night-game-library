@@ -55,7 +55,7 @@ export function createConnectFourGame(
     name,
     minPlayers,
     maxPlayers,
-    init: (players) => ({
+    setup: (players) => ({
       players: [...players],
       rows,
       cols,
@@ -76,34 +76,22 @@ export function createConnectFourGame(
     apply: (state, player, move) => {
       const pIdx = state.players.indexOf(player);
       const board = [...state.board];
-      let placedRow = -1;
       for (let r = state.rows - 1; r >= 0; r--) {
         if (board[r * state.cols + move.col] === null) {
           board[r * state.cols + move.col] = pIdx;
-          placedRow = r;
           break;
         }
       }
-      const events: GameEvent[] = [{ type: 'drop', player, data: { row: placedRow, col: move.col } }];
       if (checkConnect4(board, state.rows, state.cols, pIdx)) {
-        return {
-          state: { ...state, board, winnerIndex: pIdx, done: true },
-          events: [...events, { type: 'win', player }],
-        };
+        return { ...state, board, winnerIndex: pIdx, done: true };
       }
       const isFull = board.every((cell) => cell !== null);
       if (isFull) {
-        return {
-          state: { ...state, board, winnerIndex: null, done: true },
-          events: [...events, { type: 'draw' }],
-        };
+        return { ...state, board, winnerIndex: null, done: true };
       }
-      return {
-        state: { ...state, board, turnIndex: (state.turnIndex + 1) % state.players.length },
-        events,
-      };
+      return { ...state, board, turnIndex: (state.turnIndex + 1) % state.players.length };
     },
-    viewFor: (state) => ({
+    view: (state) => ({
       players: state.players,
       rows: state.rows,
       cols: state.cols,

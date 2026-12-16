@@ -295,6 +295,11 @@ export function LobbyScreen({
                 )}
               </div>
             </div>
+            {room.lastError && (
+              <div role="alert" style={{ color: '#ffb4b4', fontSize: '0.85rem', marginBottom: '0.5rem' }}>
+                {room.lastError}
+              </div>
+            )}
 
             <div
               style={{

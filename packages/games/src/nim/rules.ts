@@ -20,7 +20,7 @@ export const nimGame: Game<NimState, NimMove> = {
   name: 'Nim',
   minPlayers: 2,
   maxPlayers: 5,
-  init: (players) => ({
+  setup: (players) => ({
     players: [...players],
     heaps: [1, 3, 5, 7],
     turnIndex: 0,
@@ -45,19 +45,15 @@ export const nimGame: Game<NimState, NimMove> = {
     const heaps = [...state.heaps];
     heaps[move.heapIndex] = heaps[move.heapIndex]! - move.count;
     const done = heaps.every((h) => h === 0);
-    const events: GameEvent[] = [{ type: 'take', player, data: { ...move } }];
     return {
-      state: {
-        ...state,
-        heaps,
-        winnerIndex: done ? pIdx : null,
-        turnIndex: done ? state.turnIndex : (state.turnIndex + 1) % state.players.length,
-        done,
-      },
-      events,
+      ...state,
+      heaps,
+      winnerIndex: done ? pIdx : null,
+      turnIndex: done ? state.turnIndex : (state.turnIndex + 1) % state.players.length,
+      done,
     };
   },
-  viewFor: (state) => ({
+  view: (state) => ({
     players: state.players,
     heaps: state.heaps,
     currentPlayer: state.players[state.turnIndex],

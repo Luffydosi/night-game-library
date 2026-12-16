@@ -22,7 +22,7 @@ export const dotsAndBoxesGame: Game<DotsAndBoxesState, DotsAndBoxesMove> = {
   name: 'Dots and Boxes',
   minPlayers: 2,
   maxPlayers: 5,
-  init: (players) => ({
+  setup: (players) => ({
     players: [...players],
     hEdges: Array<number | null>(20).fill(null),
     vEdges: Array<number | null>(20).fill(null),
@@ -67,13 +67,9 @@ export const dotsAndBoxesGame: Game<DotsAndBoxesState, DotsAndBoxesMove> = {
     const scores = { ...state.scores, [player]: (state.scores[player] ?? 0) + completed };
     const done = boxes.every((b) => b !== null);
     const nextTurn = completed > 0 && !done ? state.turnIndex : (state.turnIndex + 1) % state.players.length;
-    const events: GameEvent[] = [{ type: 'edge', player, data: { ...move, completed } }];
-    return {
-      state: { ...state, hEdges, vEdges, boxes, scores, turnIndex: nextTurn, done },
-      events,
-    };
+    return { ...state, hEdges, vEdges, boxes, scores, turnIndex: nextTurn, done };
   },
-  viewFor: (state) => ({
+  view: (state) => ({
     players: state.players,
     hEdges: state.hEdges,
     vEdges: state.vEdges,

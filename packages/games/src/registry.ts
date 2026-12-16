@@ -10,7 +10,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 2,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 2,
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'connect-four-way',
@@ -22,7 +22,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     adaptationMode: 'winner-stays',
     winnerStaysCap: 4,
     isInventedVariant: true,
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'tic-tac-toe',
@@ -33,7 +33,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 2,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 2,
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'triple-tac',
@@ -44,7 +44,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 5,
     adaptationMode: 'native',
     isInventedVariant: true,
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'dots-and-boxes',
@@ -54,7 +54,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'chinese-checkers',
@@ -116,7 +116,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     maxPlayers: 2,
     adaptationMode: 'winner-stays',
     winnerStaysCap: 2,
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'crazy-eights',

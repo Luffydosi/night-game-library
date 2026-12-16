@@ -54,7 +54,7 @@ export function createTicTacToeGame(
     name,
     minPlayers,
     maxPlayers,
-    init: (players) => ({
+    setup: (players) => ({
       players: [...players],
       size,
       board: Array<number | null>(size * size).fill(null),
@@ -75,25 +75,15 @@ export function createTicTacToeGame(
       const pIdx = state.players.indexOf(player);
       const board = [...state.board];
       board[move.cell] = pIdx;
-      const events: GameEvent[] = [{ type: 'mark', player, data: { cell: move.cell } }];
       if (checkThreeInRow(board, state.size, pIdx)) {
-        return {
-          state: { ...state, board, winnerIndex: pIdx, done: true },
-          events: [...events, { type: 'win', player }],
-        };
+        return { ...state, board, winnerIndex: pIdx, done: true };
       }
       if (board.every((c) => c !== null)) {
-        return {
-          state: { ...state, board, winnerIndex: null, done: true },
-          events: [...events, { type: 'draw' }],
-        };
+        return { ...state, board, winnerIndex: null, done: true };
       }
-      return {
-        state: { ...state, board, turnIndex: (state.turnIndex + 1) % state.players.length },
-        events,
-      };
+      return { ...state, board, turnIndex: (state.turnIndex + 1) % state.players.length };
     },
-    viewFor: (state) => ({
+    view: (state) => ({
       players: state.players,
       size: state.size,
       board: state.board,
