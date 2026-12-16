@@ -408,4 +408,132 @@ describe('D1 REST routes: cards, custom-games, capsules, memory-album, leaderboa
     });
     expect(repRes.status).toBe(201);
   });
+
+  it('enforces security & noindex headers, redacts error logs, supports logout-all, quota & full DB restore', async () => {
+    const { u1, c1, c2 } = await setupTwoUsers();
+
+    // 1. HTTP Security & noindex headers
+    const healthRes = await SELF.fetch('https://example.com/api/health');
+    expect(healthRes.headers.get('X-Robots-Tag')).toBe('noindex, nofollow');
+    expect(healthRes.headers.get('X-Content-Type-Options')).toBe('nosniff');
+    expect(healthRes.headers.get('X-Frame-Options')).toBe('DENY');
+    expect(healthRes.headers.get('Referrer-Policy')).toBe('no-referrer');
+    expect(healthRes.headers.get('Content-Security-Policy')).toContain("default-src 'self'");
+
+    // 2. Sanitized report telemetry (never stores raw personal chat or answers)
+    const repRes = await SELF.fetch('https://example.com/api/reports', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Cookie: c1 },
+      body: JSON.stringify({
+        game: 'truth-or-dare',
+        note: 'Layout check',
+        clientVersion: '1.0.0',
+        viewport: { width: 390, height: 844 },
+        extraLog: {
+          seq: 4,
+          device: { platform: 'iPhone', touch: true },
+          recentLog: [
+            { ts: 100, kind: 'chat_message', detail: 'SECRET PRIVATE CHAT TEXT' },
+            { ts: 101, kind: 'move_sent', detail: 'answer=secret-answer-here' },
+          ],
+        },
+      }),
+    });
+    expect(repRes.status).toBe(201);
+    const { id: repId } = (await repRes.json()) as { id: string };
+    const repRow = await env.DB.prepare(
+      'SELECT match_log_json FROM problem_reports WHERE id = ?'
+    )
+      .bind(repId)
+      .first<{ match_log_json: string }>();
+    expect(repRow?.match_log_json).not.toContain('SECRET PRIVATE CHAT TEXT');
+    expect(repRow?.match_log_json).not.toContain('secret-answer-here');
+    expect(repRow?.match_log_json).toContain('[redacted]');
+    expect(repRow?.match_log_json).toContain('truth-or-dare');
+
+    // 3. Quota endpoint check
+    const quotaRes = await SELF.fetch('https://example.com/api/admin/quota', {
+      headers: { Cookie: c1 },
+    });
+    expect(quotaRes.status).toBe(200);
+    const quotaData = (await quotaRes.json()) as {
+      requestsToday: number;
+      dailyLimit: number;
+      nearLimit: boolean;
+    };
+    expect(quotaData.dailyLimit).toBe(90000);
+    expect(quotaData.nearLimit).toBe(false);
+
+    // 4. DB Export -> Clear Data -> Restore -> Verify recovery
+    await env.DB.prepare(
+      `INSERT INTO custom_games (id, name, rules_text, settings_json, author_id, created_at, updated_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?)`
+    )
+      .bind('cg-backup', 'Backup Card Game', 'Draw two and pass', '{}', u1.id, 1000, 1000)
+      .run();
+    await env.DB.prepare(
+      `INSERT INTO matches (id, game, settings_json, scores_json, night_points_json, played_at)
+       VALUES (?, ?, ?, ?, ?, ?)`
+    )
+      .bind('m-backup', 'chess', '{}', JSON.stringify({ [u1.id]: 1 }), JSON.stringify({ [u1.id]: 2 }), 2000)
+      .run();
+
+    const exportRes = await SELF.fetch('https://example.com/api/admin/export', {
+      headers: { Cookie: c1 },
+    });
+    expect(exportRes.status).toBe(200);
+    const backupJson = await exportRes.json();
+
+    // Wipe dynamic non-user tables cleanly inside test DB
+    await env.DB.batch([
+      env.DB.prepare('DELETE FROM problem_reports'),
+      env.DB.prepare('DELETE FROM custom_games'),
+      env.DB.prepare('DELETE FROM matches'),
+    ]);
+    const goneCheck = await env.DB.prepare('SELECT COUNT(*) AS cnt FROM matches').first<{ cnt: number }>();
+    expect(Number(goneCheck?.cnt ?? 0)).toBe(0);
+
+    const restoreRes = await SELF.fetch('https://example.com/api/admin/restore', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Cookie: c1 },
+      body: JSON.stringify(backupJson),
+    });
+    expect(restoreRes.status).toBe(200);
+    const restoredMatch = await env.DB.prepare('SELECT game FROM matches WHERE id = ?')
+      .bind('m-backup')
+      .first<{ game: string }>();
+    const restoredCustom = await env.DB.prepare('SELECT name FROM custom_games WHERE id = ?')
+      .bind('cg-backup')
+      .first<{ name: string }>();
+    expect(restoredMatch?.game).toBe('chess');
+    expect(restoredCustom?.name).toBe('Backup Card Game');
+
+    // 5. Logout from all devices revokes multiple sessions for same user
+    const login2 = await SELF.fetch('https://example.com/api/auth/login', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        username: 'host1',
+        passphrase: 'alpha bravo charlie delta',
+        deviceName: 'Phone 2',
+      }),
+    });
+    expect(login2.status).toBe(200);
+    const c1SecondDevice = cookieFrom(login2);
+
+    const logoutAll = await SELF.fetch('https://example.com/api/auth/logout-all', {
+      method: 'POST',
+      headers: { Cookie: c1 },
+    });
+    expect(logoutAll.status).toBe(200);
+
+    const meOld = await SELF.fetch('https://example.com/api/auth/me', { headers: { Cookie: c1 } });
+    const meSecond = await SELF.fetch('https://example.com/api/auth/me', { headers: { Cookie: c1SecondDevice } });
+    expect(meOld.status).toBe(401);
+    expect(meSecond.status).toBe(401);
+
+    // Other user c2 stays logged in cleanly
+    const meC2 = await SELF.fetch('https://example.com/api/auth/me', { headers: { Cookie: c2 } });
+    expect(meC2.status).toBe(200);
+  });
 });

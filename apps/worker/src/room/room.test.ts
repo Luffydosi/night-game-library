@@ -822,4 +822,92 @@ describe('RoomDO WebSocket Hibernation, Devices, Alarms, Question Cards, Ring Bu
     ws2.ws.close();
     ws1After.ws.close();
   });
+
+  it('rejects cross-origin WS upgrades, enforces 64 KiB WS size limit, supports match pause/abort, and preserves turn match across DO eviction', async () => {
+    registerTestGames();
+    const players = await setupPlayers(2);
+    const [p1, p2] = players;
+
+    // 1. Cross-origin /ws upgrade rejected with 403
+    const badOriginRes = await SELF.fetch('https://example.com/ws', {
+      headers: {
+        Cookie: p1!.cookie,
+        Origin: 'https://evil-attacker.example',
+        Upgrade: 'websocket',
+      },
+    });
+    expect(badOriginRes.status).toBe(403);
+
+    const ws1 = await connectWs(p1!.cookie, 'P1');
+    const ws2 = await connectWs(p2!.cookie, 'P2');
+    ws1.ws.send(JSON.stringify({ type: 'hello', clientVersion: SERVER_PROTOCOL_VERSION, deviceId: 'o1' }));
+    ws2.ws.send(JSON.stringify({ type: 'hello', clientVersion: SERVER_PROTOCOL_VERSION, deviceId: 'o2' }));
+    await ws1.waitFor((m) => m.type === 'sync');
+    await ws2.waitFor((m) => m.type === 'sync');
+
+    // 2. Oversized WebSocket payload (> 64 KiB) rejected cleanly
+    const bigPayload = JSON.stringify({ type: 'chat', kind: 'text', body: 'x'.repeat(70_000) });
+    ws1.ws.send(bigPayload);
+    const tooLargeErr = await ws1.waitFor<{ type: string; code: string }>(
+      (m) => m.type === 'error' && m.code === 'PAYLOAD_TOO_LARGE'
+    );
+    expect(tooLargeErr.code).toBe('PAYLOAD_TOO_LARGE');
+
+    // 3. Turn match: Pause freezes deadline & blocks moves; Resume restores deadline & allows moves; DO eviction preserves turn state
+    ws1.ws.send(JSON.stringify({ type: 'lobby_start_match', game: 'tic-tac-toe' }));
+    const startUpdate = await ws1.waitFor<{ type: string; matchId: string; seq: number }>(
+      (m) => m.type === 'state_update'
+    );
+    expect(startUpdate.matchId).toBeTruthy();
+
+    ws1.ws.send(JSON.stringify({ type: 'match_pause', paused: true }));
+    const pausedEvt = await ws1.waitFor<{ type: string; paused: boolean; turnDeadline: number | null }>(
+      (m) => m.type === 'match_paused' && m.paused === true
+    );
+    expect(pausedEvt.turnDeadline).toBeNull();
+
+    // Move while paused rejected with MATCH_PAUSED
+    ws1.ws.send(JSON.stringify({ type: 'move', moveId: 'm-paused', seq: 1, move: { type: 'step' } }));
+    const rej = await ws1.waitFor<{ type: string; reason: string }>(
+      (m) => m.type === 'move_rejected' && m.reason === 'MATCH_PAUSED'
+    );
+    expect(rej.reason).toBe('MATCH_PAUSED');
+
+    // Resume restores turnDeadline and lets move succeed
+    ws1.ws.send(JSON.stringify({ type: 'match_pause', paused: false }));
+    const resumedEvt = await ws1.waitFor<{ type: string; paused: boolean; turnDeadline: number | null }>(
+      (m) => m.type === 'match_paused' && m.paused === false
+    );
+    expect(resumedEvt.turnDeadline).not.toBeNull();
+
+    ws1.ws.send(JSON.stringify({ type: 'move', moveId: 'm-step-1', seq: 1, move: { type: 'step' } }));
+    const step1 = await ws2.waitFor<{ type: string; seq: number; view: { moves: number } }>(
+      (m) => m.type === 'state_update' && m.seq === 1
+    );
+    expect(step1.view.moves).toBe(1);
+
+    // 4. Evict DO during active turn match -> turn state persists cleanly from SQLite on reconnect
+    ws1.ws.close();
+    ws2.ws.close();
+    await new Promise((r) => setTimeout(r, 80));
+    const stub = env.ROOM.get(env.ROOM.idFromName('main-room'));
+    await evictDurableObject(stub);
+
+    const ws2Re = await connectWs(p2!.cookie, 'P2-re');
+    ws2Re.ws.send(JSON.stringify({ type: 'hello', clientVersion: SERVER_PROTOCOL_VERSION, deviceId: 'o2-re' }));
+    const resync = await ws2Re.waitFor<{ type: string; matchId: string | null; seq: number; view: { moves: number } }>(
+      (m) => m.type === 'sync'
+    );
+    expect(resync.matchId).toBe(startUpdate.matchId);
+    expect(resync.seq).toBe(1);
+    expect(resync.view.moves).toBe(1);
+
+    // 5. match_abort cleanly ends match and returns to lobby state
+    ws2Re.ws.send(JSON.stringify({ type: 'match_abort' }));
+    const ended = await ws2Re.waitFor<{ type: string; matchId: string }>(
+      (m) => m.type === 'match_ended' && m.matchId === startUpdate.matchId
+    );
+    expect(ended.matchId).toBe(startUpdate.matchId);
+    ws2Re.ws.close();
+  });
 });

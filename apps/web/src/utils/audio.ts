@@ -117,8 +117,14 @@ function noiseBurst(ctx: AudioContext, duration: number, gainPeak = 0.09): void 
 
 export function playSfx(kind: SfxKind): void {
   if (!soundEnabled) return;
-  const ctx = getAudioContext();
-  if (!ctx) return;
+  queueMicrotask(() => {
+    const ctx = getAudioContext();
+    if (!ctx) return;
+    playSfxWithCtx(ctx, kind);
+  });
+}
+
+function playSfxWithCtx(ctx: AudioContext, kind: SfxKind): void {
 
   switch (kind) {
     case 'tap':
@@ -202,4 +208,9 @@ export function installAudioBridge(): void {
     isVibrationEnabled: () => vibrationEnabled,
   };
   (globalThis as { __nglAudio?: NglAudioBridge }).__nglAudio = bridge;
+  const warm = () => {
+    if (soundEnabled) getAudioContext();
+    window.removeEventListener('pointerdown', warm);
+  };
+  window.addEventListener('pointerdown', warm, { once: true, passive: true });
 }
