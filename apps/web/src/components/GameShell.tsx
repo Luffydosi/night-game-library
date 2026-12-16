@@ -241,9 +241,12 @@ export function GameShell({
             className="card"
             style={{
               width: '100%',
+              flexShrink: 0,
               marginBottom: '0.5rem',
               borderColor: 'var(--accent-primary)',
               background: 'var(--bg-elevated)',
+              position: 'relative',
+              zIndex: 2,
             }}
           >
             <div style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem' }}>
@@ -265,6 +268,18 @@ export function GameShell({
                 />
               ))}
             </div>
+            {onLeaveToLobby && (
+              <div style={{ marginTop: '0.6rem', display: 'flex', justifyContent: 'flex-end' }}>
+                <button
+                  type="button"
+                  className="btn-primary"
+                  style={{ minHeight: '44px' }}
+                  onClick={onLeaveToLobby}
+                >
+                  Back to Lobby
+                </button>
+              </div>
+            )}
           </div>
         )}
 
@@ -272,13 +287,13 @@ export function GameShell({
           style={{
             flex: '1 1 auto',
             width: '100%',
-            height: '100%',
             minHeight: 0,
             minWidth: 0,
             display: 'flex',
             flexDirection: 'column',
             alignItems: 'center',
-            justifyContent: 'center',
+            justifyContent: room.matchEnded ? 'flex-start' : 'center',
+            overflowY: 'auto',
           }}
         >
           {children}

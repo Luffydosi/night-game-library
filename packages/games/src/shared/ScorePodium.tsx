@@ -1,8 +1,47 @@
 import React from 'react';
+import type { LobbyPublicState } from '@ngl/engines';
+
+export function buildNameMap(lobby: LobbyPublicState | null | undefined): Record<string, string> {
+  const map: Record<string, string> = {};
+  if (!lobby) return map;
+  for (const p of lobby.players) {
+    map[p.userId] = p.displayName || p.username || p.userId;
+  }
+  return map;
+}
+
+export function playerLabel(
+  namesOrLobby: Record<string, string> | LobbyPublicState | null | undefined,
+  userId: string | null | undefined
+): string {
+  if (!userId) return 'Player';
+  if (!namesOrLobby) return userId;
+  if ('players' in namesOrLobby && Array.isArray(namesOrLobby.players)) {
+    const found = namesOrLobby.players.find((p) => p.userId === userId);
+    return found?.displayName || found?.username || userId;
+  }
+  return (namesOrLobby as Record<string, string>)[userId] || userId;
+}
+
+export function formatOutcomeWithNames(
+  lobby: LobbyPublicState | null | undefined,
+  text: string | null | undefined
+): string | undefined {
+  if (!text) return undefined;
+  if (!lobby) return text;
+  let out = text;
+  for (const p of lobby.players) {
+    if (p.userId && out.includes(p.userId)) {
+      out = out.split(p.userId).join(p.displayName || p.username || p.userId);
+    }
+  }
+  return out;
+}
 
 export interface ScorePodiumProps {
   players: string[];
   scores: Record<string, number>;
+  lobby?: LobbyPublicState | null;
   activePlayerId?: string | null;
   highlightMap?: Record<string, string>;
   winnerId?: string | null;
@@ -11,10 +50,12 @@ export interface ScorePodiumProps {
 export function ScorePodium({
   players,
   scores,
+  lobby,
   activePlayerId,
   highlightMap,
   winnerId,
 }: ScorePodiumProps): React.ReactElement {
+  const names = buildNameMap(lobby);
   return (
     <div
       style={{
@@ -30,6 +71,7 @@ export function ScorePodium({
         const isActive = activePlayerId === p;
         const isWinner = winnerId === p;
         const badge = highlightMap?.[p];
+        const label = names[p] ?? p;
         return (
           <div
             key={p}
@@ -56,7 +98,7 @@ export function ScorePodium({
             }}
           >
             <span style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', maxWidth: '110px' }}>
-              {p}
+              {label}
             </span>
             <span style={{ color: isWinner ? '#6ee7b7' : '#fbbf24' }}>{scores[p] ?? 0}</span>
             {badge && (

@@ -669,4 +669,22 @@ export class RoomWsClient {
   clearError(): void {
     this.setState((prev) => ({ ...prev, lastError: null }));
   }
+
+  leaveEndedMatch(): void {
+    this.setState((prev) => {
+      if (!prev.matchEnded) return prev;
+      return {
+        ...prev,
+        matchId: null,
+        game: null,
+        view: null,
+        seq: 0,
+        turnDeadline: null,
+        undoProposal: null,
+        skipProposal: null,
+        matchEnded: null,
+        movePending: false,
+      };
+    });
+  }
 }

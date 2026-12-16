@@ -276,6 +276,7 @@ export function App() {
           onVoteSkip={(accept) => client.voteSkip(accept)}
           onProposeUndo={() => client.proposeUndo()}
           onVoteUndo={(accept) => client.voteUndo(accept)}
+          onLeaveToLobby={() => client.leaveEndedMatch()}
         >
           <ActiveGameView
             game={room.game}

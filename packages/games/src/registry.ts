@@ -414,7 +414,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'never-have-i-ever',
@@ -424,7 +424,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'most-likely-to',
@@ -434,7 +434,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'how-well-do-you-know-me',
@@ -662,7 +662,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'hot-seat',
@@ -672,7 +672,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'fibbage',
@@ -1143,7 +1143,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'this-or-that',
@@ -1153,7 +1153,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'paranoia',
@@ -1163,7 +1163,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 3,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'cards-against-humanity',
@@ -1193,7 +1193,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
   {
     slug: 'kings-cup',
@@ -1213,7 +1213,7 @@ export const GAME_CATALOG: readonly GameMetadata[] = [
     minPlayers: 2,
     maxPlayers: 5,
     adaptationMode: 'native',
-    status: 'todo',
+    status: 'ready',
   },
 ];
 

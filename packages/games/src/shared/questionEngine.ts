@@ -4,7 +4,6 @@ import {
   drawQuestionCard,
   resolveEffectiveModeAndLevel,
   type CardKind,
-  type LowCardWarning,
   type QuestionCard,
   type QuestionFilter,
   type QuestionPlayer,
@@ -72,17 +71,40 @@ export function resolveQuestionConfig(
 
   const rawBank =
     Array.isArray(settings?.questionBank) && settings.questionBank.length > 0
-      ? settings.questionBank.filter((c) => c.game === game)
+      ? settings.questionBank.filter(
+          (c) => c.game === game || (game === 'spin-the-bottle' && c.game === 'truth-or-dare')
+        )
       : fallbackCards;
 
   const seenByUser = settings?.seenByUser ?? {};
   const initialSeen = collectSeenCardIds(game, playerIds[0] ?? null, playerIds, seenByUser);
+  const fullBank = rawBank.length > 0 ? rawBank : fallbackCards;
+  // Keep state compact (~5KB max) while preserving veg/nonveg, truth/dare, and active/reserve balance
+  let bank: QuestionCard[];
+  if (fullBank.length <= 64) {
+    bank = fullBank;
+  } else {
+    const bucketCounts = new Map<string, number>();
+    bank = [];
+    for (const c of fullBank) {
+      if (rawLevel !== 'mixed' && c.level !== resolved.effectiveLevel) continue;
+      if (resolved.effectiveMode === 'veg' && c.mode !== 'veg') continue;
+      const key = `${c.level}|${c.mode}|${c.kind}|${c.isReserve ? 'r' : 'a'}`;
+      const count = bucketCounts.get(key) ?? 0;
+      const limit = c.isReserve ? 6 : 16;
+      if (count < limit && bank.length < 64) {
+        bucketCounts.set(key, count + 1);
+        bank.push(c);
+      }
+    }
+    if (bank.length === 0) bank = fullBank.slice(0, 48);
+  }
   return {
     level: rawLevel,
     mode: rawMode,
     effectiveLevel: rawLevel === 'mixed' ? 'mixed' : resolved.effectiveLevel,
     effectiveMode: resolved.effectiveMode,
-    bank: rawBank.length > 0 ? rawBank : fallbackCards,
+    bank,
     seenByUser,
     seenCardIds: Array.from(initialSeen),
     questionPlayers,
@@ -107,7 +129,7 @@ export function drawNextQuestion(args: {
   seenCardIds: string[];
   effectiveLevel: QuestionLevel;
   effectiveMode: QuestionMode;
-  lowCardWarning: LowCardWarning | null;
+  lowCardWarning: string | null;
 } {
   const {
     game,
@@ -129,8 +151,11 @@ export function drawNextQuestion(args: {
       ? (['easy', 'medium', 'hard'] as const)[rng.int(3)] ?? 'medium'
       : level;
 
+  const filterGame =
+    game === 'spin-the-bottle' && bank[0]?.game === 'truth-or-dare' ? 'truth-or-dare' : game;
+
   const filter: QuestionFilter = {
-    game,
+    game: filterGame,
     level: chosenLevel,
     mode,
     kind,
@@ -142,6 +167,9 @@ export function drawNextQuestion(args: {
   }
 
   const draw = drawQuestionCard(bank, filter, questionPlayers, mergedSeen, rng);
+  const warningMsg = draw.lowCardWarning
+    ? `Low cards (${draw.lowCardWarning.remaining} left in ${draw.lowCardWarning.level}/${draw.lowCardWarning.mode})`
+    : null;
   if (draw.card) {
     return {
       card: draw.card,
@@ -150,7 +178,7 @@ export function drawNextQuestion(args: {
         : [...seenCardIds, draw.card.id],
       effectiveLevel: draw.effectiveLevel,
       effectiveMode: draw.effectiveMode,
-      lowCardWarning: draw.lowCardWarning,
+      lowCardWarning: warningMsg,
     };
   }
 
@@ -170,6 +198,6 @@ export function drawNextQuestion(args: {
     seenCardIds: seenCardIds.includes(card.id) ? seenCardIds : [...seenCardIds, card.id],
     effectiveLevel: draw.effectiveLevel,
     effectiveMode: draw.effectiveMode,
-    lowCardWarning: draw.lowCardWarning,
+    lowCardWarning: warningMsg,
   };
 }

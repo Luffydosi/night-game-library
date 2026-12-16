@@ -21,9 +21,9 @@ Precedence order: **`AGENTS.md` > later `docs/game-bible.md` > earlier `docs/gam
 
 - **Total bible entries:** 112
 - **Total playable slugs:** 117
-- **ready:** 0
+- **ready:** 10
 - **beta:** 0
-- **todo:** 117
+- **todo:** 107
 - **Last updated:** 2026-12-16
 
 ---
@@ -73,9 +73,9 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 33a | `three-sided-pong` | Three-sided Pong *(invented variant)* | 8 | `live` | 3 (winner-stays 4–5) | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 34 | `tank-trouble` | Tank Trouble | 8 | `physics` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 35 | `slither-io` | Slither.io | 8 | `live` | 2–5 (+ arena AI snakes) | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
-| 36 | `truth-or-dare` | Truth or Dare *(Question Cards)* | 9 | `prompts` | 2–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
-| 37 | `never-have-i-ever` | Never Have I Ever *(Question Cards)* | 9 | `prompts` | 2–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
-| 38 | `most-likely-to` | Most Likely To *(Question Cards)* | 9 | `prompts` | 2–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
+| 36 | `truth-or-dare` | Truth or Dare *(Question Cards)* | 9 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
+| 37 | `never-have-i-ever` | Never Have I Ever *(Question Cards)* | 9 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
+| 38 | `most-likely-to` | Most Likely To *(Question Cards)* | 9 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
 | 39 | `how-well-do-you-know-me` | How Well Do You Know Me *(Question Cards)* | 9 | `secret` | 2–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
 | 40 | `two-truths-one-lie` | Two Truths, One Lie *(Question Cards)* | 9 | `secret` | 2–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
 | 41 | `compliment-roulette` | ★ Compliment Roulette | 9 | `prompts` | 2–5 | M3 (b) | Sec 22 | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
@@ -97,8 +97,8 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 56 | `asteroids` | Asteroids | 12 | `live` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 57 | `bomberman` | Bomberman | 12 | `live` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 58 | `zombie-last-stand` | ★ Zombie Last Stand | 12 | `live` | 2–5 (co-op) | M6 (e) | Sec 22 | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
-| 59 | `would-you-rather` | Would You Rather *(Question Cards)* | 12/21 | `prompts` | 2–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
-| 60 | `hot-seat` | Hot Seat *(Question Cards)* | 12 | `prompts` | 2–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
+| 59 | `would-you-rather` | Would You Rather *(Question Cards)* | 12/21 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
+| 60 | `hot-seat` | Hot Seat *(Question Cards)* | 12 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
 | 61 | `fibbage` | Fibbage *(Question Cards)* | 12 | `secret` | 2–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
 | 62 | `chess` | Chess | 15 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
 | 63 | `draughts` | Draughts | 15 | `turn` | 2 (winner-stays 3–5) | M4 (c) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M4 (Phase c) |
@@ -143,11 +143,11 @@ Promotion rule: a game becomes `ready` **only** when `RulesDoc` (if `yes`), `Uni
 | 102 | `tetris` | Tetris | 18 | `live` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 103 | `agar-io` | Agar.io | 18 | `live` | 2–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
 | 104 | `among-us` | Among Us | 18 | `live` | 4–5 | M6 (e) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M6 (Phase e) |
-| 105 | `yes-or-no` | Yes or No *(Question Cards)* | 21 | `prompts` | 2–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
-| 106 | `this-or-that` | This or That *(Question Cards)* | 21 | `prompts` | 2–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
-| 107 | `paranoia` | Paranoia *(Question Cards)* | 21 | `prompts` | 3–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
+| 105 | `yes-or-no` | Yes or No *(Question Cards)* | 21 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
+| 106 | `this-or-that` | This or That *(Question Cards)* | 21 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
+| 107 | `paranoia` | Paranoia *(Question Cards)* | 21 | `prompts` | 3–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
 | 108 | `cards-against-humanity` | Cards Against Humanity | 21 | `cards` | 3–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
 | 109 | `heads-up` | Heads Up! *(Question Cards)* | 21 | `prompts` | 2–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
-| 110 | `spin-the-bottle` | Spin the Bottle *(uses Truth or Dare)* | 21 | `prompts` | 2–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
+| 110 | `spin-the-bottle` | Spin the Bottle *(uses Truth or Dare)* | 21 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |
 | 111 | `kings-cup` | King’s Cup, without drinks | 21 | `cards` | 2–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
-| 112 | `hot-takes` | Hot Takes *(Question Cards)* | 21 | `prompts` | 2–5 | M3 (b) | pending | pending | pending | pending | pending | pending | `todo` | Scheduled for M3 (Phase b) |
+| 112 | `hot-takes` | Hot Takes *(Question Cards)* | 21 | `prompts` | 2–5 | M3 (b) | yes | pass | pass | pass | pass | pass | `ready` | Passed unit, 4k sim, leak, 21-viewport E2E & reconnect |

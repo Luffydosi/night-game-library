@@ -17,7 +17,7 @@
     "test:leaks": "vitest run --project leaks",
     "test:sim": "vitest run --project sim",
     "test:worker": "vitest run --project worker",
-    "test:e2e": "playwright test"
+    "test:e2e": "node scripts/run-e2e.mjs"
   },
   "dependencies": {
     "chess.js": "^1.4.0",
