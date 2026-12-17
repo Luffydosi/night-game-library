@@ -79,7 +79,7 @@ export function HeartsView({
         roundText={
           v.phase === 'pass'
             ? `Pass 3 ${v.passDirection.toUpperCase()}`
-            : `Trick ${v.trickNumber}/${v.totalTricksInDeal} · ${v.heartsBroken ? '♥ Broken' : '♥ Safe'}`
+            : `Trick ${v.trickNumber}/${v.totalTricksInDeal} · ${v.heartsBroken ? 'Hearts Broken' : 'Hearts Safe'}`
         }
         promptText={
           v.done

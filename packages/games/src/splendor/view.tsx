@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import type { GameViewProps } from '../views';
+import { UiIcon } from '../shared/BoardArt';
 import {
   canAffordSplendorCard,
   GEM_COLORS,
@@ -17,7 +18,7 @@ const GEM_META: Record<TokenColor, { label: string; bg: string; ink: string; sho
   ruby: { label: 'Ruby', bg: '#ef4444', ink: '#ffffff', short: 'R' },
   diamond: { label: 'Diamond', bg: '#f1f5f9', ink: '#0f172a', short: 'W' },
   onyx: { label: 'Onyx', bg: '#334155', ink: '#f8fafc', short: 'B' },
-  gold: { label: 'Gold', bg: '#f59e0b', ink: '#1e1b08', short: '★' },
+  gold: { label: 'Gold', bg: '#f59e0b', ink: '#1e1b08', short: 'Au' },
 };
 
 export function SplendorView({ view, userId, onSendMove }: GameViewProps) {
@@ -124,8 +125,8 @@ export function SplendorView({ view, userId, onSendMove }: GameViewProps) {
       {/* Nobles + Bank */}
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem', alignItems: 'center' }}>
         {v.nobles.map((n) => (
-          <span key={n.id} className="badge" title={n.name}>
-            👑 {n.points}VP ({GEM_COLORS.filter((c) => n.req[c] > 0).map((c) => `${n.req[c]}${GEM_META[c].short}`).join(' ')})
+          <span key={n.id} className="badge" title={n.name} style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
+            <UiIcon name="crown" size={13} /> {n.points}VP ({GEM_COLORS.filter((c) => n.req[c] > 0).map((c) => `${n.req[c]}${GEM_META[c].short}`).join(' ')})
           </span>
         ))}
       </div>
@@ -151,8 +152,8 @@ export function SplendorView({ view, userId, onSendMove }: GameViewProps) {
             </button>
           );
         })}
-        <span className="badge" style={{ background: GEM_META.gold.bg, color: GEM_META.gold.ink }}>
-          ★ {v.bank.gold}
+        <span className="badge" style={{ background: GEM_META.gold.bg, color: GEM_META.gold.ink, display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
+          <UiIcon name="star" size={13} color="#1e1b08" /> {v.bank.gold}
         </span>
         {isMyTurn && totalSelected > 0 && (
           <button type="button" className="btn-primary" onClick={confirmGems}>

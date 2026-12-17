@@ -149,7 +149,7 @@ export function TwoTruthsView({
                 <ActionButton
                   key={i}
                   testId={`ttol-vote-${i}`}
-                  label={v.ownVote === i ? `✓ ${label}` : label}
+                  label={v.ownVote === i ? `Picked: ${label}` : label}
                   variant={isActualLie ? 'danger' : v.ownVote === i ? 'success' : 'secondary'}
                   disabled={v.phase !== 'vote' || isSpeaker || !canAct || movePending || v.ownVote !== null}
                   onClick={() => onSendMove({ type: 'vote_lie', index: i })}

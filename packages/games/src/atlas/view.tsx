@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import type { GameViewProps } from '../viewTypes';
+import { UiIcon } from '../shared/BoardArt';
 import { formatOutcomeWithNames, playerLabel } from '../shared/ScorePodium';
 import type { AtlasCategory, AtlasMove, AtlasViewState } from './rules';
 
@@ -60,7 +61,6 @@ export function AtlasView({
           const isActive = !v.done && v.currentPlayerId === p;
           const isWinner = v.winnerIds?.includes(p) ?? false;
           const eliminated = lives <= 0;
-          const hearts = lives > 0 ? '❤️'.repeat(lives) : '💀';
 
           return (
             <div
@@ -99,7 +99,13 @@ export function AtlasView({
               >
                 {playerLabel(lobby, p)}
               </span>
-              <span style={{ fontSize: '0.78rem' }}>{hearts}</span>
+              <span style={{ display: 'inline-flex', alignItems: 'center', gap: 2 }}>
+                {lives > 0 ? (
+                  Array.from({ length: lives }, (_, idx) => <UiIcon key={idx} name="heart" size={12} />)
+                ) : (
+                  <UiIcon name="skull" size={13} />
+                )}
+              </span>
               <span
                 style={{
                   padding: '0.1rem 0.4rem',
@@ -335,7 +341,7 @@ export function AtlasView({
                 cursor: canPass ? 'pointer' : 'not-allowed',
               }}
             >
-              Pass (-1 ❤️)
+              Pass (-1 life)
             </button>
           </form>
         )}

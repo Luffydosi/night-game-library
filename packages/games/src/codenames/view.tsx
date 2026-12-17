@@ -59,7 +59,7 @@ function getClassicCardPalette(card: CodenamesCardView): {
           strokeWidth: 2,
           text: '#ffffff',
           badgeFill: '#dc2626',
-          badgeText: '✕',
+          badgeText: 'X',
         };
       default:
         return {
@@ -144,7 +144,7 @@ function getDuetCardPalette(
       strokeWidth: 2,
       text: '#ffffff',
       keyDotFill: '#dc2626',
-      keyDotLabel: '✕',
+      keyDotLabel: 'X',
     };
   }
   if (card.greenRevealed) {
@@ -154,7 +154,7 @@ function getDuetCardPalette(
       strokeWidth: 1.75,
       text: '#ffffff',
       keyDotFill: '#15803d',
-      keyDotLabel: '✓',
+      keyDotLabel: 'OK',
     };
   }
 
@@ -175,7 +175,7 @@ function getDuetCardPalette(
       strokeWidth: 2,
       text: '#fef2f2',
       keyDotFill: '#dc2626',
-      keyDotLabel: '✕',
+      keyDotLabel: 'X',
     };
   }
   return {

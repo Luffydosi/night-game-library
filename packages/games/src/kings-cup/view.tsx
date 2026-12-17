@@ -182,7 +182,7 @@ export function KingsCupView({
                     cursor: 'pointer',
                   }}
                 >
-                  {penaltyTarget === p ? `✓ ${playerLabel(lobby, p)}` : `+1 Token: ${playerLabel(lobby, p)}`}
+                  {penaltyTarget === p ? `Selected: ${playerLabel(lobby, p)}` : `+1 Token: ${playerLabel(lobby, p)}`}
                 </button>
               ))}
             </div>

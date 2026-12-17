@@ -84,7 +84,7 @@ export function MostLikelyToView({
                 <ActionButton
                   key={target}
                   testId={`mlt-vote-${target}`}
-                  label={v.ownVote === target ? `✓ ${label}` : label}
+                  label={v.ownVote === target ? `Voted: ${label}` : label}
                   variant={v.ownVote === target ? 'success' : 'primary'}
                   disabled={!canAct || movePending || hasVoted}
                   onClick={() => onSendMove({ type: 'vote', targetId: target })}

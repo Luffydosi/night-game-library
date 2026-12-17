@@ -2,6 +2,7 @@ import React from 'react';
 import { SUITS, type PlayingCard, type Suit } from '@ngl/engines';
 import type { GameViewProps } from '../viewTypes';
 import { isLegalSatteCard, type SuitBounds } from './rules';
+import { SuitIcon } from '../shared/BoardArt';
 import { PlayingCardSvg } from '../shared/CardSvg';
 import { HandRail } from '../shared/HandRail';
 import { ActionButton, PromptStage } from '../shared/PromptStage';
@@ -21,10 +22,10 @@ interface SatteViewData {
 const RANK_BY_VAL = ['', 'A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K'];
 
 const SUIT_META: Record<Suit, { symbol: string; color: string }> = {
-  hearts: { symbol: '♥', color: '#f43f5e' },
-  spades: { symbol: '♠', color: '#cbd5e1' },
-  diamonds: { symbol: '♦', color: '#fb7185' },
-  clubs: { symbol: '♣', color: '#94a3b8' },
+  hearts: { symbol: 'H', color: '#f43f5e' },
+  spades: { symbol: 'S', color: '#cbd5e1' },
+  diamonds: { symbol: 'D', color: '#fb7185' },
+  clubs: { symbol: 'C', color: '#94a3b8' },
 };
 
 export function SattePeSattaView({
@@ -63,7 +64,7 @@ export function SattePeSattaView({
 
       <PromptStage
         title="Satte pe Satta"
-        badge="7♥ Opens"
+        badge="7 Hearts Opens"
         promptText={
           v.done && v.winnerId
             ? `${playerLabel(lobby, v.winnerId)} laid every card and wins!`
@@ -104,7 +105,10 @@ export function SattePeSattaView({
                   color: meta.color,
                 }}
               >
-                <span>{meta.symbol}</span>
+                <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                  <SuitIcon suit={suit} size={14} />
+                  <span style={{ textTransform: 'capitalize', fontSize: '0.72rem' }}>{suit}</span>
+                </span>
                 <span>{b ? `${RANK_BY_VAL[b.low]} — 7 — ${RANK_BY_VAL[b.high]}` : 'Needs 7'}</span>
               </div>
             );

@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import type { GameViewProps } from '../views';
+import { UiIcon } from '../shared/BoardArt';
 import { playerLabel } from '../shared/ScorePodium';
 import type { MinesweeperCellView, MinesweeperMove, MinesweeperRaceViewState } from './rules';
 
@@ -165,17 +166,14 @@ export function MinesweeperRaceView({
             const sum = v.opponents[p];
             const isSelf = p === userId;
             const isWinner = v.winnerId === p;
-            const badge = isWinner
-              ? '👑'
-              : sum?.busted
-                ? '💥'
-                : sum?.forfeited
-                  ? '🏳️'
-                  : '';
+            const badgeName = isWinner ? 'crown' : sum?.busted ? 'explosion' : sum?.forfeited ? 'flag' : null;
             return (
               <span
                 key={p}
                 style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '0.25rem',
                   fontSize: 'var(--text-xs)',
                   padding: '0.15rem 0.45rem',
                   borderRadius: '999px',
@@ -191,7 +189,7 @@ export function MinesweeperRaceView({
                   fontWeight: isSelf ? 700 : 500,
                 }}
               >
-                {playerLabel(lobby, p)}: {sum?.revealedCount ?? 0}/{v.safeTotal} {badge}
+                {playerLabel(lobby, p)}: {sum?.revealedCount ?? 0}/{v.safeTotal} {badgeName && <UiIcon name={badgeName} size={12} />}
               </span>
             );
           })}

@@ -54,9 +54,7 @@ function PrintedJokerCard({
         JKR
       </text>
       <circle cx="50" cy="70" r="22" fill="#f59e0b" />
-      <text x="50" y="76" textAnchor="middle" fontSize="18" fontWeight="900" fill="#ffffff">
-        ★
-      </text>
+      <polygon points="50,53 54.5,64 66,65 57.5,73 59.5,84.5 50,79 40.5,84.5 42.5,73 34,65 45.5,64" fill="#ffffff" />
       <text x="50" y="118" textAnchor="middle" fontSize="13" fontWeight="800" fill="#92400e">
         JOKER
       </text>

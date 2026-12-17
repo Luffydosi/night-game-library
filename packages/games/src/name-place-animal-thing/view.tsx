@@ -185,8 +185,8 @@ export function NpatView({
                   }}
                 >
                   {playerLabel(lobby, p)}: {v.scores[p] ?? 0}
-                  {submitted ? ' ✓' : ''}
-                  {isWinner ? ' ★' : ''}
+                  {submitted ? ' (Done)' : ''}
+                  {isWinner ? ' (Win)' : ''}
                 </span>
               );
             })}

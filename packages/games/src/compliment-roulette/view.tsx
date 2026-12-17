@@ -123,8 +123,8 @@ export function ComplimentRouletteView({
 
         {v.phase === 'thank' && !v.done && (
           <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap' }}>
-            <ActionButton testId="cr-thank" label="💛 Appreciate (+1)" variant="success" disabled={!isTurn} onClick={() => onSendMove({ type: 'thank', reaction: '💛' })} />
-            <ActionButton testId="cr-thank-hug" label="✨ Made My Night" variant="primary" disabled={!isTurn} onClick={() => onSendMove({ type: 'thank', reaction: '✨' })} />
+            <ActionButton testId="cr-thank" label="Appreciate (+1)" variant="success" disabled={!isTurn} onClick={() => onSendMove({ type: 'thank', reaction: 'heart' })} />
+            <ActionButton testId="cr-thank-hug" label="Made My Night" variant="primary" disabled={!isTurn} onClick={() => onSendMove({ type: 'thank', reaction: 'sparkle' })} />
           </div>
         )}
       </PromptStage>

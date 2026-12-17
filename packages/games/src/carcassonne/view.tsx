@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { GameViewProps } from '../views';
+import { getDisplayName } from '../shared/BoardArt';
 import {
   TILE_CATALOG,
   coordKey,
@@ -289,7 +290,7 @@ function formatMeepleLabel(kind: FeatureKind, featureIndex: number, sameKindCoun
   return sameKindCount > 1 ? `${base} #${featureIndex + 1}` : base;
 }
 
-export function CarcassonneView({ view, userId, onSendMove }: GameViewProps) {
+export function CarcassonneView({ view, userId, lobby, onSendMove }: GameViewProps) {
   const v = view as CarcassonneViewState;
   const [selectedRot, setSelectedRot] = useState<Rotation>(0);
 
@@ -390,7 +391,7 @@ export function CarcassonneView({ view, userId, onSendMove }: GameViewProps) {
               ? v.phase === 'place_tile'
                 ? 'Your turn: Place Tile'
                 : 'Your turn: Place Meeple or Skip'
-              : `Waiting for ${v.currentPlayer} (${v.phase === 'place_tile' ? 'tile' : 'meeple'})`}
+              : `Turn: ${getDisplayName(lobby, v.currentPlayer)} (${v.phase === 'place_tile' ? 'tile' : 'meeple'})`}
         </span>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.25rem', alignItems: 'center' }}>
           <span className="badge">Tiles: {v.tilesRemaining}</span>
@@ -404,14 +405,14 @@ export function CarcassonneView({ view, userId, onSendMove }: GameViewProps) {
                 border: p === v.currentPlayer && !v.done ? '2px solid #ffffff' : undefined,
               }}
             >
-              {p}: {v.scores[p] ?? 0}pt ({v.meeplesLeft[p] ?? 0}m)
+              {getDisplayName(lobby, p)}: {v.scores[p] ?? 0}pt ({v.meeplesLeft[p] ?? 0}m)
             </span>
           ))}
         </div>
       </div>
 
       {/* Dynamic SVG Board */}
-      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 90 }}>
+      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 0 }}>
         <svg viewBox={`${vbX} ${vbY} ${vbW} ${vbH}`} role="img" aria-label="Carcassonne Board">
           <rect x={vbX} y={vbY} width={vbW} height={vbH} rx={12} fill="#111927" />
 

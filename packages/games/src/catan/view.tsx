@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import type { GameViewProps } from '../views';
+import { UiIcon } from '../shared/BoardArt';
 import {
   BUILD_COSTS,
   RESOURCES,
@@ -225,9 +226,14 @@ export function CatanView({ view, userId, onSendMove }: GameViewProps) {
             color: 'var(--text-secondary)',
           }}
         >
-          <span style={{ fontWeight: 700, color: 'var(--text-primary)' }}>
+          <span style={{ fontWeight: 700, color: 'var(--text-primary)', display: 'inline-flex', alignItems: 'center', gap: '0.3rem', flexWrap: 'wrap' }}>
             {turnStatusText}
-            {v.lastDice ? ` · 🎲 ${v.lastDice[0] + v.lastDice[1]} (${v.lastDice[0]}+${v.lastDice[1]})` : ''}
+            {v.lastDice ? (
+              <>
+                {' · '}
+                <UiIcon name="dice" size={14} /> {v.lastDice[0] + v.lastDice[1]} ({v.lastDice[0]}+{v.lastDice[1]})
+              </>
+            ) : null}
           </span>
           <span style={{ color: 'var(--accent-primary)' }}>{v.lastAction}</span>
         </div>

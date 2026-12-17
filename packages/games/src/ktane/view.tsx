@@ -426,7 +426,7 @@ function BombModuleCard({
                 }}
               >
                 {idx + 1}. {tone.label}
-                {doneStep ? ' ✓' : ''}
+                {doneStep ? ' [Done]' : ''}
               </span>
             );
           })}

@@ -49,7 +49,7 @@ function bonusTextColor(bonus: ScrabbleBonus | null): string {
 function bonusLabel(bonus: ScrabbleBonus | null): string {
   switch (bonus) {
     case 'CENTER':
-      return '★';
+      return '*';
     case 'TW':
       return 'TW';
     case 'DW':
@@ -531,7 +531,7 @@ export function ScrabbleView({
                   cursor: isMyTurn && canAct ? 'pointer' : 'default',
                 }}
               >
-                <span>{tile.isBlank ? '★' : tile.letter}</span>
+                <span>{tile.isBlank ? '?' : tile.letter}</span>
                 <sub style={{ fontSize: '0.62rem', fontWeight: 700, color: '#78350f' }}>
                   {tile.points}
                 </sub>

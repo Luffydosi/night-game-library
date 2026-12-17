@@ -78,7 +78,7 @@ export function MemoryLaneView({
             <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap' }}>
               <ActionButton
                 testId="ml-submit"
-                label={v.ownSubmission ? 'Shared ✓' : 'Seal Memory'}
+                label={v.ownSubmission ? 'Shared' : 'Seal Memory'}
                 variant="primary"
                 disabled={!canAct || movePending || v.ownSubmission !== null || text.trim().length === 0}
                 onClick={() => {

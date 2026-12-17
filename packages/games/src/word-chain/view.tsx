@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import type { GameViewProps } from '../viewTypes';
+import { UiIcon } from '../shared/BoardArt';
 import { playerLabel } from '../shared/ScorePodium';
 import {
   findSuggestedWord,
@@ -117,10 +118,6 @@ export function WordChainView({
             const lifeCount = v.lives[p] ?? 0;
             const active = !v.done && v.currentPlayerId === p;
             const isWinner = v.winnerIds?.includes(p) ?? false;
-            const hearts =
-              lifeCount > 0
-                ? '❤️'.repeat(lifeCount) + '🖤'.repeat(Math.max(0, WORD_CHAIN_STARTING_LIVES - lifeCount))
-                : '💀';
             return (
               <div
                 key={p}
@@ -144,7 +141,15 @@ export function WordChainView({
                 }}
               >
                 <span>{playerLabel(lobby, p)}</span>
-                <span aria-label={`${lifeCount} lives`}>{hearts}</span>
+                <span aria-label={`${lifeCount} lives`} style={{ display: 'inline-flex', alignItems: 'center', gap: 2 }}>
+                  {lifeCount > 0 ? (
+                    Array.from({ length: WORD_CHAIN_STARTING_LIVES }, (_, idx) => (
+                      <UiIcon key={idx} name={idx < lifeCount ? 'heart' : 'heart_off'} size={11} />
+                    ))
+                  ) : (
+                    <UiIcon name="skull" size={12} />
+                  )}
+                </span>
                 <span style={{ color: 'var(--text-secondary)' }}>{v.scores[p] ?? 0} pts</span>
               </div>
             );
@@ -209,7 +214,7 @@ export function WordChainView({
                   color: '#ef4444',
                 }}
               >
-                {playerLabel(lobby, entry.player)} {entry.action === 'timeout' ? 'timed out' : 'passed'} (-1 ❤️)
+                {playerLabel(lobby, entry.player)} {entry.action === 'timeout' ? 'timed out' : 'passed'} (-1 life)
               </span>
             );
           })}
@@ -280,7 +285,7 @@ export function WordChainView({
               disabled={!canPlayNow}
               onClick={() => onSendMove({ type: 'pass_turn' } satisfies WordChainMove)}
             >
-              Pass (-1 ❤️)
+              Pass (-1 life)
             </button>
           </form>
         ) : (

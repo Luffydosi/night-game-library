@@ -298,7 +298,7 @@ export function SkribblView({
                 }}
               >
                 {labelOf(p)}
-                {isDrawer ? ' (Draw)' : guessed ? ' ✓' : ''}: {v.scores[p] ?? 0}
+                {isDrawer ? ' (Draw)' : guessed ? ' (Guessed)' : ''}: {v.scores[p] ?? 0}
               </span>
             );
           })}

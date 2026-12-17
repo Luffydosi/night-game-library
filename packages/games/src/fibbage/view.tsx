@@ -109,7 +109,7 @@ export function FibbageView({
                 <ActionButton
                   key={opt.id}
                   testId={`fib-opt-${opt.id}`}
-                  label={v.ownPick === opt.id ? `✓ ${label}` : label}
+                  label={v.ownPick === opt.id ? `${label} (Picked)` : label}
                   variant={
                     opt.isTruth
                       ? 'success'

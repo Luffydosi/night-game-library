@@ -5,11 +5,10 @@ import { SEQUENCE_BOARD, type SequenceMove } from './rules';
 const CHIP_COLORS = ['#0ea5e9', '#f43f5e', '#10b981', '#f59e0b'];
 
 function formatCardLabel(code: string): string {
-  if (code === 'FREE') return '★';
+  if (code === 'FREE') return 'FREE';
   const suit = code.slice(-1);
   const rank = code.slice(0, -1);
-  const glyph = suit === 'S' ? '♠' : suit === 'H' ? '♥' : suit === 'D' ? '♦' : '♣';
-  return `${rank}${glyph}`;
+  return `${rank}${suit}`;
 }
 
 export function SequenceView({ view, userId, onSendMove }: GameViewProps) {

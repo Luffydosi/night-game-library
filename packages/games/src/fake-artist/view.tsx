@@ -317,7 +317,7 @@ export function FakeArtistView({
                 <span>{playerLabel(lobby, p)}</span>
                 {isQmPlayer ? <span style={{ color: '#fbbf24' }}>QM</span> : null}
                 {revealedFake ? <span style={{ color: '#f87171' }}>FAKE</span> : null}
-                {voted ? <span style={{ color: '#4ade80' }}>✓</span> : null}
+                {voted ? <span style={{ color: '#4ade80' }}> [Voted]</span> : null}
                 <strong style={{ color: 'var(--accent-primary)' }}>{v.scores[p] ?? 0}</strong>
               </span>
             );

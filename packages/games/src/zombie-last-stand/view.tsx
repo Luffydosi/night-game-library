@@ -22,7 +22,7 @@ export function ZombieLastStandView({
     <div style={{ display: 'flex', flexDirection: 'column', gap: '0.45rem', height: '100%', minHeight: 0, width: '100%', maxWidth: '100%', minWidth: 0 }}>
       <div className="banner">
         <span>
-          <strong>★ Zombie Last Stand</strong> · Wave {s.wave}/{ZLS_MAX_WAVES}
+          <strong>Zombie Last Stand</strong> · Wave {s.wave}/{ZLS_MAX_WAVES}
           {s.betweenWaveTicks > 0 ? ' (Break!)' : ''}
         </span>
         <span style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', fontSize: 'var(--text-xs)' }}>

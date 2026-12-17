@@ -335,10 +335,10 @@ export function GarticPhoneView({
                 {p === userId ? ' (You)' : ''}
                 {v.phase === 'playing'
                   ? doneStep
-                    ? ' ✓'
+                    ? ' (Done)'
                     : ' …'
                   : voteNum > 0
-                    ? ` ★${voteNum}`
+                    ? ` +${voteNum}v`
                     : ''}
               </span>
             );
@@ -519,7 +519,7 @@ export function GarticPhoneView({
               disabled={task.submitted || !canAct || movePending || text.trim().length === 0}
               onClick={handleSubmit}
             >
-              {task.submitted ? 'Submitted ✓' : 'Submit'}
+              {task.submitted ? 'Submitted' : 'Submit'}
             </button>
           </div>
         )}
@@ -582,7 +582,7 @@ export function GarticPhoneView({
               disabled={task.submitted || !canAct || movePending || strokes.length === 0}
               onClick={handleSubmit}
             >
-              {task.submitted ? 'Submitted ✓' : 'Submit'}
+              {task.submitted ? 'Submitted' : 'Submit'}
             </button>
           </div>
         )}
@@ -597,7 +597,7 @@ export function GarticPhoneView({
               onClick={() => send({ type: 'vote_favorite', chainOwner: showcaseOwner })}
             >
               {v.myVote === showcaseOwner
-                ? 'Voted ★'
+                ? 'Voted Fav'
                 : v.myVote !== null
                   ? 'Voted'
                   : `Vote Favorite (${playerLabel(lobby, showcaseOwner)})`}
@@ -627,7 +627,7 @@ export function GarticPhoneView({
                 }}
               >
                 {playerLabel(lobby, owner)}
-                {(voteCounts[owner] ?? 0) > 0 ? ` ★${voteCounts[owner]}` : ''}
+                {(voteCounts[owner] ?? 0) > 0 ? ` (${voteCounts[owner]}v)` : ''}
               </button>
             ))}
             {activeChain && activeChain.entries.length > 1 && (

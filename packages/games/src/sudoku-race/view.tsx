@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import type { GameViewProps } from '../views';
+import { UiIcon } from '../shared/BoardArt';
 import { playerLabel } from '../shared/ScorePodium';
 import { SUDOKU_SIZE, type SudokuMove, type SudokuRaceViewState } from './rules';
 
@@ -157,11 +158,14 @@ export function SudokuRaceView({
             const sum = v.progressCounts[p];
             const isSelf = p === userId;
             const isWinner = v.winnerId === p;
-            const badge = isWinner ? '👑' : sum?.forfeited ? '🏳️' : '';
+            const badgeName = isWinner ? 'crown' : sum?.forfeited ? 'flag' : null;
             return (
               <span
                 key={p}
                 style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '0.25rem',
                   fontSize: 'var(--text-xs)',
                   padding: '0.15rem 0.45rem',
                   borderRadius: '999px',
@@ -177,7 +181,7 @@ export function SudokuRaceView({
                   fontWeight: isSelf ? 700 : 500,
                 }}
               >
-                {playerLabel(lobby, p)}: {sum?.blankFilled ?? 0}/{sum?.totalBlanks ?? 43} {badge}
+                {playerLabel(lobby, p)}: {sum?.blankFilled ?? 0}/{sum?.totalBlanks ?? 43} {badgeName && <UiIcon name={badgeName} size={12} />}
               </span>
             );
           })}

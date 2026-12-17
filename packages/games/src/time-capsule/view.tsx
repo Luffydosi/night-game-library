@@ -60,7 +60,7 @@ export function TimeCapsuleView({
             />
             <ActionButton
               testId="tc-seal"
-              label={v.ownEntry ? 'Sealed ✓' : 'Seal Into Capsule'}
+              label={v.ownEntry ? 'Sealed' : 'Seal Into Capsule'}
               variant="primary"
               disabled={!canAct || movePending || v.ownEntry !== null || msg.trim().length === 0}
               onClick={() => {

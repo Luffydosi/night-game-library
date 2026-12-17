@@ -25,10 +25,10 @@ interface MendicotViewData {
 }
 
 const SUIT_LABEL: Record<Suit, string> = {
-  spades: 'Spades ♠',
-  hearts: 'Hearts ♥',
-  diamonds: 'Diamonds ♦',
-  clubs: 'Clubs ♣',
+  spades: 'Spades',
+  hearts: 'Hearts',
+  diamonds: 'Diamonds',
+  clubs: 'Clubs',
 };
 
 export function MendicotView({

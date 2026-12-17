@@ -155,7 +155,7 @@ export function LifeboatStoryView({
                         opacity: disabledVote ? 0.55 : 1,
                       }}
                     >
-                      {v.ownVote === p ? 'Saved ✓' : 'Save'}
+                      {v.ownVote === p ? 'Saved' : 'Save'}
                     </button>
                   )}
                 </div>

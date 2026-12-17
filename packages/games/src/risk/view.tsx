@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import type { GameViewProps } from '../views';
+import { getDisplayName } from '../shared/BoardArt';
 import {
   ADJACENCY,
   CONTINENTS,
@@ -63,7 +64,7 @@ const compactSelectStyle = {
   fontSize: 'var(--text-xs)',
 } as const;
 
-export function RiskView({ view, userId, onSendMove }: GameViewProps) {
+export function RiskView({ view, userId, lobby, onSendMove }: GameViewProps) {
   const v = view as RiskViewState;
 
   const [reinforceTarget, setReinforceTarget] = useState<string>('');
@@ -290,10 +291,10 @@ export function RiskView({ view, userId, onSendMove }: GameViewProps) {
         <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '0.35rem' }}>
           <strong style={{ color: 'var(--text-primary)' }}>
             {v.done
-              ? `Winner: ${v.winnerId}`
+              ? `Winner: ${getDisplayName(lobby, v.winnerId)}`
               : isMyTurn
                 ? `Your Turn · ${v.phase.toUpperCase()}`
-                : `${v.currentPlayer} · ${v.phase.toUpperCase()}`}
+                : `${getDisplayName(lobby, v.currentPlayer)} · ${v.phase.toUpperCase()}`}
           </strong>
           {!v.done && v.reinforcementsLeft > 0 && (
             <span className="badge badge-warn">+{v.reinforcementsLeft} armies</span>
@@ -326,7 +327,7 @@ export function RiskView({ view, userId, onSendMove }: GameViewProps) {
                     background: hex,
                   }}
                 />
-                {ps.id}: {ps.territories}T/{ps.armies}A ({ps.cards}c)
+                {getDisplayName(lobby, ps.id)}: {ps.territories}T/{ps.armies}A ({ps.cards}c)
               </span>
             );
           })}
@@ -348,7 +349,7 @@ export function RiskView({ view, userId, onSendMove }: GameViewProps) {
       </div>
 
       {/* World Map SVG */}
-      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 90 }}>
+      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 0 }}>
         <svg viewBox="0 0 480 260" role="img" aria-label="Risk World Map">
           <rect x="0" y="0" width="480" height="260" rx="10" fill="#0d1b2a" />
 
@@ -829,7 +830,7 @@ export function RiskView({ view, userId, onSendMove }: GameViewProps) {
                   }}
                 >
                   {c.territoryName} · {symbolShort(c.symbol)}
-                  {ownedMatch ? ' ★' : ''}
+                  {ownedMatch ? ' [Own]' : ''}
                 </button>
               );
             })

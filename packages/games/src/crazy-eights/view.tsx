@@ -25,10 +25,10 @@ interface CrazyEightsViewData {
 }
 
 const SUIT_LABEL: Record<Suit, string> = {
-  spades: 'Spades ♠',
-  hearts: 'Hearts ♥',
-  diamonds: 'Diamonds ♦',
-  clubs: 'Clubs ♣',
+  spades: 'Spades (S)',
+  hearts: 'Hearts (H)',
+  diamonds: 'Diamonds (D)',
+  clubs: 'Clubs (C)',
 };
 
 export function CrazyEightsView({

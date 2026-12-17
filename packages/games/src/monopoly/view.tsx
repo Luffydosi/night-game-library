@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import type { GameViewProps } from '../views';
+import { getDisplayName } from '../shared/BoardArt';
 import {
   BOARD_SPACES,
   COLOR_GROUP_HEX,
@@ -15,7 +16,7 @@ import {
 } from './rules';
 
 const PLAYER_HEX = ['#ef4444', '#38bdf8', '#10b981', '#f59e0b', '#c084fc'];
-const PLAYER_SHAPES = ['●', '▲', '■', '◆', '★'];
+const PLAYER_SHAPES = ['O', 'A', 'S', 'D', '*'];
 
 interface TileRect {
   x: number;
@@ -56,7 +57,7 @@ function getTileBg(sp: BoardSpace): string {
   return '#15202b';
 }
 
-export function MonopolyView({ view, userId, onSendMove }: GameViewProps) {
+export function MonopolyView({ view, userId, lobby, onSendMove }: GameViewProps) {
   const v = view as MonopolyViewState;
   const [selectedSpace, setSelectedSpace] = useState<number | null>(null);
 
@@ -169,8 +170,8 @@ export function MonopolyView({ view, userId, onSendMove }: GameViewProps) {
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.3rem', alignItems: 'center' }}>
           <span className="badge">
             {v.done
-              ? `Winner: ${v.winnerIds?.join(', ') || 'None'}`
-              : `${v.currentPlayer} · ${v.phase.replace(/_/g, ' ')} (R${v.round})`}
+              ? `Winner: ${(v.winnerIds ?? []).map((id) => getDisplayName(lobby, id)).join(', ') || 'None'}`
+              : `${getDisplayName(lobby, v.currentPlayer)} · ${v.phase.replace(/_/g, ' ')} (R${v.round})`}
           </span>
           <span className="badge badge-ok">${myCash}</span>
           {v.inJail[userId] && <span className="badge badge-warn">JAIL ({v.jailTurns[userId] ?? 0}/3)</span>}
@@ -183,7 +184,7 @@ export function MonopolyView({ view, userId, onSendMove }: GameViewProps) {
       </div>
 
       {/* Classic 40-space square Monopoly SVG board */}
-      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 90 }}>
+      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 0 }}>
         <svg viewBox="0 0 360 360" role="img" aria-label="Monopoly Board">
           <rect x="0" y="0" width="360" height="360" rx="6" fill="#0f172a" />
           {/* Center felt */}
@@ -250,7 +251,7 @@ export function MonopolyView({ view, userId, onSendMove }: GameViewProps) {
                     textDecoration={v.bankrupt[p] ? 'line-through' : undefined}
                   >
                     <tspan fill={color}>{shape} </tspan>
-                    {p.slice(0, 10)}: ${v.cash[p] ?? 0}
+                    {getDisplayName(lobby, p).slice(0, 10)}: ${v.cash[p] ?? 0}
                     {v.inJail[p] ? ' [J]' : ''}
                   </text>
                 </g>
@@ -651,7 +652,7 @@ export function MonopolyView({ view, userId, onSendMove }: GameViewProps) {
                     onClick={() => setSelectedSpace(sp.index)}
                   >
                     {sp.shortName}
-                    {h > 0 ? (h === 5 ? ' ★H' : ` ×${h}`) : ''}
+                    {h > 0 ? (h === 5 ? ' [Hotel]' : ` ×${h}`) : ''}
                     {m ? ' [M]' : ''}
                   </button>
                 );
