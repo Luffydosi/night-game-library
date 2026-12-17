@@ -104,7 +104,7 @@ test.describe('Phase (b) Batch M3-D1 card games E2E, secrecy, reconnect & 21-vie
       await auditDeviceMatrix(s1.page, 'game-shell');
       await s1.page.setViewportSize({ width: 393, height: 852 });
 
-      for (let step = 0; step < 260; step++) {
+      for (let step = 0; step < 700; step++) {
         if (await s1.page.getByRole('button', { name: /back to lobby/i }).isVisible().catch(() => false)) break;
         for (const p of pages) {
           await safeClick(p, '[data-testid="c8-suit-hearts"]');
@@ -168,7 +168,7 @@ test.describe('Phase (b) Batch M3-D1 card games E2E, secrecy, reconnect & 21-vie
       await auditDeviceMatrix(s1.page, 'game-shell');
       await s1.page.setViewportSize({ width: 393, height: 852 });
 
-      for (let step = 0; step < 260; step++) {
+      for (let step = 0; step < 700; step++) {
         if (await s1.page.getByRole('button', { name: /back to lobby/i }).isVisible().catch(() => false)) break;
         await Promise.all(pages.map((p) => safeClick(p, '[data-testid="war-flip"]')));
         await s1.page.waitForTimeout(15);

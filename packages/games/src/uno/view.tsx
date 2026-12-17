@@ -2,6 +2,7 @@ import { useState, type CSSProperties } from 'react';
 import type { GameViewProps } from '../views';
 import { getDisplayName } from '../shared/BoardArt';
 import { UnoCardSvg } from '../shared/CardSvg';
+import { formatOutcomeWithNames } from '../shared/ScorePodium';
 import { playGameSfx, vibrateGame } from '../shared/sfx';
 import type { UnoCard, UnoColor, UnoMove } from './rules';
 
@@ -59,7 +60,9 @@ export function UnoView({ view, userId, lobby, canAct, movePending, onSendMove }
           Active: <strong style={{ textTransform: 'uppercase', color: '#fde047' }}>{v.activeColor}</strong> · Stock: {v.stockCount}
         </span>
       </div>
-      <div style={{ fontSize: 'var(--text-xs)', color: 'var(--accent-primary)', textAlign: 'center' }}>{v.lastAction}</div>
+      <div style={{ fontSize: 'var(--text-xs)', color: 'var(--accent-primary)', textAlign: 'center' }}>
+        {formatOutcomeWithNames(lobby, v.lastAction)}
+      </div>
 
       <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'center', gap: '0.75rem' }}>
         <div

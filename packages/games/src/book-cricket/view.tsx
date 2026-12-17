@@ -27,7 +27,7 @@ export function BookCricketView({ view, userId, lobby, canAct, movePending, onSe
         {v.lastOutcome && <span className="badge badge-warn">{v.lastOutcome}</span>}
       </div>
 
-      <div className="svg-board-wrap" style={{ flex: '0 1 auto', width: '100%', maxWidth: 360 }}>
+      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 0, width: '100%', maxWidth: 360 }}>
         <svg viewBox="0 0 360 190" preserveAspectRatio="xMidYMid meet" aria-label="Open book page">
           <rect x={8} y={12} width={344} height={166} rx={12} fill="#78350f" stroke="#451a03" strokeWidth={3} />
           <rect x={20} y={20} width={158} height={150} rx={4} fill="#fffbeb" stroke="#d6d3d1" />
@@ -51,21 +51,21 @@ export function BookCricketView({ view, userId, lobby, canAct, movePending, onSe
         </svg>
       </div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: '0.4rem', width: '100%', maxWidth: 460 }}>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(115px, 1fr))', gap: '0.25rem', width: '100%', maxWidth: 460, flexShrink: 0 }}>
         {v.players.map((p, i) => (
           <div
             key={p}
             className="card"
             style={{
-              padding: '0.45rem 0.65rem',
+              padding: '0.28rem 0.45rem',
               display: 'flex',
               justifyContent: 'space-between',
               alignItems: 'center',
               borderColor: p === v.currentPlayer && !v.done ? BOARD_PLAYER_HEX[i % BOARD_PLAYER_HEX.length] : undefined,
             }}
           >
-            <strong style={{ fontSize: 'var(--text-sm)' }}>{getDisplayName(lobby, p)}</strong>
-            <span style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--accent-teal)' }}>
+            <strong style={{ fontSize: 'var(--text-xs)' }}>{getDisplayName(lobby, p)}</strong>
+            <span style={{ fontFamily: 'var(--font-mono)', fontSize: '11px', color: 'var(--accent-teal)' }}>
               {v.runs[i] ?? 0}/{v.wickets[i] ?? 0} ({v.balls[i] ?? 0}b)
             </span>
           </div>

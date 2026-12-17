@@ -326,7 +326,7 @@ export function FakeArtistView({
       </div>
 
       {/* Shared Drawing Canvas */}
-      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 96 }}>
+      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 0 }}>
         <svg
           ref={(el) => {
             svgRef.current = el as unknown as SvgLikeElement | null;
@@ -408,7 +408,7 @@ export function FakeArtistView({
       {/* Bottom Interactive Controls */}
       <div
         style={{
-          maxHeight: '46%',
+          maxHeight: '36%',
           overflowY: 'auto',
           display: 'flex',
           flexDirection: 'column',

@@ -88,7 +88,14 @@ export function GameShell({
     update();
     if (room.turnDeadline === null) return;
     const id = window.setInterval(update, 500);
-    return () => window.clearInterval(id);
+    const hasActionsBar = Boolean(
+    actionsBar ||
+      supportsSkip ||
+      supportsUndoVote ||
+      (room.matchEnded && (onRematch || onLeaveToLobby))
+  );
+
+  return () => window.clearInterval(id);
   }, [room.turnDeadline, room.serverClockOffsetMs]);
 
   const meta = room.game ? getGameMetadata(room.game) : undefined;
@@ -96,6 +103,13 @@ export function GameShell({
   const activePlayerObj = players.find((p) => p.userId === activeTurnPlayerId);
 
   const unreadBadge = room.chatHistory.length;
+
+  const hasActionsBar = Boolean(
+    actionsBar ||
+      supportsSkip ||
+      supportsUndoVote ||
+      (room.matchEnded && (onRematch || onLeaveToLobby))
+  );
 
   return (
     <div className="game-shell" data-testid="game-shell">
@@ -231,55 +245,57 @@ export function GameShell({
           ))}
         </section>
 
-        <section className="gs-actions" aria-label="Match controls">
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem', alignItems: 'center', width: '100%' }}>
-            {actionsBar}
-            {supportsSkip && (
-              <button
-                type="button"
-                className="btn-compact"
-                disabled={!room.canAct || Boolean(room.skipProposal)}
-                onClick={onProposeSkip}
-              >
-                Ask to Skip
-              </button>
-            )}
-            {supportsUndoVote && (
-              <button
-                type="button"
-                className="btn-compact"
-                disabled={!room.canAct || Boolean(room.undoProposal)}
-                onClick={onProposeUndo}
-              >
-                Undo by Vote
-              </button>
-            )}
-            {room.matchEnded && (onRematch || onLeaveToLobby) && (
-              <div style={{ marginLeft: 'auto', display: 'flex', flexWrap: 'wrap', gap: '0.45rem' }}>
-                {onRematch && room.lobby?.hostUserId === currentUserId && (
-                  <button
-                    type="button"
-                    className="btn-teal"
-                    style={{ minHeight: '44px' }}
-                    onClick={onRematch}
-                  >
-                    Rematch
-                  </button>
-                )}
-                {onLeaveToLobby && (
-                  <button
-                    type="button"
-                    className="btn-primary"
-                    style={{ minHeight: '44px' }}
-                    onClick={onLeaveToLobby}
-                  >
-                    Back to Lobby
-                  </button>
-                )}
-              </div>
-            )}
-          </div>
-        </section>
+        {hasActionsBar && (
+          <section className="gs-actions" aria-label="Match controls">
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem', alignItems: 'center', width: '100%' }}>
+              {actionsBar}
+              {supportsSkip && (
+                <button
+                  type="button"
+                  className="btn-compact"
+                  disabled={!room.canAct || Boolean(room.skipProposal)}
+                  onClick={onProposeSkip}
+                >
+                  Ask to Skip
+                </button>
+              )}
+              {supportsUndoVote && (
+                <button
+                  type="button"
+                  className="btn-compact"
+                  disabled={!room.canAct || Boolean(room.undoProposal)}
+                  onClick={onProposeUndo}
+                >
+                  Undo by Vote
+                </button>
+              )}
+              {room.matchEnded && (onRematch || onLeaveToLobby) && (
+                <div style={{ marginLeft: 'auto', display: 'flex', flexWrap: 'wrap', gap: '0.45rem' }}>
+                  {onRematch && room.lobby?.hostUserId === currentUserId && (
+                    <button
+                      type="button"
+                      className="btn-teal"
+                      style={{ minHeight: '44px' }}
+                      onClick={onRematch}
+                    >
+                      Rematch
+                    </button>
+                  )}
+                  {onLeaveToLobby && (
+                    <button
+                      type="button"
+                      className="btn-primary"
+                      style={{ minHeight: '44px' }}
+                      onClick={onLeaveToLobby}
+                    >
+                      Back to Lobby
+                    </button>
+                  )}
+                </div>
+              )}
+            </div>
+          </section>
+        )}
       </div>
 
       <main className="gs-board" aria-label="Game board">
@@ -444,7 +460,7 @@ export function GameShell({
           style={{ width: '100%' }}
           onClick={() => setChatOpen(true)}
         >
-          💬 Chat ({unreadBadge})
+          <span>Chat ({unreadBadge})</span>
         </button>
       </div>
 

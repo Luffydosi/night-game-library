@@ -43,24 +43,27 @@ export function BowlingView({
   const aimEndX = aimStartX + Math.sin((angleDeg * Math.PI) / 180) * 260 + spin * 20;
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.45rem', height: '100%', minHeight: 0 }}>
+    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.4rem', width: '100%', maxWidth: '100%', minWidth: 0, height: '100%', minHeight: 0, overflow: 'hidden' }}>
       <div className="banner">
         <span>
-          <strong>Ten-Pin Bowling</strong> · Frame {s.frame}/10 (Ball {s.ballInFrame}) ·{' '}
-          {isMyTurn ? 'Your bowl' : `${playerLabel(lobby, activePlayer)}'s turn`}
+          <strong>Bowling</strong> · F{s.frame}/10 (B{s.ballInFrame}) ·{' '}
+          {isMyTurn ? 'Your bowl' : `${playerLabel(lobby, activePlayer)}`}
         </span>
         <span style={{ fontSize: 'var(--text-xs)' }}>
-          Last roll: {s.lastKnockedCount} pin{s.lastKnockedCount === 1 ? '' : 's'}
+          Last: {s.lastKnockedCount} pin{s.lastKnockedCount === 1 ? '' : 's'}
         </span>
       </div>
 
       {/* Compact Frame Scoreboard */}
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem', flexShrink: 0 }}>
+      <div style={{ display: 'flex', flexWrap: 'nowrap', overflowX: 'auto', gap: '0.25rem', width: '100%', maxWidth: '100%', minWidth: 0, flexShrink: 0, scrollbarWidth: 'none' }}>
         {s.players.map((p) => (
           <div
             key={p}
             className="badge"
             style={{
+              fontSize: '10px',
+              padding: '0.08rem 0.34rem',
+              flexShrink: 0,
               background: p === activePlayer && !s.done ? 'rgba(224, 159, 62, 0.2)' : undefined,
               borderColor: p === activePlayer && !s.done ? '#e09f3e' : undefined,
             }}
@@ -133,24 +136,24 @@ export function BowlingView({
       </div>
 
       {!s.done ? (
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem', alignItems: 'center', justifyContent: 'space-between', flexShrink: 0 }}>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem' }}>
-            <button type="button" disabled={!isMyTurn} onClick={() => setLaneX((v) => Math.max(-44, v - 12))} style={{ minHeight: 44, minWidth: 48 }}>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.25rem', alignItems: 'center', justifyContent: 'space-between', width: '100%', maxWidth: '100%', minWidth: 0, flexShrink: 0 }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.25rem', maxWidth: '100%', minWidth: 0 }}>
+            <button type="button" disabled={!isMyTurn} onClick={() => setLaneX((v) => Math.max(-44, v - 12))} style={{ minHeight: 44, minWidth: 44, padding: '0.2rem 0.45rem' }}>
               ◀ Aim
             </button>
-            <button type="button" disabled={!isMyTurn} onClick={() => setLaneX((v) => Math.min(44, v + 12))} style={{ minHeight: 44, minWidth: 48 }}>
+            <button type="button" disabled={!isMyTurn} onClick={() => setLaneX((v) => Math.min(44, v + 12))} style={{ minHeight: 44, minWidth: 44, padding: '0.2rem 0.45rem' }}>
               Aim ▶
             </button>
-            <button type="button" disabled={!isMyTurn} onClick={() => setAngleDeg((v) => Math.max(-12, v - 3))} style={{ minHeight: 44, minWidth: 48 }}>
+            <button type="button" disabled={!isMyTurn} onClick={() => setAngleDeg((v) => Math.max(-12, v - 3))} style={{ minHeight: 44, minWidth: 44, padding: '0.2rem 0.4rem' }}>
               ∠-
             </button>
-            <button type="button" disabled={!isMyTurn} onClick={() => setAngleDeg((v) => Math.min(12, v + 3))} style={{ minHeight: 44, minWidth: 48 }}>
+            <button type="button" disabled={!isMyTurn} onClick={() => setAngleDeg((v) => Math.min(12, v + 3))} style={{ minHeight: 44, minWidth: 44, padding: '0.2rem 0.4rem' }}>
               ∠+
             </button>
-            <button type="button" disabled={!isMyTurn} onClick={() => setSpin((v) => (v === 0 ? -0.6 : v < 0 ? 0.6 : 0))} style={{ minHeight: 44 }}>
+            <button type="button" disabled={!isMyTurn} onClick={() => setSpin((v) => (v === 0 ? -0.6 : v < 0 ? 0.6 : 0))} style={{ minHeight: 44, padding: '0.2rem 0.45rem' }}>
               Hook:{spin === 0 ? '0' : spin < 0 ? 'L' : 'R'}
             </button>
-            <button type="button" className="btn-primary" disabled={!isMyTurn} onClick={() => rollBall(0.92)} style={{ minHeight: 44 }}>
+            <button type="button" className="btn-primary" disabled={!isMyTurn} onClick={() => rollBall(0.92)} style={{ minHeight: 44, padding: '0.2rem 0.55rem' }}>
               Bowl!
             </button>
           </div>
@@ -161,7 +164,7 @@ export function BowlingView({
               data-action="sdk-forfeit"
               disabled={!canAct || movePending}
               onClick={() => onSendMove({ type: 'forfeit' })}
-              style={{ minHeight: 44 }}
+              style={{ minHeight: 44, padding: '0.2rem 0.5rem' }}
             >
               Forfeit
             </button>

@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { GameViewProps } from '../views';
 import { getDisplayName } from '../shared/BoardArt';
+import { formatOutcomeWithNames } from '../shared/ScorePodium';
 import {
   TILE_CATALOG,
   coordKey,
@@ -396,17 +397,19 @@ export function CarcassonneView({ view, userId, lobby, onSendMove }: GameViewPro
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.25rem', alignItems: 'center' }}>
           <span className="badge">Tiles: {v.tilesRemaining}</span>
           {v.players.map((p, idx) => (
-            <span
-              key={p}
-              className="badge"
-              style={{
-                background: PLAYER_HEX[idx % PLAYER_HEX.length],
-                color: '#ffffff',
-                border: p === v.currentPlayer && !v.done ? '2px solid #ffffff' : undefined,
-              }}
-            >
-              {getDisplayName(lobby, p)}: {v.scores[p] ?? 0}pt ({v.meeplesLeft[p] ?? 0}m)
-            </span>
+              <span
+                key={p}
+                className="badge"
+                style={{
+                  fontSize: '10px',
+                  padding: '0.08rem 0.34rem',
+                  background: PLAYER_HEX[idx % PLAYER_HEX.length],
+                  color: '#ffffff',
+                  border: p === v.currentPlayer && !v.done ? '2px solid #ffffff' : undefined,
+                }}
+              >
+                {getDisplayName(lobby, p)}: {v.scores[p] ?? 0}pt ({v.meeplesLeft[p] ?? 0}m)
+              </span>
           ))}
         </div>
       </div>
@@ -482,16 +485,16 @@ export function CarcassonneView({ view, userId, lobby, onSendMove }: GameViewPro
       {/* Scrollable controls drawer */}
       <div
         style={{
-          maxHeight: '46%',
+          maxHeight: '34%',
           overflowY: 'auto',
           display: 'flex',
           flexDirection: 'column',
-          gap: '0.3rem',
+          gap: '0.25rem',
           flexShrink: 0,
         }}
       >
         <div style={{ fontSize: 'var(--text-xs)', color: 'var(--text-muted)' }}>
-          {v.lastAction}
+          {formatOutcomeWithNames(lobby, v.lastAction) ?? v.lastAction}
         </div>
 
         {!v.done && v.phase === 'place_tile' && v.currentTile && (

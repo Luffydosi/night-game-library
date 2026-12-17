@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { GameViewProps } from '../views';
 import { getDisplayName } from '../shared/BoardArt';
+import { formatOutcomeWithNames } from '../shared/ScorePodium';
 import {
   BOARD_SPACES,
   COLOR_GROUP_HEX,
@@ -179,7 +180,7 @@ export function MonopolyView({ view, userId, lobby, onSendMove }: GameViewProps)
           {myBankrupt && <span className="badge badge-danger">BANKRUPT</span>}
         </div>
         <span style={{ color: 'var(--accent-primary)', maxWidth: '100%', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-          {v.lastAction}
+          {formatOutcomeWithNames(lobby, v.lastAction) ?? v.lastAction}
         </span>
       </div>
 

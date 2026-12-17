@@ -405,6 +405,7 @@ export function LobbyScreen({
                     <button
                       key={g.slug}
                       type="button"
+                      data-game-slug={g.slug}
                       className={isSelected ? 'btn-primary' : ''}
                       style={{
                         flexDirection: 'column',

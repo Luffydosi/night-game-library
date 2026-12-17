@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { GameViewProps } from '../views';
 import { getDisplayName } from '../shared/BoardArt';
+import { formatOutcomeWithNames } from '../shared/ScorePodium';
 import { playGameSfx, vibrateGame } from '../shared/sfx';
 import type { SetCard, SetMove } from './rules';
 
@@ -95,7 +96,7 @@ export function SetView({ view, lobby, onSendMove }: GameViewProps) {
     <div className="game-stage-col" style={{ justifyContent: 'center' }}>
       <div className="banner" style={{ width: '100%' }}>
         <span>
-          <strong>SET</strong> · Stock: {v.stockCount} · {v.lastAction}
+          <strong>SET</strong> · Stock: {v.stockCount} · {formatOutcomeWithNames(lobby, v.lastAction)}
         </span>
         <span style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem' }}>
           {v.players.map((p) => (

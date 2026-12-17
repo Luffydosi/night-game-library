@@ -1,5 +1,7 @@
 import { useState } from 'react';
 import type { GameViewProps } from '../views';
+import { getDisplayName } from '../shared/BoardArt';
+import { formatOutcomeWithNames } from '../shared/ScorePodium';
 import {
   AZUL_COLORS,
   AZUL_WALL_PATTERN,
@@ -17,7 +19,7 @@ const TILE_COLOR: Record<AzulColor, string> = {
   teal: '#14b8a6',
 };
 
-export function AzulView({ view, userId, onSendMove }: GameViewProps) {
+export function AzulView({ view, userId, lobby, onSendMove }: GameViewProps) {
   const v = view as {
     players: string[];
     currentPlayer: string;
@@ -67,14 +69,14 @@ export function AzulView({ view, userId, onSendMove }: GameViewProps) {
               ? picked
                 ? `Picked ${picked.color} — choose row or Floor`
                 : 'Your turn — pick factory/center color'
-              : `Waiting for ${v.currentPlayer}`}
+              : `Waiting for ${getDisplayName(lobby, v.currentPlayer)}`}
         </span>
-        <span style={{ color: 'var(--accent-primary)' }}>{v.lastAction}</span>
+        <span style={{ color: 'var(--accent-primary)' }}>{formatOutcomeWithNames(lobby, v.lastAction) ?? v.lastAction}</span>
       </div>
 
       {/* Player's 5x5 Wall SVG always visible in board area */}
       {myBoard && (
-        <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 84 }}>
+        <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 0 }}>
           <svg viewBox="0 0 160 160" role="img" aria-label="Azul 5x5 Wall">
             <rect x="0" y="0" width="160" height="160" rx="10" fill="#0f172a" stroke="#334155" strokeWidth="2" />
             {AZUL_WALL_PATTERN.map((rowPat, r) =>

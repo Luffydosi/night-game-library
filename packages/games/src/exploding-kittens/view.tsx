@@ -1,5 +1,6 @@
 import type { GameViewProps } from '../views';
 import { getDisplayName } from '../shared/BoardArt';
+import { formatOutcomeWithNames } from '../shared/ScorePodium';
 import { playGameSfx, vibrateGame } from '../shared/sfx';
 import type { EkCard, EkCardType, EkMove } from './rules';
 
@@ -59,12 +60,12 @@ export function ExplodingKittensView({ view, userId, lobby, canAct, movePending,
       </div>
 
       <div style={{ fontSize: 'var(--text-xs)', color: 'var(--accent-primary)', textAlign: 'center' }}>
-        {v.lastAction}
+        {formatOutcomeWithNames(lobby, v.lastAction)}
       </div>
 
       {v.peeked && (
         <div className="banner banner-warn" style={{ width: '100%', maxWidth: 460 }}>
-          <span>Top 3 Cards: {v.peeked.map((c) => c.type).join(' → ')}</span>
+          <span>Top 3 Cards: {v.peeked.map((c) => EK_THEME[c.type]?.label ?? c.type).join(' → ')}</span>
         </div>
       )}
 
@@ -146,7 +147,7 @@ export function ExplodingKittensView({ view, userId, lobby, canAct, movePending,
               }}
             >
               <EkBadgeSvg type={c.type} />
-              <span style={{ fontSize: '0.72rem', fontWeight: 800 }}>{c.type}</span>
+              <span style={{ fontSize: '0.72rem', fontWeight: 800 }}>{th.label}</span>
             </button>
           );
         })}

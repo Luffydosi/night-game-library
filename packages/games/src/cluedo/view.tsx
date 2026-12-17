@@ -1,5 +1,7 @@
 import { useState } from 'react';
 import type { GameViewProps } from '../views';
+import { getDisplayName } from '../shared/BoardArt';
+import { formatOutcomeWithNames } from '../shared/ScorePodium';
 import {
   CLUEDO_ROOMS,
   CLUEDO_SUSPECTS,
@@ -10,7 +12,7 @@ import {
   type CluedoWeapon,
 } from './rules';
 
-export function CluedoView({ view, userId, onSendMove }: GameViewProps) {
+export function CluedoView({ view, userId, lobby, onSendMove }: GameViewProps) {
   const v = view as {
     players: string[];
     currentPlayer: string;
@@ -64,18 +66,18 @@ export function CluedoView({ view, userId, onSendMove }: GameViewProps) {
       <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '0.3rem', fontSize: 'var(--text-xs)', color: 'var(--text-secondary)', flexShrink: 0 }}>
         <span>
           {v.done
-            ? `Winner: ${v.winner}`
+            ? `Winner: ${getDisplayName(lobby, v.winner)}`
             : isRefuter
               ? 'Choose 1 matching card to show secretly'
               : isMyTurn && v.phase !== 'refute'
                 ? `Your turn (${v.phase.toUpperCase()}) · Room: ${myRoom}`
-                : `Waiting for ${v.pendingSuggestion?.refuter ?? v.currentPlayer}`}
+                : `Waiting for ${getDisplayName(lobby, v.pendingSuggestion?.refuter ?? v.currentPlayer)}`}
         </span>
-        <span style={{ color: 'var(--accent-primary)' }}>{v.lastAction}</span>
+        <span style={{ color: 'var(--accent-primary)' }}>{formatOutcomeWithNames(lobby, v.lastAction) ?? v.lastAction}</span>
       </div>
 
       {/* 3x3 Tudor Mansion Rooms Map (SVG) always inside board area */}
-      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 90 }}>
+      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 0 }}>
         <svg viewBox="0 0 360 195" role="img" aria-label="Cluedo Mansion Rooms">
           <rect x="0" y="0" width="360" height="195" rx="10" fill="#0f172a" />
           {CLUEDO_ROOMS.map((room, idx) => {
@@ -111,7 +113,7 @@ export function CluedoView({ view, userId, onSendMove }: GameViewProps) {
                   {room}
                 </text>
                 <text x={x + 54} y={y + 40} textAnchor="middle" fill="#94a3b8" fontSize="8.5">
-                  {occupants.length > 0 ? occupants.map((p) => p.slice(0, 6)).join(', ') : ''}
+                  {occupants.length > 0 ? occupants.map((p) => getDisplayName(lobby, p).slice(0, 7)).join(', ') : ''}
                 </text>
               </g>
             );
@@ -138,7 +140,7 @@ export function CluedoView({ view, userId, onSendMove }: GameViewProps) {
         {isRefuter && v.pendingSuggestion?.matchingCards && (
           <div className="banner banner-warn">
             <span>
-              {v.pendingSuggestion.suggester} suggested {v.pendingSuggestion.suspect}, {v.pendingSuggestion.weapon} in{' '}
+              {getDisplayName(lobby, v.pendingSuggestion.suggester)} suggested {v.pendingSuggestion.suspect}, {v.pendingSuggestion.weapon} in{' '}
               {v.pendingSuggestion.room}. Show 1 card:
             </span>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.3rem' }}>

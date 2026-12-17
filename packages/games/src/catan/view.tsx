@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { GameViewProps } from '../views';
-import { UiIcon } from '../shared/BoardArt';
+import { getDisplayName, UiIcon } from '../shared/BoardArt';
 import {
   BUILD_COSTS,
   RESOURCES,
@@ -60,8 +60,18 @@ function formatResourceSummary(map: Partial<ResourceMap>): string {
     .join(', ');
 }
 
-export function CatanView({ view, userId, onSendMove }: GameViewProps) {
+export function CatanView({ view, userId, lobby, onSendMove }: GameViewProps) {
   const v = view as CatanViewData;
+  const nameOf = (id: string | null | undefined): string => (id ? getDisplayName(lobby, id) : '');
+  const formatActionText = (text: string): string => {
+    let out = text;
+    for (const p of v.players) {
+      if (p.length > 0 && out.includes(p)) {
+        out = out.split(p).join(getDisplayName(lobby, p));
+      }
+    }
+    return out;
+  };
 
   const [pendingRobberHex, setPendingRobberHex] = useState<string | null>(null);
   const [discardDraft, setDiscardDraft] = useState<ResourceMap>(() => emptyResourceMap());
@@ -165,14 +175,14 @@ export function CatanView({ view, userId, onSendMove }: GameViewProps) {
   };
 
   const turnStatusText = (() => {
-    if (v.done) return `Winner: ${v.winnerId}!`;
+    if (v.done) return `Winner: ${nameOf(v.winnerId)}!`;
     if (v.phase === 'discard') {
       return myDiscardOwed > 0 ? `Discard ${myDiscardOwed} card(s)` : 'Waiting for players to discard';
     }
     if (v.phase === 'sbp') {
-      return isMySbp ? 'Your Special Building window' : `SBP: ${v.sbpActor}`;
+      return isMySbp ? 'Your Special Building window' : `SBP: ${nameOf(v.sbpActor)}`;
     }
-    if (!isMyTurn) return `Waiting for ${v.currentPlayer}`;
+    if (!isMyTurn) return `Waiting for ${nameOf(v.currentPlayer)}`;
     switch (v.phase) {
       case 'setup_settlement':
         return 'Place a starting settlement';
@@ -235,10 +245,10 @@ export function CatanView({ view, userId, onSendMove }: GameViewProps) {
               </>
             ) : null}
           </span>
-          <span style={{ color: 'var(--accent-primary)' }}>{v.lastAction}</span>
+          <span style={{ color: 'var(--accent-primary)' }}>{formatActionText(v.lastAction)}</span>
         </div>
 
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.25rem', alignItems: 'center' }}>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.2rem', alignItems: 'center' }}>
           {v.players.map((p) => {
             const isActive =
               v.phase === 'sbp' ? v.sbpActor === p : v.currentPlayer === p;
@@ -253,23 +263,28 @@ export function CatanView({ view, userId, onSendMove }: GameViewProps) {
                 data-player-pill={p}
                 className="badge"
                 style={{
+                  fontSize: '10px',
+                  padding: '0.08rem 0.34rem',
+                  gap: '0.22rem',
                   borderColor: isActive ? playerColor(p) : undefined,
                   boxShadow: isActive ? `0 0 0 1px ${playerColor(p)}` : undefined,
                 }}
               >
                 <span
                   style={{
-                    width: 9,
-                    height: 9,
+                    width: 7,
+                    height: 7,
                     borderRadius: '50%',
                     background: playerColor(p),
                     display: 'inline-block',
                   }}
                 />
-                <span>{p === userId ? `${p} (You)` : p}</span>
+                <span>{p === userId ? `${nameOf(p)}*` : nameOf(p)}</span>
                 <strong>{shownVp}VP</strong>
                 <span style={{ color: 'var(--text-muted)' }}>
-                  C:{v.handCounts[p] ?? 0} K:{v.knightsPlayed[p] ?? 0} R:{v.longestRoadLengths[p] ?? 0}
+                  C{v.handCounts[p] ?? 0}
+                  {(v.knightsPlayed[p] ?? 0) > 0 ? ` K${v.knightsPlayed[p]}` : ''}
+                  {(v.longestRoadLengths[p] ?? 0) > 0 ? ` R${v.longestRoadLengths[p]}` : ''}
                 </span>
                 {v.longestRoadHolder === p && <span style={{ color: '#facc15' }}>LR</span>}
                 {v.largestArmyHolder === p && <span style={{ color: '#fb923c' }}>LA</span>}
@@ -280,7 +295,7 @@ export function CatanView({ view, userId, onSendMove }: GameViewProps) {
       </div>
 
       {/* SVG Island Board */}
-      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 90 }}>
+      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 0 }}>
         <svg viewBox="0 0 420 280" role="img" aria-label="Catan Island Board">
           <rect x="0" y="0" width="420" height="280" rx="10" fill="#0d2b45" />
 
@@ -546,11 +561,11 @@ export function CatanView({ view, userId, onSendMove }: GameViewProps) {
       {/* Scrollable controls drawer */}
       <div
         style={{
-          maxHeight: '46%',
+          maxHeight: '28%',
           overflowY: 'auto',
           display: 'flex',
           flexDirection: 'column',
-          gap: '0.3rem',
+          gap: '0.22rem',
           flexShrink: 0,
         }}
       >
@@ -643,7 +658,7 @@ export function CatanView({ view, userId, onSendMove }: GameViewProps) {
                     sendMove({ type: 'move_robber', hexId, stealFrom: target });
                   }}
                 >
-                  {target} ({v.handCounts[target] ?? 0})
+                  {nameOf(target)} ({v.handCounts[target] ?? 0})
                 </button>
               ))}
               <button
@@ -661,7 +676,7 @@ export function CatanView({ view, userId, onSendMove }: GameViewProps) {
         {v.phase === 'main' && v.pendingTrade && (
           <div className="banner">
             <span>
-              Trade from <strong>{v.pendingTrade.fromPlayer}</strong>: offers{' '}
+              Trade from <strong>{nameOf(v.pendingTrade.fromPlayer)}</strong>: offers{' '}
               {formatResourceSummary(v.pendingTrade.offer)} for{' '}
               {formatResourceSummary(v.pendingTrade.request)}
             </span>

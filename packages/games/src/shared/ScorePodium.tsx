@@ -61,10 +61,11 @@ export function ScorePodium({
       style={{
         display: 'flex',
         flexWrap: 'wrap',
-        gap: '0.4rem',
+        gap: '0.28rem',
         justifyContent: 'center',
         width: '100%',
         minWidth: 0,
+        flexShrink: 0,
       }}
     >
       {players.map((p) => {
@@ -78,8 +79,8 @@ export function ScorePodium({
             style={{
               display: 'flex',
               alignItems: 'center',
-              gap: '0.4rem',
-              padding: '0.35rem 0.65rem',
+              gap: '0.3rem',
+              padding: '0.18rem 0.48rem',
               borderRadius: '999px',
               background: isWinner
                 ? 'rgba(16,185,129,0.22)'
@@ -91,7 +92,7 @@ export function ScorePodium({
                 : isActive
                 ? '1.5px solid #fbbf24'
                 : '1px solid rgba(148,163,184,0.28)',
-              fontSize: '0.82rem',
+              fontSize: '0.74rem',
               fontWeight: 700,
               color: '#f8fafc',
               minWidth: 0,

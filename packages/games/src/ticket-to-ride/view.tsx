@@ -1,5 +1,7 @@
 import { useState } from 'react';
 import type { GameViewProps } from '../views';
+import { getDisplayName } from '../shared/BoardArt';
+import { formatOutcomeWithNames } from '../shared/ScorePodium';
 import {
   RAIL_CITIES,
   RAIL_ROUTES,
@@ -24,7 +26,7 @@ const CARD_HEX: Record<TrainCardColor | 'grey', string> = {
 
 const PLAYER_HEX = ['#ef4444', '#38bdf8', '#10b981', '#f59e0b', '#c084fc'];
 
-export function TicketToRideView({ view, userId, onSendMove }: GameViewProps) {
+export function TicketToRideView({ view, userId, lobby, onSendMove }: GameViewProps) {
   const v = view as {
     players: string[];
     currentPlayer: string;
@@ -75,13 +77,13 @@ export function TicketToRideView({ view, userId, onSendMove }: GameViewProps) {
               ? `Keep at least ${minKeep} Destination Ticket(s)`
               : isMyTurn
                 ? `Your turn (Trains: ${v.trainsLeft[userId]})`
-                : `Waiting for ${v.currentPlayer}`}
+                : `Waiting for ${getDisplayName(lobby, v.currentPlayer)}`}
         </span>
-        <span style={{ color: 'var(--accent-primary)' }}>{v.lastAction}</span>
+        <span style={{ color: 'var(--accent-primary)' }}>{formatOutcomeWithNames(lobby, v.lastAction) ?? v.lastAction}</span>
       </div>
 
       {/* Rail Network Map SVG always visible inside board area */}
-      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 90 }}>
+      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 0 }}>
         <svg viewBox="0 0 400 250" role="img" aria-label="Ticket to Ride Rail Map">
           <rect x="0" y="0" width="400" height="250" rx="10" fill="#132238" />
           {RAIL_ROUTES.map((r) => {

@@ -1,5 +1,6 @@
 import type { GameViewProps } from '../views';
 import { BOARD_PLAYER_HEX, DieSvg, getDisplayName } from '../shared/BoardArt';
+import { formatOutcomeWithNames } from '../shared/ScorePodium';
 import { playGameSfx, vibrateGame } from '../shared/sfx';
 import { LADDERS, SNAKES, type SnakesAndLaddersMove } from './rules';
 
@@ -39,7 +40,7 @@ export function SnakesAndLaddersView({ view, userId, lobby, canAct, movePending,
               : `Turn: ${getDisplayName(lobby, v.currentPlayer)}`}
         </span>
         {v.lastEvent && (
-          <span className="badge badge-warn">{v.lastEvent}</span>
+          <span className="badge badge-warn">{formatOutcomeWithNames(lobby, v.lastEvent)}</span>
         )}
       </div>
 

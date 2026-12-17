@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { normalizeWord } from '@ngl/engines';
 import type { GameViewProps } from '../views';
-import { playerLabel } from '../shared/ScorePodium';
+import { formatOutcomeWithNames, playerLabel } from '../shared/ScorePodium';
 import type {
   CodenamesCardView,
   CodenamesMove,
@@ -632,7 +632,7 @@ export function CodenamesView({
               </form>
             ) : (
               <div style={{ fontSize: 'var(--text-xs)', color: 'var(--text-secondary)' }}>
-                {v.lastAction}
+                {formatOutcomeWithNames(lobby, v.lastAction) ?? v.lastAction}
               </div>
             )}
             {localError && (
@@ -656,7 +656,7 @@ export function CodenamesView({
             <span style={{ fontSize: 'var(--text-xs)', color: 'var(--text-secondary)' }}>
               {v.canGuess
                 ? 'Tap a word tile to guess, or end guessing after at least 1 guess.'
-                : v.lastAction}
+                : formatOutcomeWithNames(lobby, v.lastAction) ?? v.lastAction}
             </span>
             {v.canGuess && (
               <button
@@ -683,7 +683,7 @@ export function CodenamesView({
                   : 'var(--accent-primary)',
             }}
           >
-            {v.lastAction}
+            {formatOutcomeWithNames(lobby, v.lastAction) ?? v.lastAction}
           </div>
         )}
 

@@ -35,10 +35,11 @@ Every runtime library, font stack, content pack, visual generator, and audio syn
 | Asset Group | Format | License | Notes |
 | --- | --- | --- | --- |
 | App Icon & PWA Manifest | `apps/web/public/icon.svg`, `apps/web/public/manifest.webmanifest` | Project Original | Vector SVG, zero external trackers. |
-| Playing Cards & Game Boards | Inline crisp `<svg viewBox>` components (`CardSvg`, per-game SVG views) | Project Original | Lightweight vector boards, Uno/EK/CAH/Chess/Catan/Monopoly/Among Us/Mario Kart/Dino/Asteroids/Splatoon/Tetris artwork. Zero raster bloat or third-party hotlinks. |
+| Shared Vector UI & Icons | `packages/games/src/shared/BoardArt.tsx` (`UiIcon`, `SuitIcon`, `DieSvg`, `TokenBadge`, `BOARD_PLAYER_HEX`) | Project Original | Crisp inline SVG icons (zero platform emoji inconsistency outside `emoji-riddle`). |
+| Playing Cards & Game Boards | `packages/games/src/shared/CardSvg.tsx` (`CardSvg`, `UnoCardSvg`) + per-game `<svg viewBox>` views | Project Original | Lightweight vector boards & authentic Uno/EK/CAH/Chess/Catan/Monopoly/Among Us/Mario Kart/Dino/Asteroids/Splatoon/Tetris artwork. Zero raster bloat or third-party hotlinks. |
 
-## 5. Audio & Haptics (Planned / Active Module)
+## 5. Audio & Haptics (Active)
 
 | Asset | Implementation | License | Notes |
 | --- | --- | --- | --- |
-| Procedural Web Audio SFX & Chiptune Synthesizer | `apps/web/src/utils/audio.ts` *(being added in Phase 2)* | Project Original (Web Audio API oscillators/noise buffers) | Zero MP3/WAV bloat; crisp retro/board SFX controlled by independent **Sound** and **Vibration** toggles. |
+| Procedural Web Audio SFX & Haptics Bridge | `apps/web/src/utils/audio.ts` + `packages/games/src/shared/sfx.ts` (`playGameSfx`, `vibrateGame`) | Project Original (Web Audio API oscillators/noise buffers + `navigator.vibrate`) | Zero MP3/WAV bloat; crisp retro/arcade/board SFX and haptics controlled independently by **Sound** and **Vibration** toggles in `GameShell` (`ngl.soundEnabled`, `ngl.vibrationEnabled`). |

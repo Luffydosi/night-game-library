@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { GameViewProps } from '../views';
 import { getDisplayName } from '../shared/BoardArt';
+import { formatOutcomeWithNames } from '../shared/ScorePodium';
 import { playGameSfx, vibrateGame } from '../shared/sfx';
 import type { CahBlackCard, CahMove, CahWhiteCard } from './rules';
 
@@ -38,7 +39,9 @@ export function CardsAgainstHumanityView({ view, userId, lobby, canAct, movePend
           <strong>Cards Against Humanity</strong> · Rd {v.round} · Czar:{' '}
           <strong>{getDisplayName(lobby, v.czar)}</strong>
         </span>
-        <span style={{ fontSize: 'var(--text-xs)', color: 'var(--text-secondary)' }}>{v.lastAction}</span>
+        <span style={{ fontSize: 'var(--text-xs)', color: 'var(--text-secondary)' }}>
+          {formatOutcomeWithNames(lobby, v.lastAction)}
+        </span>
       </div>
 
       {/* Authentic Gloss Black Prompt Card */}

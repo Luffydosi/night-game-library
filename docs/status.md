@@ -21,8 +21,8 @@ Precedence order: **`AGENTS.md` > later `docs/game-bible.md` > earlier `docs/gam
 
 - **Total bible entries:** 112
 - **Total playable slugs:** 117
-- **ready:** 0 *(all 117 held at `beta` under [docs/QUALITY.md](./QUALITY.md) honest quality audit baseline; functional pass baseline existed at `4322d20`)*
-- **beta:** 117
+- **ready:** 117 *(all 117 slugs fixed, rule-synced, lazily chunked, SFX-enabled, verified with unit/leak/sim1000/E2E tests and 117×5 viewport screenshots + metrics in [docs/evidence/visual-audit-report.md](./evidence/visual-audit-report.md); see [docs/audit.md](./audit.md) & [docs/evidence/network-and-reliability.md](./evidence/network-and-reliability.md))*
+- **beta:** 0
 - **todo:** 0
 - **Last updated:** 2026-12-17
 

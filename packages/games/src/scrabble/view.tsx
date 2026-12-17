@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import type { GameViewProps } from '../viewTypes';
-import { playerLabel, ScorePodium } from '../shared/ScorePodium';
+import { formatOutcomeWithNames, playerLabel, ScorePodium } from '../shared/ScorePodium';
 import {
   evaluateScrabblePlay,
   SCRABBLE_BOARD_BONUSES,
@@ -230,22 +230,26 @@ export function ScrabbleView({
     <div
       style={{
         width: '100%',
+        maxWidth: '100%',
         height: '100%',
         minHeight: 0,
+        minWidth: 0,
         display: 'flex',
         flexDirection: 'column',
-        gap: '0.35rem',
+        gap: '0.25rem',
         overflow: 'hidden',
         padding: '0.1rem',
       }}
     >
-      <ScorePodium
-        players={[...v.players]}
-        scores={v.scores}
-        lobby={lobby}
-        activePlayerId={v.done ? null : v.currentPlayerId}
-        highlightMap={badges}
-      />
+      <div style={{ width: '100%', maxWidth: '100%', minWidth: 0, overflowX: 'auto', flexShrink: 0, scrollbarWidth: 'none' }}>
+        <ScorePodium
+          players={[...v.players]}
+          scores={v.scores}
+          lobby={lobby}
+          activePlayerId={v.done ? null : v.currentPlayerId}
+          highlightMap={badges}
+        />
+      </div>
 
       {/* Compact Status Header */}
       <div
@@ -285,12 +289,12 @@ export function ScrabbleView({
           )}
         </div>
         <span style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', maxWidth: '100%' }}>
-          {v.lastAction}
+          {formatOutcomeWithNames(lobby, v.lastAction) ?? v.lastAction}
         </span>
       </div>
 
       {/* 15x15 SVG Board */}
-      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 90 }}>
+      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 0 }}>
         <svg
           viewBox={`0 0 ${BOARD_PX} ${BOARD_PX}`}
           role="img"
@@ -422,16 +426,18 @@ export function ScrabbleView({
       {/* Rack & Action Controls Drawer */}
       <div
         style={{
-          maxHeight: '46%',
-          overflowY: 'auto',
+          maxHeight: pendingBlankCell ? '46%' : undefined,
+          overflowY: pendingBlankCell ? 'auto' : 'visible',
           flexShrink: 0,
           display: 'flex',
           flexDirection: 'column',
-          gap: '0.35rem',
-          padding: '0.4rem',
+          gap: '0.25rem',
+          padding: '0.3rem 0.35rem',
           borderRadius: '8px',
           background: 'var(--bg-surface)',
           border: '1px solid var(--border-subtle)',
+          width: '100%',
+          minWidth: 0,
         }}
       >
         {/* Blank Tile Letter Picker */}
@@ -487,10 +493,13 @@ export function ScrabbleView({
         <div
           style={{
             display: 'flex',
-            flexWrap: 'wrap',
+            flexWrap: 'nowrap',
+            overflowX: 'auto',
             alignItems: 'center',
-            justifyContent: 'center',
-            gap: '0.3rem',
+            justifyContent: 'safe center',
+            gap: '0.22rem',
+            width: '100%',
+            scrollbarWidth: 'none',
           }}
         >
           {v.myRack.map((tile, idx) => {
@@ -508,7 +517,8 @@ export function ScrabbleView({
                   position: 'relative',
                   minWidth: 44,
                   minHeight: 44,
-                  padding: '0.2rem 0.45rem',
+                  padding: '0.15rem 0.3rem',
+                  flexShrink: 0,
                   borderRadius: '7px',
                   border: isSelected || isExchangeSelected
                     ? '2px solid #10b981'
@@ -547,7 +557,7 @@ export function ScrabbleView({
 
         {/* Action Buttons */}
         {!v.done && (
-          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'center', gap: '0.35rem' }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'center', gap: '0.25rem' }}>
             {!exchangeMode ? (
               <>
                 <button

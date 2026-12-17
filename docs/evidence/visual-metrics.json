@@ -1,0 +1,1351 @@
+{
+  "generatedAt": "2026-12-17T02:26:21.528Z",
+  "screens": {
+    "auth": [
+      {
+        "vw": 320,
+        "vh": 568,
+        "issues": [],
+        "smallTileButtonsCount": 0
+      },
+      {
+        "vw": 390,
+        "vh": 844,
+        "issues": [],
+        "smallTileButtonsCount": 0
+      },
+      {
+        "vw": 844,
+        "vh": 390,
+        "issues": [],
+        "smallTileButtonsCount": 0
+      },
+      {
+        "vw": 768,
+        "vh": 1024,
+        "issues": [],
+        "smallTileButtonsCount": 0
+      },
+      {
+        "vw": 1440,
+        "vh": 900,
+        "issues": [],
+        "smallTileButtonsCount": 0
+      }
+    ],
+    "lobby": [
+      {
+        "vw": 320,
+        "vh": 568,
+        "issues": [],
+        "smallTileButtonsCount": 0
+      },
+      {
+        "vw": 390,
+        "vh": 844,
+        "issues": [],
+        "smallTileButtonsCount": 0
+      },
+      {
+        "vw": 844,
+        "vh": 390,
+        "issues": [],
+        "smallTileButtonsCount": 0
+      },
+      {
+        "vw": 768,
+        "vh": 1024,
+        "issues": [],
+        "smallTileButtonsCount": 0
+      },
+      {
+        "vw": 1440,
+        "vh": 900,
+        "issues": [],
+        "smallTileButtonsCount": 0
+      }
+    ]
+  },
+  "games": {
+    "connect-four": {
+      "name": "Connect Four",
+      "engine": "turn",
+      "loadMs": 203,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "connect-four-way": {
+      "name": "Connect Four-Way",
+      "engine": "turn",
+      "loadMs": 134,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "tic-tac-toe": {
+      "name": "Tic-Tac-Toe",
+      "engine": "turn",
+      "loadMs": 136,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "triple-tac": {
+      "name": "Triple Tac",
+      "engine": "turn",
+      "loadMs": 137,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "dots-and-boxes": {
+      "name": "Dots and Boxes",
+      "engine": "turn",
+      "loadMs": 138,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "chinese-checkers": {
+      "name": "Chinese Checkers",
+      "engine": "turn",
+      "loadMs": 136,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "snakes-and-ladders": {
+      "name": "Snakes and Ladders",
+      "engine": "turn",
+      "loadMs": 149,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "ludo": {
+      "name": "Ludo",
+      "engine": "turn",
+      "loadMs": 141,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "pig-dice": {
+      "name": "Pig Dice",
+      "engine": "turn",
+      "loadMs": 137,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "liars-dice": {
+      "name": "Liar's Dice",
+      "engine": "turn",
+      "loadMs": 137,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "nim": {
+      "name": "Nim",
+      "engine": "turn",
+      "loadMs": 140,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "crazy-eights": {
+      "name": "Crazy Eights",
+      "engine": "cards",
+      "loadMs": 161,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "cheat": {
+      "name": "Cheat",
+      "engine": "cards",
+      "loadMs": 139,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "hearts": {
+      "name": "Hearts",
+      "engine": "cards",
+      "loadMs": 138,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "memory-match": {
+      "name": "Memory Match",
+      "engine": "cards",
+      "loadMs": 138,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "set": {
+      "name": "Set",
+      "engine": "cards",
+      "loadMs": 141,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "war": {
+      "name": "War",
+      "engine": "cards",
+      "loadMs": 137,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "rummy": {
+      "name": "Rummy (Indian 13-card)",
+      "engine": "cards",
+      "loadMs": 149,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "pictionary": {
+      "name": "Pictionary",
+      "engine": "draw",
+      "loadMs": 141,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "skribbl": {
+      "name": "skribbl.io",
+      "engine": "draw",
+      "loadMs": 139,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "gartic-phone": {
+      "name": "Gartic Phone",
+      "engine": "draw",
+      "loadMs": 149,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "fake-artist": {
+      "name": "A Fake Artist Goes to New York",
+      "engine": "draw",
+      "loadMs": 136,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "name-place-animal-thing": {
+      "name": "Name Place Animal Thing",
+      "engine": "word",
+      "loadMs": 132,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "word-chain": {
+      "name": "Word Chain",
+      "engine": "word",
+      "loadMs": 134,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "antakshari": {
+      "name": "Antakshari",
+      "engine": "prompts",
+      "loadMs": 148,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "emoji-riddle": {
+      "name": "Emoji Riddle",
+      "engine": "word",
+      "loadMs": 137,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "raja-chor-sipahi": {
+      "name": "Raja, Chor, Sipahi",
+      "engine": "secret",
+      "loadMs": 137,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "alibi": {
+      "name": "Alibi",
+      "engine": "prompts",
+      "loadMs": 140,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "ktane": {
+      "name": "Keep Talking and Nobody Explodes",
+      "engine": "secret",
+      "loadMs": 138,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "codenames": {
+      "name": "Codenames",
+      "engine": "word",
+      "loadMs": 138,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "wavelength": {
+      "name": "Wavelength",
+      "engine": "secret",
+      "loadMs": 194,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "blind-architect": {
+      "name": "Blind Architect",
+      "engine": "draw",
+      "loadMs": 141,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "mind-meld": {
+      "name": "Mind Meld",
+      "engine": "word",
+      "loadMs": 137,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "split-or-steal": {
+      "name": "Split or Steal",
+      "engine": "secret",
+      "loadMs": 138,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "lifeboat-story": {
+      "name": "Lifeboat Story",
+      "engine": "prompts",
+      "loadMs": 136,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "pong": {
+      "name": "Pong",
+      "engine": "live",
+      "loadMs": 137,
+      "fps": {
+        "avgFps": 64,
+        "minFps": 60,
+        "maxFrameMs": 17,
+        "frames": 27
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "three-sided-pong": {
+      "name": "Three-sided Pong",
+      "engine": "live",
+      "loadMs": 135,
+      "fps": {
+        "avgFps": 64,
+        "minFps": 60,
+        "maxFrameMs": 17,
+        "frames": 27
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "tank-trouble": {
+      "name": "Tank Trouble",
+      "engine": "physics",
+      "loadMs": 135,
+      "fps": {
+        "avgFps": 64,
+        "minFps": 60,
+        "maxFrameMs": 17,
+        "frames": 27
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "slither-io": {
+      "name": "Slither.io",
+      "engine": "live",
+      "loadMs": 138,
+      "fps": {
+        "avgFps": 62,
+        "minFps": 60,
+        "maxFrameMs": 17,
+        "frames": 26
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "truth-or-dare": {
+      "name": "Truth or Dare",
+      "engine": "prompts",
+      "loadMs": 138,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "never-have-i-ever": {
+      "name": "Never Have I Ever",
+      "engine": "prompts",
+      "loadMs": 140,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "most-likely-to": {
+      "name": "Most Likely To",
+      "engine": "prompts",
+      "loadMs": 150,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "how-well-do-you-know-me": {
+      "name": "How Well Do You Know Me",
+      "engine": "secret",
+      "loadMs": 135,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "two-truths-one-lie": {
+      "name": "Two Truths, One Lie",
+      "engine": "secret",
+      "loadMs": 135,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "compliment-roulette": {
+      "name": "Compliment Roulette",
+      "engine": "prompts",
+      "loadMs": 138,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "memory-lane": {
+      "name": "Memory Lane",
+      "engine": "prompts",
+      "loadMs": 139,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "time-capsule": {
+      "name": "Time Capsule",
+      "engine": "prompts",
+      "loadMs": 137,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "catan": {
+      "name": "Catan",
+      "engine": "turn",
+      "loadMs": 156,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "uno": {
+      "name": "Uno",
+      "engine": "cards",
+      "loadMs": 139,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "monopoly": {
+      "name": "Monopoly",
+      "engine": "turn",
+      "loadMs": 146,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "carrom": {
+      "name": "Carrom",
+      "engine": "physics",
+      "loadMs": 139,
+      "fps": {
+        "avgFps": 64,
+        "minFps": 60,
+        "maxFrameMs": 17,
+        "frames": 27
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "battleship": {
+      "name": "Battleship",
+      "engine": "turn",
+      "loadMs": 137,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "hand-cricket": {
+      "name": "Hand Cricket",
+      "engine": "secret",
+      "loadMs": 138,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "tambola": {
+      "name": "Tambola",
+      "engine": "turn",
+      "loadMs": 137,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "hangman": {
+      "name": "Hangman",
+      "engine": "word",
+      "loadMs": 140,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "hangman-duel": {
+      "name": "Hangman Duel",
+      "engine": "word",
+      "loadMs": 139,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "mario-kart": {
+      "name": "Mario Kart",
+      "engine": "live",
+      "loadMs": 138,
+      "fps": {
+        "avgFps": 63,
+        "minFps": 60,
+        "maxFrameMs": 17,
+        "frames": 27
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "chrome-dino": {
+      "name": "Chrome Dino",
+      "engine": "live",
+      "loadMs": 143,
+      "fps": {
+        "avgFps": 62,
+        "minFps": 60,
+        "maxFrameMs": 17,
+        "frames": 27
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "splatoon": {
+      "name": "Splatoon",
+      "engine": "live",
+      "loadMs": 138,
+      "fps": {
+        "avgFps": 64,
+        "minFps": 60,
+        "maxFrameMs": 17,
+        "frames": 28
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "worms": {
+      "name": "Worms",
+      "engine": "physics",
+      "loadMs": 140,
+      "fps": {
+        "avgFps": 64,
+        "minFps": 60,
+        "maxFrameMs": 17,
+        "frames": 27
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "asteroids": {
+      "name": "Asteroids",
+      "engine": "live",
+      "loadMs": 137,
+      "fps": {
+        "avgFps": 62,
+        "minFps": 60,
+        "maxFrameMs": 17,
+        "frames": 26
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "bomberman": {
+      "name": "Bomberman",
+      "engine": "live",
+      "loadMs": 139,
+      "fps": {
+        "avgFps": 64,
+        "minFps": 60,
+        "maxFrameMs": 17,
+        "frames": 27
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "zombie-last-stand": {
+      "name": "Zombie Last Stand",
+      "engine": "live",
+      "loadMs": 140,
+      "fps": {
+        "avgFps": 64,
+        "minFps": 60,
+        "maxFrameMs": 17,
+        "frames": 28
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "would-you-rather": {
+      "name": "Would You Rather",
+      "engine": "prompts",
+      "loadMs": 148,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "hot-seat": {
+      "name": "Hot Seat",
+      "engine": "prompts",
+      "loadMs": 136,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "fibbage": {
+      "name": "Fibbage",
+      "engine": "secret",
+      "loadMs": 148,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "chess": {
+      "name": "Chess",
+      "engine": "turn",
+      "loadMs": 147,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 64,
+      "pass": true
+    },
+    "draughts": {
+      "name": "Draughts",
+      "engine": "turn",
+      "loadMs": 134,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 64,
+      "pass": true
+    },
+    "othello": {
+      "name": "Othello",
+      "engine": "turn",
+      "loadMs": 136,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 64,
+      "pass": true
+    },
+    "sequence": {
+      "name": "Sequence",
+      "engine": "cards",
+      "loadMs": 133,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "scrabble": {
+      "name": "Scrabble",
+      "engine": "word",
+      "loadMs": 147,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "dominoes": {
+      "name": "Dominoes",
+      "engine": "turn",
+      "loadMs": 137,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "jenga": {
+      "name": "Jenga",
+      "engine": "physics",
+      "loadMs": 133,
+      "fps": {
+        "avgFps": 64,
+        "minFps": 60,
+        "maxFrameMs": 17,
+        "frames": 27
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "exploding-kittens": {
+      "name": "Exploding Kittens",
+      "engine": "cards",
+      "loadMs": 133,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "teen-patti": {
+      "name": "Teen Patti",
+      "engine": "cards",
+      "loadMs": 135,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "satte-pe-satta": {
+      "name": "Satte pe Satta",
+      "engine": "cards",
+      "loadMs": 139,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "mendicot": {
+      "name": "Mendicot",
+      "engine": "cards",
+      "loadMs": 137,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "mafia": {
+      "name": "Mafia",
+      "engine": "secret",
+      "loadMs": 136,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "dumb-charades": {
+      "name": "Dumb Charades",
+      "engine": "prompts",
+      "loadMs": 136,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "taboo": {
+      "name": "Taboo",
+      "engine": "word",
+      "loadMs": 136,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "20-questions": {
+      "name": "20 Questions",
+      "engine": "prompts",
+      "loadMs": 152,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "atlas": {
+      "name": "Atlas",
+      "engine": "word",
+      "loadMs": 149,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "book-cricket": {
+      "name": "Book Cricket",
+      "engine": "turn",
+      "loadMs": 136,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "air-hockey": {
+      "name": "Air Hockey",
+      "engine": "physics",
+      "loadMs": 139,
+      "fps": {
+        "avgFps": 64,
+        "minFps": 60,
+        "maxFrameMs": 17,
+        "frames": 27
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "puzzle-bobble": {
+      "name": "Puzzle Bobble",
+      "engine": "physics",
+      "loadMs": 136,
+      "fps": {
+        "avgFps": 64,
+        "minFps": 60,
+        "maxFrameMs": 17,
+        "frames": 27
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "backgammon": {
+      "name": "Backgammon",
+      "engine": "turn",
+      "loadMs": 138,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "mancala": {
+      "name": "Mancala",
+      "engine": "turn",
+      "loadMs": 135,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 12,
+      "pass": true
+    },
+    "go": {
+      "name": "Go (9×9, 13×13, 19×19)",
+      "engine": "turn",
+      "loadMs": 135,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "gomoku": {
+      "name": "Gomoku",
+      "engine": "turn",
+      "loadMs": 137,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "nine-mens-morris": {
+      "name": "Nine Men's Morris",
+      "engine": "turn",
+      "loadMs": 138,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "hex": {
+      "name": "Hex",
+      "engine": "turn",
+      "loadMs": 136,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "quoridor": {
+      "name": "Quoridor",
+      "engine": "turn",
+      "loadMs": 136,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "blokus": {
+      "name": "Blokus",
+      "engine": "turn",
+      "loadMs": 141,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "ticket-to-ride": {
+      "name": "Ticket to Ride",
+      "engine": "turn",
+      "loadMs": 135,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "carcassonne": {
+      "name": "Carcassonne",
+      "engine": "turn",
+      "loadMs": 137,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "splendor": {
+      "name": "Splendor",
+      "engine": "turn",
+      "loadMs": 136,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "azul": {
+      "name": "Azul",
+      "engine": "turn",
+      "loadMs": 134,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "cluedo": {
+      "name": "Cluedo",
+      "engine": "secret",
+      "loadMs": 182,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "risk": {
+      "name": "Risk",
+      "engine": "turn",
+      "loadMs": 147,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "8-ball-pool": {
+      "name": "8-Ball Pool",
+      "engine": "physics",
+      "loadMs": 138,
+      "fps": {
+        "avgFps": 64,
+        "minFps": 60,
+        "maxFrameMs": 17,
+        "frames": 27
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "mini-golf": {
+      "name": "Mini Golf",
+      "engine": "physics",
+      "loadMs": 134,
+      "fps": {
+        "avgFps": 64,
+        "minFps": 60,
+        "maxFrameMs": 17,
+        "frames": 27
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "darts": {
+      "name": "Darts",
+      "engine": "physics",
+      "loadMs": 141,
+      "fps": {
+        "avgFps": 64,
+        "minFps": 60,
+        "maxFrameMs": 17,
+        "frames": 28
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "bowling": {
+      "name": "Bowling",
+      "engine": "physics",
+      "loadMs": 138,
+      "fps": {
+        "avgFps": 64,
+        "minFps": 60,
+        "maxFrameMs": 17,
+        "frames": 27
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "wordle": {
+      "name": "Wordle",
+      "engine": "word",
+      "loadMs": 141,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "minesweeper-race": {
+      "name": "Minesweeper Race",
+      "engine": "turn",
+      "loadMs": 139,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "sudoku-race": {
+      "name": "Sudoku Race",
+      "engine": "turn",
+      "loadMs": 139,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "tetris": {
+      "name": "Tetris",
+      "engine": "live",
+      "loadMs": 139,
+      "fps": {
+        "avgFps": 64,
+        "minFps": 60,
+        "maxFrameMs": 17,
+        "frames": 27
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "agar-io": {
+      "name": "Agar.io",
+      "engine": "live",
+      "loadMs": 134,
+      "fps": {
+        "avgFps": 62,
+        "minFps": 60,
+        "maxFrameMs": 17,
+        "frames": 26
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "among-us": {
+      "name": "Among Us",
+      "engine": "live",
+      "loadMs": 140,
+      "fps": {
+        "avgFps": 62,
+        "minFps": 30,
+        "maxFrameMs": 33,
+        "frames": 27
+      },
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "yes-or-no": {
+      "name": "Yes or No",
+      "engine": "prompts",
+      "loadMs": 153,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "this-or-that": {
+      "name": "This or That",
+      "engine": "prompts",
+      "loadMs": 188,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "paranoia": {
+      "name": "Paranoia",
+      "engine": "prompts",
+      "loadMs": 156,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "cards-against-humanity": {
+      "name": "Cards Against Humanity",
+      "engine": "cards",
+      "loadMs": 137,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "heads-up": {
+      "name": "Heads Up!",
+      "engine": "prompts",
+      "loadMs": 138,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "spin-the-bottle": {
+      "name": "Spin the Bottle",
+      "engine": "prompts",
+      "loadMs": 137,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "kings-cup": {
+      "name": "King's Cup",
+      "engine": "cards",
+      "loadMs": 140,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    },
+    "hot-takes": {
+      "name": "Hot Takes",
+      "engine": "prompts",
+      "loadMs": 136,
+      "fps": null,
+      "errors": [],
+      "issues": [],
+      "smallTileButtonsMax": 0,
+      "pass": true
+    }
+  }
+}

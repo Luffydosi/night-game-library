@@ -1,7 +1,7 @@
 import React, { useRef, useState } from 'react';
 import type { StrokePoint } from '@ngl/engines';
 import type { GameViewProps } from '../views';
-import { playerLabel } from '../shared/ScorePodium';
+import { formatOutcomeWithNames, playerLabel } from '../shared/ScorePodium';
 import type { PictionaryMove, PictionaryViewState } from './rules';
 
 const PALETTE: ReadonlyArray<{ label: string; hex: string }> = [
@@ -509,7 +509,7 @@ export function PictionaryView({
         {v.phase === 'reveal' && !v.done && (
           <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '0.4rem' }}>
             <span style={{ fontSize: 'var(--text-xs)', color: 'var(--text-secondary)' }}>
-              {v.lastAction}
+              {formatOutcomeWithNames(lobby, v.lastAction)}
             </span>
             <button
               type="button"

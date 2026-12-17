@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { GameViewProps } from '../views';
 import { getDisplayName } from '../shared/BoardArt';
+import { formatOutcomeWithNames } from '../shared/ScorePodium';
 import {
   ADJACENCY,
   CONTINENTS,
@@ -313,6 +314,8 @@ export function RiskView({ view, userId, lobby, onSendMove }: GameViewProps) {
                 key={ps.id}
                 className="badge"
                 style={{
+                  fontSize: '10px',
+                  padding: '0.08rem 0.34rem',
                   borderColor: active ? hex : 'var(--border-subtle)',
                   background: active ? 'var(--bg-card)' : 'var(--bg-elevated)',
                   opacity: ps.territories === 0 ? 0.45 : 1,
@@ -505,11 +508,11 @@ export function RiskView({ view, userId, lobby, onSendMove }: GameViewProps) {
       {/* Scrollable Control Drawer */}
       <div
         style={{
-          maxHeight: '46%',
+          maxHeight: '34%',
           overflowY: 'auto',
           display: 'flex',
           flexDirection: 'column',
-          gap: '0.3rem',
+          gap: '0.25rem',
           flexShrink: 0,
         }}
       >
@@ -524,7 +527,7 @@ export function RiskView({ view, userId, lobby, onSendMove }: GameViewProps) {
             color: 'var(--accent-primary)',
           }}
         >
-          <span>{v.lastAction}</span>
+          <span>{formatOutcomeWithNames(lobby, v.lastAction) ?? v.lastAction}</span>
           {v.lastBattle && (
             <span style={{ color: 'var(--text-secondary)' }}>
               Dice: ATK [{v.lastBattle.attackerDice.join(',')}] vs DEF [

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { GameViewProps } from '../views';
-import { UiIcon } from '../shared/BoardArt';
+import { getDisplayName, UiIcon } from '../shared/BoardArt';
+import { formatOutcomeWithNames } from '../shared/ScorePodium';
 import {
   canAffordSplendorCard,
   GEM_COLORS,
@@ -21,7 +22,7 @@ const GEM_META: Record<TokenColor, { label: string; bg: string; ink: string; sho
   gold: { label: 'Gold', bg: '#f59e0b', ink: '#1e1b08', short: 'Au' },
 };
 
-export function SplendorView({ view, userId, onSendMove }: GameViewProps) {
+export function SplendorView({ view, userId, lobby, onSendMove }: GameViewProps) {
   const v = view as {
     players: string[];
     currentPlayer: string;
@@ -116,10 +117,10 @@ export function SplendorView({ view, userId, onSendMove }: GameViewProps) {
             ? 'Match Complete!'
             : isMyTurn
               ? 'Your turn — take gems, reserve, or buy a card'
-              : `Waiting for ${v.currentPlayer}`}
+              : `Waiting for ${getDisplayName(lobby, v.currentPlayer)}`}
           {v.finalRoundTriggered && !v.done ? ' · FINAL ROUND!' : ''}
         </span>
-        <span style={{ color: 'var(--accent-primary)' }}>{v.lastAction}</span>
+        <span style={{ color: 'var(--accent-primary)' }}>{formatOutcomeWithNames(lobby, v.lastAction) ?? v.lastAction}</span>
       </div>
 
       {/* Nobles + Bank */}

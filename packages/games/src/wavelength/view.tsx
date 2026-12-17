@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import type { GameViewProps } from '../views';
-import { playerLabel } from '../shared/ScorePodium';
+import { formatOutcomeWithNames, playerLabel } from '../shared/ScorePodium';
 import type { WavelengthMove, WavelengthViewState } from './rules';
 
 const SVG_W = 320;
@@ -328,14 +328,14 @@ export function WavelengthView({
 
               {!v.done && v.phase !== 'reveal' && (
                 <text
-                  x={DIAL_CX}
+                  x={10}
                   y={14}
-                  textAnchor="middle"
+                  textAnchor="start"
                   fontSize="8.5"
                   fontWeight="700"
                   fill="#38bdf8"
                 >
-                  PSYCHIC TARGET: {v.target}
+                  TARGET: {v.target}
                 </text>
               )}
             </g>
@@ -659,7 +659,7 @@ export function WavelengthView({
             }}
           >
             <span style={{ fontSize: 'var(--text-xs)', color: 'var(--text-secondary)' }}>
-              {v.lastAction}
+              {formatOutcomeWithNames(lobby, v.lastAction)}
             </span>
             <button
               type="button"

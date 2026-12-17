@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import type { GameViewProps } from '../views';
-import { ScorePodium, playerLabel } from '../shared/ScorePodium';
+import { ScorePodium, formatOutcomeWithNames, playerLabel } from '../shared/ScorePodium';
 import {
   KEYPAD_SYMBOL_NAMES,
   SIMON_COLORS,
@@ -516,7 +516,7 @@ function BombModuleCard({
           <div
             style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(4, minmax(0, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(52px, 1fr))',
               gap: '0.35rem',
             }}
           >
@@ -877,7 +877,7 @@ export function KtaneView({
             fontWeight: v.done ? 700 : 500,
           }}
         >
-          {v.lastAction}
+          {formatOutcomeWithNames(lobby, v.lastAction)}
         </div>
       </div>
 
