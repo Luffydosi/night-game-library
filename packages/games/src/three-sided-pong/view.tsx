@@ -1,7 +1,9 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import type { GameViewProps } from '../views';
+import { UiIcon } from '../shared/BoardArt';
 import { ScorePodium, playerLabel } from '../shared/ScorePodium';
 import { readNormalizedSvgPoint, useLiveController } from '../shared/liveInput';
+import { playGameSfx } from '../shared/sfx';
 import {
   THREE_PONG_SIDES,
   THREE_PONG_VERTICES,
@@ -31,6 +33,15 @@ export function ThreeSidedPongView({
     onLiveInput,
   });
 
+  const totalLives = s.players.reduce((sum, p) => sum + (s.lives[p] ?? 0), 0);
+  const prevLivesRef = useRef<number | null>(null);
+  useEffect(() => {
+    if (prevLivesRef.current !== null && totalLives < prevLivesRef.current) {
+      playGameSfx('hit');
+    }
+    prevLivesRef.current = totalLives;
+  }, [totalLives]);
+
   const handlePointer = (e: { currentTarget: unknown; clientX: number; clientY: number }) => {
     const pt = readNormalizedSvgPoint(e.currentTarget, e.clientX, e.clientY);
     if (!pt) return;
@@ -47,14 +58,15 @@ export function ThreeSidedPongView({
         </span>
         <span style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap', fontSize: 'var(--text-xs)' }}>
           {s.players.map((p, idx) => (
-            <span key={p} style={{ color: PLAYER_COLORS[idx], fontWeight: 700 }}>
-              {playerLabel(lobby, p)}: {s.lives[p] ?? 0}❤
+            <span key={p} style={{ color: PLAYER_COLORS[idx], fontWeight: 700, display: 'inline-flex', alignItems: 'center', gap: 3 }}>
+              {playerLabel(lobby, p)}: {s.lives[p] ?? 0}
+              <UiIcon name="heart" size={11} color={PLAYER_COLORS[idx]} />
             </span>
           ))}
         </span>
       </div>
 
-      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 110 }}>
+      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 0 }}>
         <svg
           viewBox={`0 0 ${TP_WIDTH} ${TP_HEIGHT}`}
           preserveAspectRatio="xMidYMid meet"

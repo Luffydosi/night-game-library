@@ -83,7 +83,7 @@ test.describe('Phase (e) Batch M6-A live & physics games E2E, reconnect & 21-vie
       }
       await s1.page.reload();
       await s1.page.goto(BASE_URL);
-      await expect(s1.page.getByText(/Pong/i).first()).toBeVisible({ timeout: 10000 });
+      await expect(s1.page.getByLabel('Pong arena')).toBeVisible({ timeout: 10000 });
       await concedeSeatedLiveGame(pages, s1.page);
       await returnToLobby(pages);
 

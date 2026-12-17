@@ -7,6 +7,7 @@ export interface LiveInputPayload {
   readonly aimY?: number;
   readonly fire?: boolean;
   readonly ability?: boolean;
+  readonly hold?: boolean;
 }
 
 export interface LiveInputFrame {

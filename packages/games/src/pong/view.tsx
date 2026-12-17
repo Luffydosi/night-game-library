@@ -1,7 +1,8 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import type { GameViewProps } from '../views';
 import { ScorePodium, playerLabel } from '../shared/ScorePodium';
 import { readNormalizedSvgPoint, useLiveController } from '../shared/liveInput';
+import { playGameSfx } from '../shared/sfx';
 import {
   PONG_BALL_R,
   PONG_HEIGHT,
@@ -33,6 +34,15 @@ export function PongView({
     onLiveInput,
   });
 
+  const totalScore = (s.scores[p0] ?? 0) + (s.scores[p1] ?? 0);
+  const prevScoreRef = useRef<number | null>(null);
+  useEffect(() => {
+    if (prevScoreRef.current !== null && totalScore > prevScoreRef.current) {
+      playGameSfx('score');
+    }
+    prevScoreRef.current = totalScore;
+  }, [totalScore]);
+
   const handlePointer = (e: { currentTarget: unknown; clientX: number; clientY: number }) => {
     const pt = readNormalizedSvgPoint(e.currentTarget, e.clientX, e.clientY);
     if (!pt) return;
@@ -50,7 +60,7 @@ export function PongView({
         </span>
       </div>
 
-      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 110 }}>
+      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 0 }}>
         <svg
           viewBox={`0 0 ${PONG_WIDTH} ${PONG_HEIGHT}`}
           preserveAspectRatio="xMidYMid meet"

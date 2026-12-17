@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import type { GameViewProps } from '../views';
 import { ScorePodium, playerLabel } from '../shared/ScorePodium';
 import { readNormalizedSvgPoint } from '../shared/liveInput';
+import { playGameSfx, vibrateGame } from '../shared/sfx';
 import {
   DARTBOARD_SECTORS,
   sectorTargetPoint,
@@ -42,6 +43,8 @@ export function DartsView({
 
   const throwAt = (x: number, y: number) => {
     if (!isMyTurn) return;
+    playGameSfx(x === 0 && y === 0 ? 'score' : 'hit');
+    vibrateGame(12);
     setAim({ x, y });
     onSendMove({ type: 'throw', targetX: x, targetY: y });
   };
@@ -84,7 +87,7 @@ export function DartsView({
         ))}
       </div>
 
-      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 110 }}>
+      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 0 }}>
         <svg
           viewBox="0 0 420 420"
           preserveAspectRatio="xMidYMid meet"

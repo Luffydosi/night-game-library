@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import type { GameViewProps } from '../views';
 import { ScorePodium, playerLabel } from '../shared/ScorePodium';
 import { readNormalizedSvgPoint } from '../shared/liveInput';
+import { playGameSfx, vibrateGame } from '../shared/sfx';
 import {
   CARROM_COIN_R,
   CARROM_POCKET_R,
@@ -26,6 +27,8 @@ export function CarromView({
 
   const strikeToward = (targetX: number, targetY: number) => {
     if (!isMyTurn) return;
+    playGameSfx('hit');
+    vibrateGame(16);
     const pIdx = s.turnIndex;
     const total = s.players.length;
     const sx = total === 2 ? (pIdx === 0 ? 300 + baselineOffset : 300 - baselineOffset) : pIdx === 0 ? 300 + baselineOffset : pIdx === 2 ? 300 - baselineOffset : pIdx === 1 ? 502 : 98;
@@ -44,7 +47,7 @@ export function CarromView({
         <span style={{ fontSize: 'var(--text-xs)' }}>{s.lastMessage}</span>
       </div>
 
-      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 110 }}>
+      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 0 }}>
         <svg
           viewBox={`0 0 ${CARROM_SIZE} ${CARROM_SIZE}`}
           preserveAspectRatio="xMidYMid meet"

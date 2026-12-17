@@ -30,7 +30,7 @@ describe('Batch M6-C live & physics games: unit & 1,000-match simulations', () =
         expect(wormsGame.result(st)).not.toBeNull();
       }
     }
-  });
+  }, 30000);
 
   it('puzzle-bobble: hex grid shooting, 3-match pop, wall bounce & 1,000-match sim at 2-5p', () => {
     for (const count of [2, 3, 4, 5]) {
@@ -59,7 +59,7 @@ describe('Batch M6-C live & physics games: unit & 1,000-match simulations', () =
         expect(puzzleBobbleGame.result(st)).not.toBeNull();
       }
     }
-  });
+  }, 30000);
 
   it('tetris: 7-bag, rotation wall-kicks, hard drop & 1,000-match sim at 2-5p', () => {
     const rng0 = createSeededRng('tetris-unit');

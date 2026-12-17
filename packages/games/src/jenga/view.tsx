@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import type { GameViewProps } from '../views';
 import { ScorePodium, playerLabel } from '../shared/ScorePodium';
+import { playGameSfx, vibrateGame } from '../shared/sfx';
 import { getMaxPullableLayer, type JengaState } from './rules';
 
 export function JengaView({
@@ -31,7 +32,7 @@ export function JengaView({
         <span style={{ fontSize: 'var(--text-xs)' }}>{s.lastMessage}</span>
       </div>
 
-      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 110 }}>
+      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 0 }}>
         <svg
           viewBox={`0 0 320 ${svgH}`}
           preserveAspectRatio="xMidYMid meet"
@@ -84,6 +85,8 @@ export function JengaView({
                       style={{ cursor: isMyTurn && pullable ? 'pointer' : 'default' }}
                       onClick={() => {
                         if (!isMyTurn || !pullable) return;
+                        playGameSfx('tap');
+                        vibrateGame(10);
                         setSelected({ layer: layerIdx, slot });
                       }}
                     >
@@ -96,6 +99,16 @@ export function JengaView({
                         fill={fill}
                         stroke={isSel ? '#ffffff' : '#78350f'}
                         strokeWidth={isSel ? 2 : 1.2}
+                      />
+                      <line
+                        x1={bx + 4}
+                        y1={by + 3.5}
+                        x2={bx + bw - 4}
+                        y2={by + 3.5}
+                        stroke={isSel ? '#fef3c7' : '#f5d0a9'}
+                        strokeWidth={1}
+                        strokeOpacity={0.55}
+                        strokeLinecap="round"
                       />
                     </g>
                   );
@@ -115,6 +128,8 @@ export function JengaView({
               disabled={!isMyTurn}
               onClick={() => {
                 if (selected && s.layers[selected.layer]?.[selected.slot] && selected.layer <= maxLayer) {
+                  playGameSfx('move');
+                  vibrateGame(16);
                   onSendMove({ type: 'pull', layer: selected.layer, slot: selected.slot });
                   setSelected(null);
                   return;
@@ -124,6 +139,8 @@ export function JengaView({
                   const row = s.layers[l]!;
                   const open = ([1, 0, 2] as const).find((sl) => row[sl] !== null);
                   if (open !== undefined) {
+                    playGameSfx('move');
+                    vibrateGame(16);
                     onSendMove({ type: 'pull', layer: l, slot: open });
                     return;
                   }

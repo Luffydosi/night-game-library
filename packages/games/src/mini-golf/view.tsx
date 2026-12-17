@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import type { GameViewProps } from '../views';
 import { ScorePodium, playerLabel } from '../shared/ScorePodium';
 import { readNormalizedSvgPoint } from '../shared/liveInput';
+import { playGameSfx, vibrateGame } from '../shared/sfx';
 import {
   GOLF_BALL_R,
   GOLF_CUP_R,
@@ -30,6 +31,8 @@ export function MiniGolfView({
 
   const puttToward = (tx: number, ty: number) => {
     if (!isMyTurn) return;
+    playGameSfx('tap');
+    vibrateGame(12);
     const angleDeg = (Math.atan2(ty - myBall.y, tx - myBall.x) * 180) / Math.PI;
     onSendMove({ type: 'putt', angleDeg, power });
   };
@@ -57,7 +60,7 @@ export function MiniGolfView({
         ))}
       </div>
 
-      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 110 }}>
+      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 0 }}>
         <svg
           viewBox={`0 0 ${GOLF_W} ${GOLF_H}`}
           preserveAspectRatio="xMidYMid meet"

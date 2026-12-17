@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import type { GameViewProps } from '../views';
 import { ScorePodium, playerLabel } from '../shared/ScorePodium';
 import { readNormalizedSvgPoint } from '../shared/liveInput';
+import { playGameSfx, vibrateGame } from '../shared/sfx';
 import {
   POOL_BALL_R,
   POOL_H,
@@ -46,6 +47,8 @@ export function EightBallPoolView({
 
   const shootToward = (targetX: number, targetY: number) => {
     if (!isMyTurn) return;
+    playGameSfx('hit');
+    vibrateGame(16);
     const angleDeg = (Math.atan2(targetY - cue.y, targetX - cue.x) * 180) / Math.PI;
     onSendMove({ type: 'shot', angleDeg, power });
   };
@@ -61,7 +64,7 @@ export function EightBallPoolView({
         <span style={{ fontSize: 'var(--text-xs)' }}>{s.lastMessage}</span>
       </div>
 
-      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 110 }}>
+      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 0 }}>
         <svg
           viewBox={`0 0 ${POOL_W} ${POOL_H}`}
           preserveAspectRatio="xMidYMid meet"

@@ -33,7 +33,7 @@ export interface UseLiveControllerOptions {
  */
 export function useLiveController({ enabled, onLiveInput }: UseLiveControllerOptions) {
   const seqRef = useRef(1);
-  const currentRef = useRef<LiveInputPayload>({ dx: 0, dy: 0, fire: false, ability: false });
+  const currentRef = useRef<LiveInputPayload>({ dx: 0, dy: 0, fire: false, ability: false, hold: false });
   const lastSentAtRef = useRef(0);
   const callbackRef = useRef(onLiveInput);
   callbackRef.current = onLiveInput;
@@ -81,6 +81,7 @@ export function useLiveController({ enabled, onLiveInput }: UseLiveControllerOpt
           dy,
           fire: keys.has('Space'),
           ability: keys.has('ShiftLeft') || keys.has('ShiftRight'),
+          hold: keys.has('KeyC'),
         },
         force
       );
@@ -107,9 +108,10 @@ export function useLiveController({ enabled, onLiveInput }: UseLiveControllerOpt
           'Space',
           'ShiftLeft',
           'ShiftRight',
+          'KeyC',
         ].includes(e.code)
       ) {
-        const isEdge = e.code === 'Space' || e.code.startsWith('Shift');
+        const isEdge = e.code === 'Space' || e.code.startsWith('Shift') || e.code === 'KeyC';
         keys.add(e.code);
         flushKeys(isEdge);
       }
@@ -119,7 +121,7 @@ export function useLiveController({ enabled, onLiveInput }: UseLiveControllerOpt
       const e = raw as { code?: string };
       if (!e.code) return;
       if (keys.delete(e.code)) {
-        flushKeys(e.code === 'Space' || e.code.startsWith('Shift'));
+        flushKeys(e.code === 'Space' || e.code.startsWith('Shift') || e.code === 'KeyC');
       }
     };
 

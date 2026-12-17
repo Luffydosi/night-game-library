@@ -1,7 +1,8 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import type { GameViewProps } from '../views';
 import { ScorePodium, playerLabel } from '../shared/ScorePodium';
 import { readNormalizedSvgPoint, useLiveController } from '../shared/liveInput';
+import { playGameSfx } from '../shared/sfx';
 import {
   AH_GOAL_BOTTOM,
   AH_GOAL_TOP,
@@ -30,6 +31,15 @@ export function AirHockeyView({
     onLiveInput,
   });
 
+  const totalGoals = (s.scores[p0] ?? 0) + (s.scores[p1] ?? 0);
+  const prevGoalsRef = useRef<number | null>(null);
+  useEffect(() => {
+    if (prevGoalsRef.current !== null && totalGoals > prevGoalsRef.current) {
+      playGameSfx('score');
+    }
+    prevGoalsRef.current = totalGoals;
+  }, [totalGoals]);
+
   const handlePointer = (e: { currentTarget: unknown; clientX: number; clientY: number }) => {
     const pt = readNormalizedSvgPoint(e.currentTarget, e.clientX, e.clientY);
     if (!pt) return;
@@ -51,7 +61,7 @@ export function AirHockeyView({
         </span>
       </div>
 
-      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 110 }}>
+      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 0 }}>
         <svg
           viewBox={`0 0 ${AH_WIDTH} ${AH_HEIGHT}`}
           preserveAspectRatio="xMidYMid meet"

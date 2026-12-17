@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import type { GameViewProps } from '../views';
 import { ScorePodium, playerLabel } from '../shared/ScorePodium';
+import { playGameSfx, vibrateGame } from '../shared/sfx';
 import { BOWL_LANE_H, BOWL_LANE_W, type BowlingState } from './rules';
 
 const PIN_COORDS: ReadonlyArray<{ num: number; x: number; y: number }> = [
@@ -33,6 +34,8 @@ export function BowlingView({
 
   const rollBall = (power: number) => {
     if (!isMyTurn) return;
+    playGameSfx('hit');
+    vibrateGame(18);
     onSendMove({ type: 'roll', laneX, angleDeg, spin, power });
   };
 
@@ -68,7 +71,7 @@ export function BowlingView({
         ))}
       </div>
 
-      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 100 }}>
+      <div className="svg-board-wrap" style={{ flex: '1 1 0%', minHeight: 0 }}>
         <svg
           viewBox={`0 0 ${BOWL_LANE_W + 40} ${BOWL_LANE_H}`}
           preserveAspectRatio="xMidYMid meet"

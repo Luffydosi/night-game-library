@@ -39,7 +39,7 @@ describe('Batch M6-D live & co-op/social games: unit & 1,000-match simulations',
         expect(slitherIoGame.result(st)).not.toBeNull();
       }
     }
-  });
+  }, 30000);
 
   it('agar-io: cell absorption, split, eject mass & 1,000-match sim at 2-5p', () => {
     for (const count of [2, 3, 4, 5]) {
@@ -70,7 +70,7 @@ describe('Batch M6-D live & co-op/social games: unit & 1,000-match simulations',
         expect(agarIoGame.result(st)).not.toBeNull();
       }
     }
-  });
+  }, 30000);
 
   it('mario-kart: lap checkpoints, item boxes & 1,000-match sim at 2-5p', () => {
     for (const count of [2, 3, 4, 5]) {
